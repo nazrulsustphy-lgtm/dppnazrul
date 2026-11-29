@@ -1,47 +1,5 @@
 {
   "seen": {
-    "209c7ecd391222d5": "2026-10-30T19:01:12.174135+00:00",
-    "8b298df163f3dda3": "2026-10-30T19:01:12.174135+00:00",
-    "ca2253a9529a76d2": "2026-10-30T19:01:12.174135+00:00",
-    "6915288c897aaca2": "2026-10-30T19:01:12.174135+00:00",
-    "8c98ab4666c91416": "2026-10-30T19:01:12.174135+00:00",
-    "4f8857ca7efbb360": "2026-10-30T19:01:12.174135+00:00",
-    "010d3e28204a7afe": "2026-10-30T19:01:12.174135+00:00",
-    "b4a995ad766a86f6": "2026-10-30T19:01:12.174135+00:00",
-    "910f9cb8c3a05c32": "2026-10-30T19:01:12.174135+00:00",
-    "6cc095e2f95e83bb": "2026-10-30T19:01:12.174135+00:00",
-    "197e5504f403cbcd": "2026-10-30T19:01:12.174135+00:00",
-    "033ef42cf0aa82e8": "2026-10-30T19:01:12.174135+00:00",
-    "467b4f043b822188": "2026-10-30T19:01:12.174135+00:00",
-    "b37e70f7c65ec216": "2026-10-30T19:01:12.174135+00:00",
-    "73ff4c5036432725": "2026-10-30T19:01:12.174135+00:00",
-    "f02ded3785056e27": "2026-10-30T19:01:12.174135+00:00",
-    "d57b98fd7d92db79": "2026-10-30T19:01:12.174135+00:00",
-    "84e7e620c4c99263": "2026-10-30T19:01:12.174135+00:00",
-    "4767a3fdc71ab8a7": "2026-10-30T19:01:12.174135+00:00",
-    "354a29ea9494da7b": "2026-10-30T19:01:12.174135+00:00",
-    "972cd1da62e4030f": "2026-10-30T19:01:12.174135+00:00",
-    "9b9940cf451e7e31": "2026-10-30T19:01:12.174135+00:00",
-    "237e9bd4ff949168": "2026-10-30T19:01:12.174135+00:00",
-    "7f255b9538cab75c": "2026-10-30T19:01:12.174135+00:00",
-    "d85ac9ecea3ee76d": "2026-10-30T19:01:12.174135+00:00",
-    "a5e4efae15ced429": "2026-10-30T19:01:12.174135+00:00",
-    "880f20e06bdd2a65": "2026-10-30T19:01:12.174135+00:00",
-    "63488f27fcbf0459": "2026-10-30T19:01:12.174135+00:00",
-    "f291d78dc511a158": "2026-10-30T19:01:12.174135+00:00",
-    "91cf4b6968a1b693": "2026-10-30T19:01:12.174135+00:00",
-    "ed5423422ff94bee": "2026-10-30T19:01:12.174135+00:00",
-    "a767a868112bdbcd": "2026-10-30T19:01:12.174135+00:00",
-    "0a6a47cc627b594f": "2026-10-30T19:01:12.174135+00:00",
-    "d651dfd24ca2c02b": "2026-10-30T19:01:12.174135+00:00",
-    "89e5b4ad7305b6f9": "2026-10-30T19:01:12.174135+00:00",
-    "c97459ab982bc776": "2026-10-30T19:01:12.174135+00:00",
-    "0c381893af944c14": "2026-10-30T19:01:12.174135+00:00",
-    "5a6366962bf99278": "2026-10-30T19:01:12.174135+00:00",
-    "3fdbea8e0c0a81cc": "2026-10-30T19:01:12.174135+00:00",
-    "7d676316fc803637": "2026-10-30T19:01:12.174135+00:00",
-    "d947f0230c831bff": "2026-10-30T19:01:12.174135+00:00",
-    "06cabddc5f7269dc": "2026-10-30T19:01:12.174135+00:00",
     "26fc48f21aa40eaf": "2026-10-31T18:19:03.306695+00:00",
     "3e2f7a7ec3b78fe0": "2026-10-31T18:19:03.306695+00:00",
     "8f918ef9a971e5db": "2026-10-31T18:19:03.306695+00:00",
@@ -3228,129 +3186,40 @@
     "20e9e8e0d6fcf740": "2026-11-29T09:58:27.431786+00:00",
     "ecc7c66cfde84578": "2026-11-29T09:58:27.431786+00:00",
     "a779bf61f8b71deb": "2026-11-29T09:58:27.431786+00:00",
-    "2eb47328e1293238": "2026-11-29T09:58:27.431786+00:00"
+    "2eb47328e1293238": "2026-11-29T09:58:27.431786+00:00",
+    "d2ab92d54ea27c8d": "2026-11-29T21:36:14.336651+00:00",
+    "aa42097eb0eb8259": "2026-11-29T21:36:14.336651+00:00",
+    "946afefb6ebabec3": "2026-11-29T21:36:14.336651+00:00",
+    "42045161d5b98fc8": "2026-11-29T21:36:14.336651+00:00",
+    "ade2de0027e38ad2": "2026-11-29T21:36:14.336651+00:00",
+    "8ede73fb41c41ea9": "2026-11-29T21:36:14.336651+00:00",
+    "139c27ff871afd7a": "2026-11-29T21:36:14.336651+00:00",
+    "24681101a77b7135": "2026-11-29T21:36:14.336651+00:00",
+    "01f24d2756d66c5b": "2026-11-29T21:36:14.336651+00:00",
+    "999d4a2a543ecb75": "2026-11-29T21:36:14.336651+00:00",
+    "08891d691627eec6": "2026-11-29T21:36:14.336651+00:00",
+    "467743fcac3f6eab": "2026-11-29T21:36:14.336651+00:00",
+    "69f1c64dbc3e0e8e": "2026-11-29T21:36:14.336651+00:00",
+    "f5745db334e370a6": "2026-11-29T21:36:14.336651+00:00",
+    "d23c1695065b1f14": "2026-11-29T21:36:14.336651+00:00",
+    "6b1e3d93b949200c": "2026-11-29T21:36:14.336651+00:00",
+    "e4ef5e30c8176552": "2026-11-29T21:36:14.336651+00:00",
+    "206a15e12242c9df": "2026-11-29T21:36:14.336651+00:00",
+    "598367d1f3a0da91": "2026-11-29T21:36:14.336651+00:00",
+    "770c5d11ea5256f8": "2026-11-29T21:36:14.336651+00:00",
+    "5bb5cd1e13980abd": "2026-11-29T21:36:14.336651+00:00",
+    "1de2d6c037284625": "2026-11-29T21:36:14.336651+00:00",
+    "0a17769e832fda26": "2026-11-29T21:36:14.336651+00:00",
+    "2279ea99b0620710": "2026-11-29T21:36:14.336651+00:00",
+    "c9e6261111ced632": "2026-11-29T21:36:14.336651+00:00",
+    "0ebd5089f4608a5b": "2026-11-29T21:36:14.336651+00:00",
+    "4a55941008ec6ff8": "2026-11-29T21:36:14.336651+00:00",
+    "27c8b00db3d51302": "2026-11-29T21:36:14.336651+00:00",
+    "2e737d7412884721": "2026-11-29T21:36:14.336651+00:00",
+    "7ac6c0732c6abb61": "2026-11-29T21:36:14.336651+00:00",
+    "8ad6f3874729a5bc": "2026-11-29T21:36:14.336651+00:00"
   },
   "yesterday_items": [
-    {
-      "section": "international",
-      "source": "GoogleNews: ESPR garments",
-      "title": "15 Black Friday kitchen deals that will make anyone’s holiday season a memorable one - NBC News",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWGRqXzJiQXBhbkxNLUowUGNLbUNQcXU4OWwtd1FZVTlfTTFvMk5KTURNMFY0ak9HbDRjVGhaQVF1emw3Y1g3dXFYTzBKakItdjJBMDM0am5NMFBSRGRyNFdPX05DYV9sN29wck1ZVGNlUXRGSndjTTBtc1F0MW1LSmJ1bFNVYTdKcnc?oc=5",
-      "pub": "2026-11-27T17:16:44+00:00",
-      "id": "4d43f52b907becf3"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
-      "title": "যুক্তরাষ্ট্রের পর ইউরোপেও রপ্তানি হারানোর শঙ্কা - https://citizensvoicebd.com/",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIR3dTTVhCUTU2TzB4dHFWWEtvRG1aUjNDUG5XSFd4cWdpeHl2b0xnVEdxLUlrU2lydzZxemc0RWhndXBPYlVDR3Q5NW1QSFF0aWZMZjR3?oc=5",
-      "pub": "2026-11-27T11:30:21+00:00",
-      "id": "cdbe5c6f2816cb14"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
-      "title": "পোশাকবাজারে অর্ডার হারাচ্ছে বাংলাদেশ, লাভবান হচ্ছে ভারত - OTN Bangla",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFV3YzWWtxblIwZl9KaERQNnVCdDhYbWo3cDVSeUVPSjNwZGlXWDNaRWEtNVB2d1hPVm1uTVU2dnFVMFhHZE1iWVBDNA?oc=5",
-      "pub": "2026-11-27T14:25:08+00:00",
-      "id": "10a4fdc64dd27019"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
-      "title": "বাংলাদেশি পণ্যে ১৮% নতুন শুল্কের ঘোষণা যুক্তরাষ্ট্রের - Samakal",
-      "link": "https://news.google.com/rss/articles/CBMilgVBVV95cUxOZTRRU1AzTW4ya3BWUzlLeHF6aXMtaEFybEdzOU1kbG9sN0dFa3hCb0prcF8wUzZxVV9sUkNXN0FxWEdEMWR3WVMwR2t4djI0cG9HdE1FWlBoc2hiYkJxalRrekJzdEQ1cGJwdTI3RVFIWmZhMU9OSXMteFl2NEdseDBLTExnekZ0SGlyM0lZTXdFRFlkd0ZZSmJ6N0k2eVhZbFhLS0FaMlZLMUhzZnhuTElkT3dDdk5pLXZ4NDFDUnpXNHYxeUkxd1VWZ0lBcjZwMk9UbXZNVFRFZDVUdEkyUTI3Q0xYRzFuU0tWS3RJZ2YwdTE0QXAxTGZjUm1zQnpEMkhSSUtuZTdzVlpnekxRZm5fUVhSRE85QVNqTmo3T2dyLVFjSnZzYVI0TVRYVFZrelp6cmpQaGxNUWM0bWt3YXRuVjE5aTN4ekd3U2lUcEN0R2c3UEVwbmlsdlY2TzZFMmRZRU50R2J6RzdNRE16SGlhdXYySHBhU2VKMzUyZVNWT1V3bl80SE92VHduRXJubkplb2NBcEFxaUhxanBURV9PM2VoNmdhdTg4b055NHBwZDhRWGZZN200T2VDbGx0TnNId3FDc2I0UEI1bEIyRjFia2d5dUVOeVItNUJuNnNDRXZNX0JnSUlYRW02RVlkVEFOMlRiSG5XMUt1bkxyQWFkVjBobFpXUFREQUI2LUp1YTdtYTVsSk9IbTduS1laZFJHVFRPc3UxemdmLU5mWDhwaHhrR3ZPZ3FyaDVINGdDT2g2Q09rYzlTLVVvQVh5SlMxTlZIQUNMNmQ3eklVQ2hxRExHUk1zS1h6Ym5UUFd6dnFzZHk1N2VvcldMLXB4UEdpZG9kU1RWbVBLQU9zNHZQTzBLZw?oc=5",
-      "pub": "2026-11-27T11:03:43+00:00",
-      "id": "7ecfe588b59f2406"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews BN: বিজিএমইএ",
-      "title": "যুক্তরাষ্ট্রের বাজারে নতুন শুল্কের চাপে বাংলাদেশ, সামনে পাঁচ সপ্তাহের পরীক্ষা - প্রথম আলো",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3T1gtTV9Fanh0LXN5M1E2Zy0tQUl3YmhOWWNtdnEwRDg3MmJlSm15MjBsVmN6cHhIVFZndVRaNGJLX0FBWnA3cXFySlV3V2RqVDJhOHEwWlZMQ0tsSmhlX3lVbU10Z9IBc0FVX3lxTE9kQWl0RDJhUDJXRWM0d3QtYjdfeS1KZ1M2Z1RjMXNfeXFjQUpiUmJZV1pRMFJRbWdCcU9CNy1MQ3VxV3Iwb1JhUDFwOHgtVml0c1NhR3NSc0xxZldPem96Q2tvQ253bXZEejgtajdFUEVQSkE?oc=5",
-      "pub": "2026-11-27T15:56:38+00:00",
-      "id": "e9c58b441fd12ee2"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews BN: বিজিএমইএ",
-      "title": "রমজানে নিত্যপ্রয়োজনীয় পণ্যের সরবরাহ ভালো, দাম স্থিতিশীল নিয়ে আশাবাদী সরকার - কালের কণ্ঠ",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JT19UQUYtQU1HTE12UExoc0NQSDBWbUZSN1k2S2t6Sml1WkVXdG1fcmM2UmRzdmY4ZmEycVRNcWlUcDBvY3NieC1OdWJHNzJKZUNNWDVsajBraDlmZEZVYlZjRXozMWlrV1BqeXVpbw?oc=5",
-      "pub": "2026-11-27T16:06:30+00:00",
-      "id": "05bf3d207535a707"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews BN: বিজিএমইএ",
-      "title": "শ্রমিক অসন্তোষে পোশাকের ক্রয়াদেশ ভারতে - Shampratik Deshkal",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QWEgxeVlMcC1VdnJWYlEtREw5VE5VS2xCb2hZN2ROTS1pM3N3cE42WlNyaVdzNDlPMTlqalJlX1AyYWV0UnNsdkY0UnpyUVlvNlB0QkJTT3dZT3M?oc=5",
-      "pub": "2026-11-27T13:59:00+00:00",
-      "id": "27c17971fa5fa2fc"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews BN: বিজিএমইএ",
-      "title": "যুক্তরাষ্ট্রের পর ইউরোপেও রপ্তানি হারানোর শঙ্কা - https://citizensvoicebd.com/",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIR3dTTVhCUTU2TzB4dHFWWEtvRG1aUjNDUG5XSFd4cWdpeHl2b0xnVEdxLUlrU2lydzZxemc0RWhndXBPYlVDR3Q5NW1QSFF0aWZMZjR3?oc=5",
-      "pub": "2026-11-27T11:30:21+00:00",
-      "id": "cdbe5c6f2816cb14"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews BN: বিজিএমইএ",
-      "title": "অর্ডার হারাচ্ছে বাংলাদেশ, লাভবান হচ্ছে ভারত - Bangla Tribune",
-      "link": "https://news.google.com/rss/articles/CBMipwRBVV95cUxNUmwxS3hfbi1IdHBjTHVJdVZ0ZmNXNmsxMjFyb2ZnVGZCR3pqdG5HZVJGUDdoX0FMTEoxZEtCVmQ0cjZUTXZ4Wm5KNkVVdlFMTzJLeFlCMTVKR3Y0ZVVnNW9DNkdaSGR0d1Z3TDZlRnVKZzRkNVJoVE4yUGRYc2FfWmZUVmZqc1MtVWJINVk0a3daUWlUNzMwTVktYmJWbWIyaVJrbzk5Z0lSLVdWVTgtazhTUzhhaEIwM2pjczNLaXVia3BOenM0OHA4NWEzbWN2b3VybXZRZ1BhU094dXJ4S0hQMk9TYVcyT1BsSGtYNzJCbEtCRVgyakRHVG91S2tHZHZ1WDUyd25mX3kzRkZPS3Y2MEcwOVdJbEwyLWRkb3RWVjE3bS1ZT0NUd2NMeWV0TWF6OTBEZXNzWXpOczVWYy1KR3JQTkRWWndRcFFjM1FFc25mS2xrZ2NfNVFDa01PVkc5YTAzVkVqdGlwZGtZcE9DWW55RHR0RUl5bDVoaFdZM0sxT3pTclZSWmtzNGdTWFNTN3h5bkJvYjloNWI2QUZLN3liU0dxb09BaFBiR1BPWHV3cG43amVmYUp5LXc0YUpVLWlteFZZYjBNNV9aTmlsQnZxUkFBZm9JdG9CSUFxa2syMzVVUlJvS0pBcDVRN3B6aGdCOXl0eDhqZUVfb09URFEtVmJZWHc4Y1dxY29yRlo0bnZvN0d6cW16Rng1bmo1emhFQdIBpwRBVV95cUxNUmwxS3hfbi1IdHBjTHVJdVZ0ZmNXNmsxMjFyb2ZnVGZCR3pqdG5HZVJGUDdoX0FMTEoxZEtCVmQ0cjZUTXZ4Wm5KNkVVdlFMTzJLeFlCMTVKR3Y0ZVVnNW9DNkdaSGR0d1Z3TDZlRnVKZzRkNVJoVE4yUGRYc2FfWmZUVmZqc1MtVWJINVk0a3daUWlUNzMwTVktYmJWbWIyaVJrbzk5Z0lSLVdWVTgtazhTUzhhaEIwM2pjczNLaXVia3BOenM0OHA4NWEzbWN2b3VybXZRZ1BhU094dXJ4S0hQMk9TYVcyT1BsSGtYNzJCbEtCRVgyakRHVG91S2tHZHZ1WDUyd25mX3kzRkZPS3Y2MEcwOVdJbEwyLWRkb3RWVjE3bS1ZT0NUd2NMeWV0TWF6OTBEZXNzWXpOczVWYy1KR3JQTkRWWndRcFFjM1FFc25mS2xrZ2NfNVFDa01PVkc5YTAzVkVqdGlwZGtZcE9DWW55RHR0RUl5bDVoaFdZM0sxT3pTclZSWmtzNGdTWFNTN3h5bkJvYjloNWI2QUZLN3liU0dxb09BaFBiR1BPWHV3cG43amVmYUp5LXc0YUpVLWlteFZZYjBNNV9aTmlsQnZxUkFBZm9JdG9CSUFxa2syMzVVUlJvS0pBcDVRN3B6aGdCOXl0eDhqZUVfb09URFEtVmJZWHc4Y1dxY29yRlo0bnZvN0d6cW16Rng1bmo1emhFQQ?oc=5",
-      "pub": "2026-11-27T13:06:16+00:00",
-      "id": "553afb4e9823016c"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews BN: বিজিএমইএ",
-      "title": "অস্থিরতায় বাংলাদেশ থেকে অন্য দেশে যাচ্ছে পোশাকের ক্রয়াদেশ, বেশি লাভবান হচ্ছে ভারত - প্রথম আলো",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95bXBmdHlqTmpQdUZrdVI5T2dNVkJOUlZ2NGVNZHpaQmhOVjJlLVhJRzNrS2ZRYTVzcUxaQ2oydHRFb3NmeWVnRV9LUGtDaFFNYWktbXZyU29iN3g1Q3VhTGI1WWF1UdIBc0FVX3lxTE1UT241X0pVSWFVNmphc1N0a3RFaVpCRFBicXpkNXdpOGJ5TU1zSWpBTUNvYzFPdVIxN0w3VEZTYXBEME56SHpiT0VJSzFZN1ozTTVqMGYtQmZfdDR6V2dLUldsZ1ljd1NNX2Q2bEpaOVJucFE?oc=5",
-      "pub": "2026-11-27T11:47:34+00:00",
-      "id": "654b8889359651a6"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews BN: বিজিএমইএ",
-      "title": "২৫৪ মিলিয়ন ডলারের অর্ডার হাতছাড়া বাংলাদেশের, বড় অংশ গেছে ভারতে - Dhaka Mail",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nUFI3VnAweWhpeVlmektaZ2F6LWpuUjlKWWxWT29aeENvTDB6V2pCekg2VE41X29RTUJIMjhRT29XVy0xV1RYRkJPRC1xNnA1QkN6Q9IBWkFVX3lxTE00QXJ2UDFtRFZjeUxkVE9TdHJsWW1TeS1GbnJadWU1RmtCZHhTNUFySFEzYkFndGRXdnhXVzVmT0dKd0FCcHNFM0dSY1A3el9XeVE2TGFFWGRsdw?oc=5",
-      "pub": "2026-11-27T11:17:02+00:00",
-      "id": "b6d0bc799e424c9f"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews BN: বিজিএমইএ",
-      "title": "অসন্তোষের ক্রয়াদেশ পাচ্ছে ভারত, ক্রেতা ধরে রাখতে ‘ব্যবস্থাপনায়’ বাংলাদেশ - Bdtoday",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uNlJhVXJnYzk5Wl8zMHVZanFJNFJ4YUcxdVgzMWQ5a2RYYzZEOG5WN094cFRIc3llRFVoLTNtbk10dzMxTS1QMlUyUQ?oc=5",
-      "pub": "2026-11-27T14:47:00+00:00",
-      "id": "3b3e8d61c654bf12"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews BN: বিজিএমইএ",
-      "title": "শ্রমিক অসন্তোষ: বাংলাদেশ থেকে ভারত চলে যাচ্ছে তৈরি পোশাকের অর্ডার - Campus Times",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1POXI2c180aEtTVkxCaDl2ZXdWZk5FZUNCUWlYVk1rSFNhWWJZbi1neUdKQUJqS1duZXd6aHJmdU9lWjdheTg0cDdYUWlSSWJIN002V09WMUpldFk?oc=5",
-      "pub": "2026-11-27T15:10:00+00:00",
-      "id": "5671d736ace96a34"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews BN: বিজিএমইএ",
-      "title": "বাংলাদেশের সংকটে ক্রয়াদেশ পাচ্ছে ভারত ও ভিয়েতনাম - 24 Live Newspaper",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0U0tKR0dQSGZLRUVIcVBINlpVTndxRm5fWUx3enhCbDVmdDVoSnItVHhvYXJkZDV4bFN0bmRZSEE2NTFKSEhKQmhtWS1wOEFwa0dlU0tqRjJFcjFETW44?oc=5",
-      "pub": "2026-11-27T12:14:52+00:00",
-      "id": "9db52b26281d6fa7"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
-      "title": "Bangladesh Minister urges RMG factories to reopen from Saturday - Fibre2Fashion",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdXNJNmhwRXYyNG15eEtXYnJqSXd6NVZvS1pJWGR1SzlXMGZ6ekpva2RTdHpXd043Q3hvTDRYbElYT0F3RlJtZ3RYT3BSekRXMUhFV1EzTU1hazhfSHNmUS1zUjZ6ZTdxN1lJSWdRUllwYXNtZDJ4RDNCSEhBN2EwYVVaQV9hRndJSjZKTXd3YUw0cEJGbE9pUEtiWU5PYXExdTJGNHhMQ1pDTS1PVjdZc2ZES2dsWTFTYm5FM0tfdzllSUd0UWxvYU9kQTdhYWc?oc=5",
-      "pub": "2026-11-27T20:44:05+00:00",
-      "id": "84e6f92c8afe5a56"
-    },
     {
       "section": "bangladesh",
       "source": "GoogleNews: Bangladesh RMG EU/ESPR",
@@ -3358,46 +3227,6 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUxuMXJLd2R0SEptV1pVSzdqRll3Vk1xSDIzMXctTEx5MlN3OTdFdzVKVjc3LVlrREVsZDBhREhGYTAxQmRSS1hJNEJ5RnllSmNPNzVTWGszT0ttbWNCU2V5MTl3aG9CcUpfdUNQMktJblVoTWdjZVdNUVJiRTRHZHU4enRZNGN1ZHR5MDJHMUJTXzcwX29OaVZQVkpCQlpzMzN1VjI3blc5eFd3YXIyMkp6UDlfNXIySGc0V0Zmaw?oc=5",
       "pub": "2026-11-28T05:30:21+00:00",
       "id": "e6f4380fafca19a3"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
-      "title": "Bangladesh labour unrest: Zara, H&M among brands shifting orders to India, other Asian hubs - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTllWaXBkZFViMFBzckRiVlBMM0ZtS2pVSXU2bDdWSDFTWEZKWFhWQTcwTGE4WXFlejVPSkFTZ2stMDVUSlpPSGhRdHNGc0FJR2JOSDFxa3psaUJrZVlVODN6RExhQVZwMTBVdFJFTUhETi1aems4cHNfQVhLSjVaOHMxeDE1dGhFUUdxTklLYndSVnhoRXZQanppa0RscGxTemh1Zks5VS1mZnNWaEJiRkpKYy1WRWFYRFdHZVYwWTF0em12czJmbXgtTTliMVZzZ2toUlBPWDFkTFJiaGpESkc3Z21ndFFuY2FkS1QxZDJMSlNLLV9JMWVYa09LMEXSAf8BQVVfeXFMUE5ZVmlwZGRVYjBQc3JEYlZQTDNGbUtqVUl1Nmw3VkgxU1hGSlhYVkE3MExhOFlxZXo1T0pBU2drLTA1VEpaT0hoUXRzRnNBSUdiTkgxcWt6bGlCa2VZVTgzekRMYUFWcDEwVXRSRU1IRE4tWnprOHBzX0FYS0o1WjhzMXgxNXRoRVFHcU5JS2J3UlZ4aEV2UGp6aWtEbHBsU3podWZLOVUtZmZzVmhCYkZKSmMtVkVhWERXR2VWMFkxdHptdnMyZm14LU05YjFWc2draFJQT1gxZExSYmhqREpHN2dtZ3RRbmNhZEtUMWQyTEpTSy1fSTFlWGtPSzBF?oc=5",
-      "pub": "2026-11-27T14:19:00+00:00",
-      "id": "5f872dadd51164c7"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
-      "title": "Bangladesh Garment Minimum Wage News - Maritime Gateway",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zaVA2M1RlUUt4U0QzekJjYlp1b0Y1LWVlbjh1eXFzVTJqNXNqY1FrcUFaei0yaEs2UlZNOEpESDJyTTJhT3ZyV1hmZWtvTERJcFhrWXVCUUY3MmctYjNYdnNGbTVuTTQ0LTA0X3NxQk9mUEpBNzlr?oc=5",
-      "pub": "2026-11-27T09:59:26+00:00",
-      "id": "9c8d17bc424a34ce"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
-      "title": "India's growth remains resilient amid uncertainties: Goyal - Fibre2Fashion",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRUsxY2ZHaDNqdld3UllHR3BCY1B0RlhuNDJELUdxaEhqYVVmY0ltM21YOW9PeWxPUHRKc3lmRE9obEFfVy01NHVtN2RvLVFXa1BrN3MzY3U1ZS02bGxGQTc2elRwSEdEUk91LWdfQVpyOEpXRE5HM3FyUWhwWDFKcE5jZzNpallHZWcxUkpNLXN0UXdLUmFIdEpjUzhxYmhHWE9raGdUczFoelc2c2FJRzI4b21YdGs4UE5TSnVMSHBNVGtVWmtsYWlZeUh1VTkxdUgw?oc=5",
-      "pub": "2026-11-27T12:52:10+00:00",
-      "id": "9f00a0e829db65bc"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
-      "title": "Global garment brands shift orders to India from Bangladesh - media - India's News.Net",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQjEwd1pqb0hXVU5TRHJ3OUd1YzhLUEJfZ2NSVk9MZGx0Q0ladDBuUHpUZXVBRmEyTDlhd01lemNaekNMaTZQbUZMRnVZeG1COE5LZTdZTkdDU3gzWlNJS3hyNXd2R0RnajVFM1dkZ2tkYUFUcUdLeFMwMW1mMm5OTE5QOHZhenhTRk5vSEFFQm1aM3Fxb2xUUjZmdUhDb1Z0MTh4cGl4NG9DQWM?oc=5",
-      "pub": "2026-11-27T19:11:00+00:00",
-      "id": "2a9d1064a8e828c9"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
-      "title": "Zara, H&M Look To India As Bangladesh Unrest Disrupts Garment Industry: Report - NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWWNSeHduR2ZxOTBaS3k5ZkNfdjhVNjI4M25KdjlpMHotT0IzbU5acmxYLV9HVDBhblBPU1BPbWVjQUVCMzJKTWN3XzVIT1ZuYVQyU2FEWmhlbk9QamNvRUJDbnZQYlgyOUZzX242dHZER0kxdG5oblpUNnFWQjF6eWxZY203bE9sdko1SjNJMGFmVS1yTUlDbjF5U3JWSjZIcW5WZ0V2YVktTFEzUDk5R21yazRRVFJQRWY2UtIBxAFBVV95cUxQRjZma0szVWxYaTk5ak9TRkFFU0NtSEhBUjB0aTU3R19fOXBDVHlnLXFVSC1nSW5Ha1FyQWR5QV9iQThXU2ctNHdLZjE2WlFCN1gwT3VKUVdUdDNNblhWYU1zWjlQQ21lSnpvc0RwYktkNE52NzZXUjdfX0NSWEtkT0ZtbHpadjlUakFuamJYMHRNdl9wZUlqYm9vU0IyRjNoWG9fX0RLVzJnQndCSHJEZTlTTzRjVTRLOEExNzRxN3VaZ1BV?oc=5",
-      "pub": "2026-11-27T14:37:39+00:00",
-      "id": "3521db1648aec013"
     },
     {
       "section": "bangladesh",
@@ -3414,22 +3243,6 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1JBMXlxdnlkMVNkVHZvQXRKZ1JQM0V2SnpDd0ZmZ2ZZelk2Z3JPTHFwV3ViUkN2UkVOaDhxWFRYVlBSNURGaTJoR0h4Tlpld2hpaTRKOHpCQU9nTXNwSWY4TW5mWDFubE02ek5BXzBUQ2luYk1aRmNOTkozbDVWY3FnOHB2ZGJxQzFUa0VGRlJ6bmh6OFVWNndtdmxjS25NN2pSeA?oc=5",
       "pub": "2026-11-28T04:10:21+00:00",
       "id": "724dffeb2d813d2a"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
-      "title": "ইইউ বাজারে বড় ধাক্কার শঙ্কায় মিয়ানমারের তৈরি পোশাক খাত - Banglanews24",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuaDRBWGFTMGhHRTNGVHFsSlZhcEJoUzg3eE1UQmRucVgyV1FhRlRVT0lINUxBVDBiaGRiTXZVbHhhT0kxWENRMXNjYjVHLTNMWVNSRGtfeXVxQ3gyOTlpZWo2XzRYSzEyQkVqQkZhLXlFdERt?oc=5",
-      "pub": "2026-11-27T11:55:57+00:00",
-      "id": "de15424166185be3"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
-      "title": "অ্যাপাচি হেলিকপ্টারের মালিক হচ্ছে বাংলাদেশ - Banglanews24",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lWGdaNTVnTXIyenRtSm5UQ1JUYmdraWFjSDFwYVVVSVpPblZYa3lMTWFsTEJGaEh0dzlSVVFZcGctbTFKMWJWZ01YMXNxRVd3T0hLajNyMEUxNk1Jb0JTb3FEWWQ4LUV6Z0FZVFRRc3kyXzQ?oc=5",
-      "pub": "2026-11-27T16:41:41+00:00",
-      "id": "bccc161b64fb0776"
     },
     {
       "section": "bangladesh",
@@ -3466,14 +3279,6 @@
     {
       "section": "bangladesh",
       "source": "GoogleNews BN: বিজিএমইএ",
-      "title": "পোশাকশিল্পে অস্থিরতায় ভারতের লাভ - Jugantor",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IYmFxbXZ6czdONTUwSmJfZjJ3Q3BXWlBXY3F6SDczb3JEaGtCYlpWQWZ5M2JlZ2xVVDkxWWFGalZIUGplTFo5RUJwQUxDdEZ2UmFFQU5mWU0?oc=5",
-      "pub": "2026-11-27T18:00:00+00:00",
-      "id": "325c40a79e21c45b"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews BN: বিজিএমইএ",
       "title": "বাজারভিত্তিক ব্যবসা গড়তে কাজ করছে সরকার: অর্থমন্ত্রী - Janobani",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kSWtqMGVXZFBvbDFqYjNNLVk4WmhXX05hTkE4NnhPMWxIa2Q4V0VOb0VpSTFzUnUzMTNBS3pDRDBobHJBWW5xdXMyOV8?oc=5",
       "pub": "2026-11-28T09:34:00+00:00",
@@ -3486,22 +3291,6 @@
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBrZkdYYTh3Skx3eDRMUmp0WnJrR2ZBRlBTODM4aU5hR1RuMEFySUh2NnRJaW5kTVgtQjE0bURoaUVqY0Ff?oc=5",
       "pub": "2026-11-27T23:03:45+00:00",
       "id": "27aa594d53e0c919"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews BN: বিজিএমইএ",
-      "title": "প্রতি উপজেলায় ১০ তরুণ পাচ্ছেন ১০ লাখ টাকা ঋণ, তালিকায় যাদের নাম - কালের কণ্ঠ",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nQlZIOTF3clNXRk9RU0JwRHd4eUlLYUpaSDJzMzdrT0Z1czY2THNiZ212SU1lc0hNdjNnME5FSnRGbGRzRnV1Q0hncktMSTh3Y1pjSzZKb3RyLU5tTS10RXpveHRMSVB6eUg5cjA5OA?oc=5",
-      "pub": "2026-11-27T18:41:49+00:00",
-      "id": "47c633ca221a9a69"
-    },
-    {
-      "section": "bangladesh",
-      "source": "GoogleNews BN: বিজিএমইএ",
-      "title": "পোশাক খাতে ৪২৮ মিলিয়ন ডলারের ক্ষতি, হাতছাড়া ২৫৪ মিলিয়নের অর্ডার - Dhaka Xpress",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92SU01TGJna2VOLWxoYUl1VWJQVHA5cGlkdXE2dTYtTnE1TnktQkd1cHU5TnBDMWVNczlibUwzV2tzck8xMjVLZTdXenhpTWVYbDh0SGF1ckltUnNCYzVBLS1wZmc5dw?oc=5",
-      "pub": "2026-11-27T13:01:00+00:00",
-      "id": "ad1be66e36e9edbe"
     },
     {
       "section": "bangladesh",
@@ -3734,6 +3523,94 @@
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02WWdQUHRKOXNjQ0QybEV6UF9ENVBPd252Ympkd1pJYVkzd2tmUnlGbXN2MWNFZE5qUmZ1eUczTWh1MnBvcEdXbm5PVDVESlpSdGc?oc=5",
       "pub": "2026-11-29T02:50:00+00:00",
       "id": "2eb47328e1293238"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: DPP textiles",
+      "title": "CBAM among eight EU laws to threaten exports despite trade deal: GTRI - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNc29uRVgxQ3hXSVo2YXR1eUdDbHo3ZW1aSjVtd1FZSmFpNjZHUnYyTWxILXVGd0xuTHN2RXJYUUMtV0ZaR3dfLTQ5LTlwSk45c2FKM2JiaEtPTjAwVF9oUXZHbEN6eEZDWl92aGlMRGlQNmh6Z3E0UXVMMlpqS1FIaVBrNE5jNkpuMnZHWlY5RGlkeDk0dmpGeXJ6SVBRUWxRTUthT21TVkxHb1BTVVpFY2dhRW5OcDQ4VEJOajQ5YVdrYnFVaDlONG81M3dSSXRSV3ViazBTT2Jnc3E5TVRHdlpwNNIB6AFBVV95cUxNdHQyOEg3VHV6eGdJbkhqSmlxTk5MaGVCUTE1cFQ3YThBOHhNcjJlMVNMeWQtdWEwVlRLTXNUVmhPRGxGMk9FRzFHT2VBS1VLQzkxMzVpaHRqZWR2MTdoeVpmM1FqdkFuZm1fd0pIYlJuYXFRcXFoRG9XWE1LenJTajkxUkoyOHk2Ni1nazE1REFlcUJXMkxPakRjd0dmWENOcFhkYmVGNTRHN0djNUczSGdfUHlxNmlsd1hUSWUtRjhTUnlFYkc4a0toT3IyYmJRVGtfSFp3MGxUbGh2T19WZHVLVnJCelRz?oc=5",
+      "pub": "2026-11-29T13:17:24+00:00",
+      "id": "5bb5cd1e13980abd"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Bangladesh's RMG industry faces triple blow: wage hike, order shift, US tariffs - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc0E5dS0zWjRlaGthVFNaOUFHZWdCM1lVLWpTWjVxVWRmOU5KWVFOT25tejVuR202Nk5fZlQ2YnVuTzN6My11Y2pMd2ttam1tLXNBOGh3cEhWUUdyWHNjUWtjUE9iR3FYd3BMZlBkcFBGMmZ1cWVUUXFGNFhlUHhYcXdhcFB6c2ZmX3JwRXRzSDlMNFZqZWF4eWJ0bXhkdTQwM2J1YmM4ZWVXcHZUZGpDd0VWeUI?oc=5",
+      "pub": "2026-11-29T13:00:00+00:00",
+      "id": "1de2d6c037284625"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Wage revision key to restoring RMG stability - The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLTQ2aGNkcHRWMmVYN1kya2ZVVjBYTEZia04wMGFCNEs0aHRLZUlNYm9OVmNlZFlfUFdadkRCR3VOd2EzZmVFRldibDJvbFVXb0d0eVFadXFyUnY3RGRNbkljX1RmYlJlN3NQdE9lTDQ2XzZxZmFvWXU2M3ZUQ1BJWHRiN0NJV1kzdS1mZ3hhQWs3ZmNzVWdqWFB1UHg3WUF0S084dTQwQ1JIQdIBtgFBVV95cUxQV2xqR3k0VGFFalJIcklXcm1PQ2VqWl9HNHA3cVJpcmxYVjFPTUVtRF83MXZVZ3E2UTcwdUZBU2JaT2dQZWdLenJCME1mN0NRcTRnLTNreEJoVWNrTnUtUklvTklYc09LLWNoaGZWbjU0TGNrcDI2VjJjbkJVX2k1YnE5emYyN2lqU3pTN0NEd2djMDBYVFJvVVBXNlI2VmhLOWVnMWItd18zVHZKbl9pWEJMQUIyUQ?oc=5",
+      "pub": "2026-11-29T18:01:20+00:00",
+      "id": "0a17769e832fda26"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Why EU Brands Source Apparel from Bangladesh - openPR.com",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcnQxMmZwbV9lRDdWeTJnakpaVVhaRzZ0RE5aTWhJQ2lfdVRfUnV1NVozaVlzRncxNkdudDF5VlVTZFZZaTk4ZEVTeDJ3UnFFekVvcENKM1E1RVVEVWJ1LWZYSk5SUnJJNXNZdThid0ZUcWxiRzFib1RpRlFqaE1GbDdLZkk0QzA?oc=5",
+      "pub": "2026-11-29T09:47:32+00:00",
+      "id": "2279ea99b0620710"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "যুক্তরাষ্ট্রের ১৮% শুল্ক: ধাক্কা সামলাতে পারবে বাংলাদেশ, নাকি বদলাতে হবে রপ্তানির কৌশল - https://citizensvoicebd.com/",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNQTBPdVBwNnNUd2NDT01YQnJDTm14RTBmZVRoR1Q4Mmk1UVVVS3p1ZkMyZUNuZ0VvR1RlUnozby1YX2dyeE10aDdtbDY4c2RmdWFyZ1FVZw?oc=5",
+      "pub": "2026-11-29T11:05:01+00:00",
+      "id": "c9e6261111ced632"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "রপ্তানি বাড়ছে প্লাস্টিক পণ্যের, সম্ভাবনার সঙ্গে বাড়ছে পরিবেশগত চাপ - News Bangla 24",
+      "link": "https://news.google.com/rss/articles/CBMijgZBVV95cUxNUHZfVUxOOUNKWUZPUWRGVVBsUEZtTFd2cTVyRDBiVnFlRXBoQ0M5bHdXWVc2THF0YzktMlhDekVudm5obnZ4aTY1SFNudVJGUmlxMnhtaHJHelNpc1lWaFBVcWlCMW5VaFNXSUlETGYybkRGdVh1b1JlM2JELXpCM21VYjFQdFp4OE1PR21wcXJUX2ozLTlnaFpTd2NydTRsbXFXNl9YSmpLS3JFSk53UVgtTXlBZ1J3ZW9fVEd2Wmk3V3hmdTdPejZNdTZ2VWMtbXU1R2YtNjg0ZzdSRGxXMFFlNE9XUnlqUVptLUU0ZGR2bTJhNWxheEpIS2o5aUllY2plT3NicU84T05CXzR6Q2dzSnI3ZzdiSVZuNWIxczBsT1VyRU0wWUZaMGt5bUxWSEJqd2U0N1BKZjUxZ2NTV3BHU2RhWmU2ZFE2bUdJbnhmdEVORVRMemw0aG91emNpeDdTNFZHd1J2M2RzMFZTeWFlWnM0dmYzcUdsSkJFZXQ0TU1ETFViV0Y5TUFmb2g1Y1FMQzh3Sl9CXzhURE0xQzVobl90QkFkbk5OaVhxVVFMQjZ6WTBmSldDVXdsY1JCd1VNVWQ2NmtoVG1rNVpCd2xSVkYtdXdlNXZJLVVjdm1aMldaMTEzZFJQc0xPXzRFMk03Y1ZFZDRZeHc2QXA0ek4wOHNBZlhBb0dwbHoxdXZnWEFPdEctc2ZJcXZ4TnBnVWRzMlJiWlo1Q2ltbVpZQU9raDhKOEdydU5xN0pldVpIemdTX0t3aENsdFFEdGhDYi0tdzF4TkNyUmFuVmtTNFdSVDAzWTFPR0lZSTJUODFQRkN0Z3ZoMFZNb183cUp0MEx1ZDhKeHRsaVRWQlNMWnduR3hvTk9lbGV3RWZXcnNMQ0ZvQXZ2SXZhRWZEcWtjU3FkNnEtaVRwVVV3c2R1RXZSREpqM3FJUXJUTGpXcUtGUzJXMEdSSV9vb24yYzZDdDgxNVhiQkdkQl95S2lCSFNJMjBGVm44Q3R6UFZldTZZLVJNTUpLMndTOVFCUQ?oc=5",
+      "pub": "2026-11-29T11:13:00+00:00",
+      "id": "0ebd5089f4608a5b"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "আন্দোলনের নামে দেশ ধ্বংস করবেন না - কালের কণ্ঠ",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TOEFGeXNwdWM3YVZFQkVaM09lZEo0Qk96dXB5Mk83dWRjZ2hJV3J2TkhKQ1h5YlZpUW9nSHFMMzdmQVpYdHhQT2FiZWV1TmNKRnNRV3Qxb2hOOHZTbTBQU2FBSnN2VlU4QV9QYmdn?oc=5",
+      "pub": "2026-11-29T02:32:37+00:00",
+      "id": "4a55941008ec6ff8"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "শ্রমিকদের বিক্ষোভ কমছে, কারখানায় উৎপাদন শুরু - প্রথম আলো",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VbmZDVmVmd1F5NGp0dkQ5NTFVb1ZmSnltM1liaU03Q2lFOF9DaGtMdmNzcDZvNkFQVnVYdkN0eXMwdFR3YlM4bjdNYmprOFRpWnRKYjVJUVlRZWVtVDhOMy1WUnVXZ9IBc0FVX3lxTFBNWVNVSVIxOEVwa3VhSms1RHB0R1M5Um9IQjBoTHNwWVlCSWt3WFJyU2huaXl2TFFKOUJ1NGIzc0VwVjA0Y09pUWVuYng0NTRYN3BnaFZYc19DemU1RFVrRzlNWWQ0aFNIZDdfRUM5cTNWRjA?oc=5",
+      "pub": "2026-11-29T17:30:00+00:00",
+      "id": "27c8b00db3d51302"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "২৫ কোটি ডলারের ক্রয়াদেশ নিয়ে ধোঁয়াশা, বিদেশে যাচ্ছে নাকি দেশের অন্য কারখানায়? - https://citizensvoicebd.com/",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Jdi1zZjVSUVZTVWE3UG51TDR3WlNkblpFa044NzJzd3FtekdYRzU1MEdhWXdMR1NiZkd0RndZbFlHRDhlaklSa3dfcVRZdjItUi1Mb2lB?oc=5",
+      "pub": "2026-11-29T14:45:29+00:00",
+      "id": "2e737d7412884721"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "শ্রমিক অসন্তোষে ২৫ কোটি ডলারের ক্রয়াদেশ সরেছে! সামনে এলো চাঞ্চল্যকর তথ্য - NewsNow24",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10ZmhSdXVDTVVoT21KaFd2RmpiSFVFek5oUGdFQi13ckVVZW5mclBOaDRBN0IyMTVVTVJ4RHlheU1MT1p3b2o1ZnBUTWd3bkw5eFRIYmNCWURtN2JhSGc?oc=5",
+      "pub": "2026-11-29T04:48:42+00:00",
+      "id": "7ac6c0732c6abb61"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "বাংলাদেশের পোশাক শ্রমিকদের আন্দোলন যেভাবে ভারতের জন্য আশীর্বাদ হয়ে দাঁড়িয়েছে - Jugantor",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TdWVjT1psczdZU2VKSzgtVzVVSjR4NS0zVzVKWHZoU2YwZXNKa0hYUHA0RlJ3c1ZyQ1VFME55dWJ5YldRS2xaY3ZTRFNfZHlBVjhFYmI4RVdMdw?oc=5",
+      "pub": "2026-11-29T14:29:42+00:00",
+      "id": "8ad6f3874729a5bc"
     }
   ]
 }
