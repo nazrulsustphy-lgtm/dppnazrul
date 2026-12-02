@@ -3168,7 +3168,546 @@
     "f1fb9be00d8d6e44": "2026-12-01T04:30:18.778235+00:00",
     "e593515598a600b9": "2026-12-01T04:30:18.778235+00:00",
     "a8bc927f2b9370ff": "2026-12-01T04:30:18.778235+00:00",
-    "5ddf25410746a80e": "2026-12-01T04:30:18.778235+00:00"
+    "5ddf25410746a80e": "2026-12-01T04:30:18.778235+00:00",
+    "6288ea0734ca0a3f": "2026-12-02T05:30:48.433551+00:00",
+    "24811aa6000864d9": "2026-12-02T05:30:48.433551+00:00",
+    "0092524b4b259178": "2026-12-02T05:30:48.433551+00:00",
+    "390b5a2bcb6c60e4": "2026-12-02T05:30:48.433551+00:00",
+    "6bda017e27fd8610": "2026-12-02T05:30:48.433551+00:00",
+    "8a6c929ca9e89e37": "2026-12-02T05:30:48.433551+00:00",
+    "26f8d3f3d0d3037e": "2026-12-02T05:30:48.433551+00:00",
+    "0e33d5fdbcb575e0": "2026-12-02T05:30:48.433551+00:00",
+    "db6fe34056d07213": "2026-12-02T05:30:48.433551+00:00",
+    "7ed4cc6efe4ae787": "2026-12-02T05:30:48.433551+00:00",
+    "07ddb40bcc7ec13d": "2026-12-02T05:30:48.433551+00:00",
+    "31ddcdc74574c853": "2026-12-02T05:30:48.433551+00:00",
+    "c6d60db0ac5c7fac": "2026-12-02T05:30:48.433551+00:00",
+    "b0af14faca2a0cf6": "2026-12-02T05:30:48.433551+00:00",
+    "31fe12f1c80d25f4": "2026-12-02T05:30:48.433551+00:00",
+    "09882b775d106058": "2026-12-02T05:30:48.433551+00:00",
+    "05c0e878a24e3b62": "2026-12-02T05:30:48.433551+00:00",
+    "c48df99b30246c26": "2026-12-02T05:30:48.433551+00:00",
+    "f8f855d33fa94441": "2026-12-02T05:30:48.433551+00:00",
+    "d396ae07b78e3336": "2026-12-02T05:30:48.433551+00:00",
+    "a721470c2cedd1c5": "2026-12-02T05:30:48.433551+00:00",
+    "53d1586b1018c10e": "2026-12-02T05:30:48.433551+00:00",
+    "6f6435bee0079937": "2026-12-02T05:30:48.433551+00:00",
+    "baaefb475fe7fb2f": "2026-12-02T05:30:48.433551+00:00",
+    "1162184d900eb691": "2026-12-02T05:30:48.433551+00:00",
+    "a60d2f7d66ab88d4": "2026-12-02T05:30:48.433551+00:00",
+    "c53fe1b89222127a": "2026-12-02T05:30:48.433551+00:00",
+    "24219012ac4ed07c": "2026-12-02T05:30:48.433551+00:00",
+    "ff6b3a665a8039e3": "2026-12-02T05:30:48.433551+00:00",
+    "584b881179a4313c": "2026-12-02T05:30:48.433551+00:00",
+    "24fa4df87e9b26f8": "2026-12-02T05:30:48.433551+00:00",
+    "980973b2f929481c": "2026-12-02T05:30:48.433551+00:00",
+    "cff9e89069a21ee2": "2026-12-02T05:30:48.433551+00:00",
+    "edc16e0060ccb91f": "2026-12-02T05:30:48.433551+00:00",
+    "2e7b71db1c5108de": "2026-12-02T05:30:48.433551+00:00",
+    "29b5d868848a7e42": "2026-12-02T05:30:48.433551+00:00",
+    "bf0402937915fb3c": "2026-12-02T05:30:48.433551+00:00",
+    "78ba0332ab57083e": "2026-12-02T05:30:48.433551+00:00",
+    "c9b67a03e4ad7d4e": "2026-12-02T05:30:48.433551+00:00",
+    "ac152ddf195fc0eb": "2026-12-02T05:30:48.433551+00:00",
+    "2a49eb8453b9970d": "2026-12-02T05:30:48.433551+00:00",
+    "038af525ae153d03": "2026-12-02T05:30:48.433551+00:00",
+    "26aa6c49bd389ca4": "2026-12-02T05:30:48.433551+00:00",
+    "53b25644179d87b3": "2026-12-02T05:30:48.433551+00:00",
+    "7929c7392726567a": "2026-12-02T05:30:48.433551+00:00",
+    "b72f223955fdbc6d": "2026-12-02T05:30:48.433551+00:00",
+    "1ef02ef8ad81e859": "2026-12-02T05:30:48.433551+00:00",
+    "58e5378c553df7a3": "2026-12-02T05:30:48.433551+00:00",
+    "cb0f6049d64ff35c": "2026-12-02T05:30:48.433551+00:00",
+    "62fa5bc0c88f77a9": "2026-12-02T05:30:48.433551+00:00",
+    "d274102d73f90fea": "2026-12-02T05:30:48.433551+00:00",
+    "eb4f9b9c95a6f303": "2026-12-02T05:30:48.433551+00:00",
+    "d454e040d470eaf5": "2026-12-02T05:30:48.433551+00:00",
+    "766f98afb8558dba": "2026-12-02T05:30:48.433551+00:00",
+    "44abdc89fa7aa0e8": "2026-12-02T05:30:48.433551+00:00",
+    "f27cf036f75075fc": "2026-12-02T05:30:48.433551+00:00",
+    "fa0abc06b1079586": "2026-12-02T05:30:48.433551+00:00",
+    "2eb50d416881af3c": "2026-12-02T05:30:48.433551+00:00",
+    "14707a012d4f6bef": "2026-12-02T05:30:48.433551+00:00",
+    "69933de8fd3b6cd6": "2026-12-02T05:30:48.433551+00:00",
+    "52c70e50ff8f677f": "2026-12-02T05:30:48.433551+00:00",
+    "fc2b6887f8e93271": "2026-12-02T05:30:48.433551+00:00",
+    "b00db6085bc740a9": "2026-12-02T05:30:48.433551+00:00",
+    "85fae73a4e445e45": "2026-12-02T05:30:48.433551+00:00",
+    "caa9927f7afaed83": "2026-12-02T05:30:48.433551+00:00",
+    "c9ca819f30e8b3c0": "2026-12-02T05:30:48.433551+00:00",
+    "5411a48a40dbdb84": "2026-12-02T05:30:48.433551+00:00",
+    "bf81879263434b43": "2026-12-02T05:30:48.433551+00:00",
+    "a26f2ed4109b71b0": "2026-12-02T05:30:48.433551+00:00",
+    "b29ace9995f447e5": "2026-12-02T05:30:48.433551+00:00",
+    "dd8fad9e26a5d7bc": "2026-12-02T05:30:48.433551+00:00",
+    "01a3adfb22ef22ba": "2026-12-02T05:30:48.433551+00:00",
+    "77f74195cf43306d": "2026-12-02T05:30:48.433551+00:00",
+    "9ece487ebd8aa2cc": "2026-12-02T05:30:48.433551+00:00"
   },
-  "yesterday_items": []
+  "yesterday_items": [
+    {
+      "section": "international",
+      "source": "GoogleNews: DPP textiles",
+      "title": "Dornbirn Global Fiber Congress 2027: Call For Papers - Textile World",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMUJDZzdKSGRjTm9EVVRxbC1PcGVRLVhRVVk1X2NXdS1HdmpYQmhHX3lncG9WdkRNVzc1MFJlcTZIeHRtR2RhWnZYaG1TVERqTDZiSXQ0Vi05MXZuU25Gd2xld25WQS14N29IYkkwb0Vqd25jdS1zSFp5N2dFVnBtNjFpSHl4UzgtWFMtbmtKcWJjQzlhck5Fd1FIa0Jmc3FFeXIxQUlZODJ5a2tac0FYMG9GdzBrQQ?oc=5",
+      "pub": "2026-12-01T16:24:54+00:00",
+      "id": "584b881179a4313c"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: DPP textiles",
+      "title": "Textile exports near $48 bln as sector speeds up green and digital transformation - Vietnam Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX0lHWVo4b0x3R3NJdjlZZDNOQmJnY25VejlPY1JlVTR0dGJ3QjRkeXVnZVR3WHR0RHpEQ2NWZzN0dkpxVlpOOHJ6bHowa2g5LTRLZVBGUGdPMjVKZGdGRXRMQmdVaVR4aWxvZ0JwRVB1UE1jTVJsbEloU3hrUjZycUxZT0JlUkFEazV3UUhDc3RXMlcxbThRck0tUE1QeWM4Q0J6dkdybF9CYm9m?oc=5",
+      "pub": "2026-12-01T07:30:00+00:00",
+      "id": "24fa4df87e9b26f8"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: DPP textiles",
+      "title": "TANTU successfully concludes seminar on ‘Indian Textile and Apparel Industry Under Present Geopolitical Conditions’ - Apparel Views",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa0g1eXNZaWNwY19zOFF2aXNKSjcxTC1uOTVTcXNmN2RwSmZtNFEySG9YbGtqZ1J5U1UzQ0lmWDZ0R0dCRlF5NDkzOFU2X0pJbG5wQzE1OXBUdzVlVzJpV3h2WHB5blVxOE01V2gzVVBDTE9HTnNzVVhXY1ktV19PTFYzTm5GSlYwcU95R2VKZENwdXhzWVd0Q0kzNHZaclVaNk5rUUlEMFQtSEZ2Tmh4RG5QMzJQM2FvUnJMZS14ZDdRNnVWU0pta1FCQ2xQQ080NEJ0S3hMaDFQUQ?oc=5",
+      "pub": "2026-12-01T10:21:10+00:00",
+      "id": "980973b2f929481c"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: DPP textiles",
+      "title": "Vietnam textile and garment exports are expected to reach the target of 48 billion USD - Apparel Views",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa0FjU0ZTaEdyWHF2aDhBMDNVM2FxcDJIWkVqcW5DdnNlc2ViRHJvQkJqdEY5aGJXNUlHUHNqcjBtZ2N1NmtpOTVIUGxvRW9wODhra281SVBrU09IcW9QTW9leE1wMEcyZ3h4VEtrZHRWZ2FqLWFEYThzTllYWFdZaWdDc1N0MTVvX29YXzBvUTRrLUM0LWNZVUs3OWhDYmVYc0tXbUI5RG9BbDBEQ2JFTmI4aVkwdw?oc=5",
+      "pub": "2026-12-01T11:05:38+00:00",
+      "id": "cff9e89069a21ee2"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: ESPR garments",
+      "title": "Fashion brands discarded 1,480 tonnes of unsold stock, first EU disclosures show - Fashion United",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUzY1b3I4TEJPbUpDbmdRVTZBRXVPSDl3SDY5bkpibGhpanVNckMxYTlOZXJSQTFwQnFSdUJwWm9XZ0M4VkRDQ3Y3S25aV1d2dXhfR0llR2xsM0s3eEcteWxJOTduLTV2OUhEUWtvaGhsWVUtd1IwbXhMeXpvTWNqZV9wd3Z3TEpkLThqZnFibmJiSm0yeFk2V0VrR3pFVnBvdTlFQlY4enVRdGtFMEJFcWliSHA3VzM5aFJVTms0YjRhRXIzamtMaFIyeGdYZw?oc=5",
+      "pub": "2026-12-01T10:27:09+00:00",
+      "id": "edc16e0060ccb91f"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "What the USTR Section 301 Reporting Says About China, Vietnam and Bangladesh Apparel and Textiles - WWD",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWVNiVjkwVERUZzRFVjAyUnNsZXN2engzOWExUEJxU18zTm84SEl0T1dSOVhsSDdUY2k5Wkx6WGZtTHdZczNlQmI3b3VqTFE5a0xxT2lUXy1hTVkzekUzX0NzNUJtRzBHX1ktOE9GczVLQVpYTDdKSXBsTzdpUTFtdVc2R01Mbi1lYk04NjZtalNKWHJfS0ZMcTQ4Q0liQy1FTnJ4NEZaTWpENmt0bEdET3pFZHJPS3hidmlTcm5R?oc=5",
+      "pub": "2026-12-01T13:05:56+00:00",
+      "id": "2e7b71db1c5108de"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "RMG exports see slight decline amid unrest; overall Nov exports rise 3% - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOE9JX2l6Rll2YW9fT1Q5NVpWZjR2Mkd2QjlJY3JfTVdBZHZ5R0lzMXZmZi1HZFQtdlYwdGxFYS1pQzZwRE16bk5raV9YcG0wOXRpRFhNaXVqU0EzbXJ3SEJ1ZlhnU1JRcnhGZGtQWU1ielRvOEtTbnIteTYxYm56X2hOR1JQdkoxRWNCVUlGLTNVSjBsQVVpbHFzcEFuVTYtTkxkdXVPbw?oc=5",
+      "pub": "2026-12-02T04:50:25+00:00",
+      "id": "29b5d868848a7e42"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "tExtended project delivers blueprint for circular textile ecosystem in Europe - Textile Today",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNXpxMVRmS1FLUnBpR3RndktqcFg1dTk1eFhDc0FSZVpUbWFSaE5MRjI4aG5DX2pYV3JRQ29RQWRjRlc5QzBrMEV4U1hRUTl4RkhiaXJMU2xXMi0xeWxrWmdsa2h0RFowcjg0Qk94MVlOcTBWR2UwZFB1UERNLXJIVDNZcmRsYXg4S2pvZ0hpTE1Wd3hvM1lxTllXWmNXd285XzF3alpLTnZhclE3T3c?oc=5",
+      "pub": "2026-12-02T03:40:31+00:00",
+      "id": "bf0402937915fb3c"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Global garment brands shift orders to India from Bangladesh - Apparel Views",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXFNRUY4d0d3R1FhSGxoRFFfMW1zZE1INWhMekdydWRlV1RhSlZFNnRFNTY0Qm8xZUktR19hQjFpdWtYUGdWS1VwWmZTek1pSzhheTRNaXhsUDkyWGxDT2Y4aDBhVGNkYWllZ0lhSGt3Q2UtaXdXNkMxQVNXSTNTYnNhRGE5bS1hdGhOQ0ViOWMwUQ?oc=5",
+      "pub": "2026-12-01T06:46:39+00:00",
+      "id": "78ba0332ab57083e"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Bangladesh’s exports grow 2.95% in November - The Daily Star",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSUhacFBnXzRiY2kzclNZMEVHQTlJeTAzaDdIRDJDQkVfcE9hWmJPMEZXOXJnZ2Q1YXBRUkFNX2FaSHVOUnZ2dDdwYzhveGhKNXdqYUhwV2R2d2g0OGtZNXhKcEhKVVlka2hKb0pKeUF3cXR0eWxOSzJsc09mOWlEYS1ZQV9Kc1pvbVZzRlZSUVhnZw?oc=5",
+      "pub": "2026-12-01T12:32:12+00:00",
+      "id": "c9b67a03e4ad7d4e"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Bangladesh garment industry: Some major buyers agree to raise prices slightly - Prothom Alo English",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sVzZiYU5QTHNxeWlLX05CZWxWZVp2UGZERVMzeTZyb1J2RzI1ZHRobFJ3NXFoTFNYbExKLW1ZQTNOU2VWSG1OUXQyWTFYMlktOTA2QWg3Qk1xdDZ1R2NIStIBbkFVX3lxTE5yWkx1VnRPOEhKUGJtSTIyMTNLWmpOUWc1aEszSXBqWW1aVXZGQzNyQldyUGJOQVM1ZW1KX2xUVWdEVDAxcGdnU3ZEUUpEdlJlNDZELURXbFlaVWFvRVdwWjRqeXV5cUUycGNXTDh3?oc=5",
+      "pub": "2026-12-01T07:11:49+00:00",
+      "id": "ac152ddf195fc0eb"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Decathlon keen to expand long-term investment in Bangladesh - Bangladesh Sangbad Sangstha (BSS)",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kY2I2eE5RZXlSWE9FU1A4dXJ2NEpLZG50Rk9sdV9kSnZxOWdKN2FkcUw1dWFNbWxYbGo3Ul9hN3JXem9sR0xyUnZuY0Y4T3dr?oc=5",
+      "pub": "2026-12-01T12:50:22+00:00",
+      "id": "2a49eb8453b9970d"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Bangladesh garment exports edge down in November amid labor unrest - Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZG00aWQ5OHdEVTcya2xqek1nNGJfWUUtdDM0OWhfN3ZsSVUzams0NWQxR1hEOTJzNzJpUlhVSzJ0RXZGemo4YjBBNmU1RmRHb1hFWWY1WlRZbDQtNXRfbWpybkl4c1N4Q1l4RFZFZTJTSTUyZnFpOXR5TnhRSnlWaXpvTjdWRVJncVhNVnFVNDl2bmFEeXJGZThRb0pjdw?oc=5",
+      "pub": "2026-12-01T13:11:44+00:00",
+      "id": "038af525ae153d03"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Decathlon reaffirms long-term commitment to Bangladesh apparel industry - Textile Today",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFNqenpLTHd2dnlsN2FZQzA1ekFWM1k5VVhIYXRfVzE2R1l1Nk9NYks4OGIxUjdlMXhqdGhCRzJuaW0tbWtXVUlhdlozOVVTdHR0Zi1Tc055ckRxa0Fycjg2ZGVIa2oxNmdCd0RaSGp3UTBWc0NpbUlYYkowbkhYcUxQR0JkNXp1QzhSelhsVlBJckRsSTRnWTNMeTRyU1N3ZlVoT01R?oc=5",
+      "pub": "2026-12-01T13:30:29+00:00",
+      "id": "26aa6c49bd389ca4"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Exports rise 5.31% in July–November as RMG and non-RMG shipments expand - Textile Today",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWkNKbElnRDExay1RYlhOc1ZoVFdEcmNEdXdoTE1nX2h0dmg2aXFvVUdSNmxzZlJDVGhQbWVrbTRyeV8xUDVGc0ZWcDBMb3Y3S2R6RWF0R0Z2dkNmS2U2bUJ2bE5GVkdjd3Y1U05QT2k5OEVudm1mM0twcFpPUWx2UlptcHY1dUVBa0ozZUVMWjNPQW5fcHZEeWZFQ1A0RFJiN05V?oc=5",
+      "pub": "2026-12-01T15:15:29+00:00",
+      "id": "53b25644179d87b3"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: BGMEA/BKMEA EU",
+      "title": "Decathlon reaffirms long-term commitment to Bangladesh apparel industry - Textile Today",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFNqenpLTHd2dnlsN2FZQzA1ekFWM1k5VVhIYXRfVzE2R1l1Nk9NYks4OGIxUjdlMXhqdGhCRzJuaW0tbWtXVUlhdlozOVVTdHR0Zi1Tc055ckRxa0Fycjg2ZGVIa2oxNmdCd0RaSGp3UTBWc0NpbUlYYkowbkhYcUxQR0JkNXp1QzhSelhsVlBJckRsSTRnWTNMeTRyU1N3ZlVoT01R?oc=5",
+      "pub": "2026-12-01T13:30:29+00:00",
+      "id": "26aa6c49bd389ca4"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: BGMEA/BKMEA EU",
+      "title": "Decathlon keen to expand long-term investment in Bangladesh - Bangladesh Sangbad Sangstha (BSS)",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kY2I2eE5RZXlSWE9FU1A4dXJ2NEpLZG50Rk9sdV9kSnZxOWdKN2FkcUw1dWFNbWxYbGo3Ul9hN3JXem9sR0xyUnZuY0Y4T3dr?oc=5",
+      "pub": "2026-12-01T12:50:22+00:00",
+      "id": "2a49eb8453b9970d"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "Decathlon reaffirms long-term commitment to Bangladesh apparel industry - Textile Today",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFNqenpLTHd2dnlsN2FZQzA1ekFWM1k5VVhIYXRfVzE2R1l1Nk9NYks4OGIxUjdlMXhqdGhCRzJuaW0tbWtXVUlhdlozOVVTdHR0Zi1Tc055ckRxa0Fycjg2ZGVIa2oxNmdCd0RaSGp3UTBWc0NpbUlYYkowbkhYcUxQR0JkNXp1QzhSelhsVlBJckRsSTRnWTNMeTRyU1N3ZlVoT01R?oc=5",
+      "pub": "2026-12-01T13:30:29+00:00",
+      "id": "26aa6c49bd389ca4"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "What the USTR Section 301 Reporting Says About China, Vietnam and Bangladesh Apparel and Textiles - WWD",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWVNiVjkwVERUZzRFVjAyUnNsZXN2engzOWExUEJxU18zTm84SEl0T1dSOVhsSDdUY2k5Wkx6WGZtTHdZczNlQmI3b3VqTFE5a0xxT2lUXy1hTVkzekUzX0NzNUJtRzBHX1ktOE9GczVLQVpYTDdKSXBsTzdpUTFtdVc2R01Mbi1lYk04NjZtalNKWHJfS0ZMcTQ4Q0liQy1FTnJ4NEZaTWpENmt0bEdET3pFZHJPS3hidmlTcm5R?oc=5",
+      "pub": "2026-12-01T13:05:56+00:00",
+      "id": "2e7b71db1c5108de"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "Global garment brands shift orders to India from Bangladesh - Apparel Views",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXFNRUY4d0d3R1FhSGxoRFFfMW1zZE1INWhMekdydWRlV1RhSlZFNnRFNTY0Qm8xZUktR19hQjFpdWtYUGdWS1VwWmZTek1pSzhheTRNaXhsUDkyWGxDT2Y4aDBhVGNkYWllZ0lhSGt3Q2UtaXdXNkMxQVNXSTNTYnNhRGE5bS1hdGhOQ0ViOWMwUQ?oc=5",
+      "pub": "2026-12-01T06:46:39+00:00",
+      "id": "78ba0332ab57083e"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "Exports rise 2.95pc in November - New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQnIwMUNWUmF0WVYzOE1xcmthOGRTejJHMGFsbVhXQ1MzQ0pLNEtwcVRUUC0tSUkwZU5KQk9mRm9VS1ZEMERtYjdMNXdTSU9jQWZBR0ZBLU94QW1qOENBMkluRW1seFhUbXp0MTRUd2hDQnFycWtFTHBoSUhOTGJqQ1liQWxBTk56dlE?oc=5",
+      "pub": "2026-12-01T18:05:00+00:00",
+      "id": "7929c7392726567a"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "tExtended project delivers blueprint for circular textile ecosystem in Europe - Textile Today",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNXpxMVRmS1FLUnBpR3RndktqcFg1dTk1eFhDc0FSZVpUbWFSaE5MRjI4aG5DX2pYV3JRQ29RQWRjRlc5QzBrMEV4U1hRUTl4RkhiaXJMU2xXMi0xeWxrWmdsa2h0RFowcjg0Qk94MVlOcTBWR2UwZFB1UERNLXJIVDNZcmRsYXg4S2pvZ0hpTE1Wd3hvM1lxTllXWmNXd285XzF3alpLTnZhclE3T3c?oc=5",
+      "pub": "2026-12-02T03:40:31+00:00",
+      "id": "bf0402937915fb3c"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "RMG exports see slight decline amid unrest; overall Nov exports rise 3% - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOE9JX2l6Rll2YW9fT1Q5NVpWZjR2Mkd2QjlJY3JfTVdBZHZ5R0lzMXZmZi1HZFQtdlYwdGxFYS1pQzZwRE16bk5raV9YcG0wOXRpRFhNaXVqU0EzbXJ3SEJ1ZlhnU1JRcnhGZGtQWU1ielRvOEtTbnIteTYxYm56X2hOR1JQdkoxRWNCVUlGLTNVSjBsQVVpbHFzcEFuVTYtTkxkdXVPbw?oc=5",
+      "pub": "2026-12-02T04:50:25+00:00",
+      "id": "29b5d868848a7e42"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "China is target, but Toyota and Hyundai are in firing line: Why EU’s ‘Made in Europe’ push could hurt Asian automakers - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQODRLQnRCd0xRVk51ZXpYRFJnSmZtSDFfTGE4VkZaQjl6RlVWVlZqcllQR1dyNFg1MU84SWFSVlVidmNZcVlDTTNWdDZaZ3V5eEt4NExGdjRmcXhDT3dqV0gtN2UyLXhTU3RhdDJxYXFlM3ZERU9XU1dzYlh3ZjlVOV9Vejk1TmZVaXBKbUZYZF91bmkzaXNnTGw4bkwxTVpaZFRDTXZIQmhoWkYyNG9kQmZfV2xLTGozNV9OR3Zlc1lBVFpxcnVfeUZlNmpLek8ydTByQ2hDTU1KV3JZWnlQMlFRNHlKM05tM1N4b09vSlIxeTRpMlJUcXF1Y19JNTBOMW9R0gGDAkFVX3lxTFA4NEtCdEJ3TFFWTnVlelhEUmdKZm1IMV9MYThWRlpCOXpGVVZWVmpyWVBHV3I0WDUxTzhJYVJWVWJ2Y1lxWUNNM1Z0NlpndXl4S3g0TEZ2NGZxeENPd2pXSC03ZTIteFNTdGF0MnFhcWUzdkRFT1dTV3NiWHdmOVU5X1V6OTVOZlVpcEptRlhkX3VuaTNpc2dMbDhuTDFNWlpkVENNdkhCaGhaRjI0b2RCZl9XbEtMajM1X05HdmVzWUFUWnFydV95RmU2akt6TzJ1MHJDaENNTUpXcllaeVAyUVE0eUozTm0zU3hvT29KUjF5NGkyUlRxcXVjX0k1ME4xb1E?oc=5",
+      "pub": "2026-12-01T15:23:17+00:00",
+      "id": "b72f223955fdbc6d"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ফরাসি ব্র্যান্ডের জন্য দিনে সাড়ে ৩ লাখ পিস পোশাক ও জুতা তৈরি হচ্ছে বাংলাদেশে - প্রথম আলো",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10eEprRUFFUENHcThXU21yVlhfeVpWT1BZdV92MTh3VVYzLUYwa0Q1c3E3T0NGMWlBUW93TWxyOEg0c0xzVmhNN29OUVhLYWNrMXN1aWludGJVV2hCeVFwYzFCb2RfNUpWeWtrQUN0bm9wY1plaXdyONIBeEFVX3lxTE10eEprRUFFUENHcThXU21yVlhfeVpWT1BZdV92MTh3VVYzLUYwa0Q1c3E3T0NGMWlBUW93TWxyOEg0c0xzVmhNN29OUVhLYWNrMXN1aWludGJVV2hCeVFwYzFCb2RfNUpWeWtrQUN0bm9wY1plaXdyOA?oc=5",
+      "pub": "2026-12-01T13:48:00+00:00",
+      "id": "1ef02ef8ad81e859"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "কারখানার অস্থিরতায় নভেম্বরে পোশাক রপ্তানি কমেছে - SAMAKAL",
+      "link": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxNRko5WTFmbzBETXJUMkZIeURMZ3VWdVBmRlFLLVNUaDQ4bjBtcVE5QlIwb3ZWZE80SHllNnRHTmNzNkVvaDluU1c5dTQ5aUhqN045Yk0wNUtwMG4yZm9LSVAtaDNRVzV4Y0dVeXFoYjFnX3V3WGhONnNVUDV4TnBXa3hQRHRidlpUWFdMMElwYTNNRUFNdl9hMWF0dWpmS29NOVZxWERDMUliQzcyX1otMFZyM09JWUdqanFxMHVoUzlJYkZIZTZOejZYa3ZMNl84Q195UU80QVo0eUZ5ZkN3XzNuQkhLSmNNdDBJamJvVkNWVlJ6eEZsT182eEU5VDdSTkdnVGxwclV3NUsyQVJma1QzQWNPQzQwYmd2LWpOSDF3S19WR29NVkhLUVZEbzhMOXk5WjBDbFhGYTJhSjZSVThpQmZwWUlLV1c0blpfQWNFZDJSMjBnMVI0VWJMM0Z0V3hxNWJVMTI1Y21EWUpmc01IOU1KZklaSGJkU0FUQndTWE1jaUFid200aVdDM09FUE9FN2Jid1lQVGpBUl9sRXF5am4tZzZrc3RjZGoxelpMT3kweXM0NE9td0VlYXlxSm1ZU1pTTUpEeWIyNVM3T1cxNzhiR3V2RDM1MHlrZy1OQzlhUUV2OEwtLTlna245N091aXE4WWlNNi1mQU1aQzF4MnpOei1QSW9TQno4QkFhQm5GXzhBbDcxRUdPbnNZNEpUWE85VFZYd1laeGJMTzBzNFRiMHR1RVVFWV9nMEpzZUdNNXI5Ni1sWGtBcVA5MEhtRURERQ?oc=5",
+      "pub": "2026-12-02T02:00:14+00:00",
+      "id": "58e5378c553df7a3"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "শ্রমিক অস্থিরতায় পোশাক রপ্তানিতে ছন্দপতন - Jugantor",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xeVpTREdBSGc1dkNOVWlXYmZ3cmpqeHR2ekc2NF9DR203Z1JSODdoU1NWUWk4OUFYYzRaMFg4NDdTQnpvaXAwc0d4ci1TeFdTbXd3?oc=5",
+      "pub": "2026-12-01T14:59:00+00:00",
+      "id": "cb0f6049d64ff35c"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "বাংলাদেশ থেকে ৬০০ মিলিয়ন ইউরোর পণ্য রপ্তানি, কর্মসংস্থান দেড় লাখ - কালের কণ্ঠ",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DVjRid3FUTnVDY2J5N2I4b2RxSWtLX1lqSl9TdUZGcldQamF6Z2V5b1ZJclFVR2ljaG1sbTRLeGh2bDUwWVBvNlhmbXVSUXVsM3BtYlRLWm9pWUhaZGRsbXFNVFB0dGktazQ0NU9rTQ?oc=5",
+      "pub": "2026-12-01T10:56:29+00:00",
+      "id": "62fa5bc0c88f77a9"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "২০২৬ সাল নাগাদ বস্ত্র ও পোশাক রপ্তানি প্রায় ৪৮ বিলিয়ন ডলারে পৌঁছাবে বলে অনুমান করা হচ্ছে। - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sWXVBTGx0Z3ZSZnY0Y1Nxa2tQZmJJcm1KVWdsNUoxamtaa29faE10RDBqcmRITDIzNDRzTEpEQnVtQnRNX05kTTVQbm5FNUxpb3paQnNpSVNQSXBfN3g4ZTFHLXhyR2VmOERiaFBDR0NpX05zWmZPQVdFb2V5dw?oc=5",
+      "pub": "2026-12-01T10:29:31+00:00",
+      "id": "d274102d73f90fea"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "বাংলাদেশে দীর্ঘমেয়াদি বিনিয়োগ বাড়াতে চায় ডিক্যাথলন | বাণিজ্য | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCUUpodXBja29HYThQWkdhX29IRnY0U015SG9iUDc5NVRZZnJuVUdmUVh4eE5UeEJWSF9hMDJqR0pDVHFyQXBwdzdNMWxwallFazdYTTV3?oc=5",
+      "pub": "2026-12-01T12:11:00+00:00",
+      "id": "eb4f9b9c95a6f303"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "বাংলাদেশে বিনিয়োগ ও পোশাক সংগ্রহ বাড়াতে চায় ডিক্যাথলন - Bangla Stream",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TV19XaHpnQUhTam9iOUZiYW85eEx6QVRrVG5fYkxucmU5ZGttaVpDdHhzWjBPSGRfVldhUnRTeThkVzc2ZldveWpVdnJYaElUWV9TeEFwd3U?oc=5",
+      "pub": "2026-12-01T16:01:00+00:00",
+      "id": "d454e040d470eaf5"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "বাংলাদেশে সোর্সিং ও বিনিয়োগ বাড়াতে চায় আন্তর্জাতিক ব্র্যান্ড ডিক্যাথলন - Bangla Tribune",
+      "link": "https://news.google.com/rss/articles/CBMi_gRBVV95cUxQYlVMNWRFOVU0S0cyd1p3ZHY2TnpWOVhhX1A0MTZSUDFwVmVHaEY2a2NqeWhBaHR5Tk9VU01DdHhWVmIzdmJkbjdXeUNnalBrWGRQejA5MWVqSXVXb013YWg5OGxRQTNhZ3p2VE10YmVYOUppWWlpeVphZnZXbi1mem1DREltbXlrR2RZVWl5YU90TmxERGpKTTV6YktMQ0V2NmVLSnE2T2FtcWVKQlluVmh0ZWlOcndKV2tVVlRnbWVhbkkzLUVzcFp5dS02ejZ0NXBuZ3VUT1U3WWtMVzNLYzl0dDRfeEdLb0xmQ2FwWTV2R1FIX01abFo4cDZ2enJzUG9wM2NUUnhYdHFCNERoRGRuOGc0bUJEeTJtSFdmX2xVeXBEVHo5TERoNzF3VHl0WnIyUWFyS1oyR2ZYVU0wVW1YMnZobngzVWl0U1ZreWNpeTNnU1NFLXNyaFZwMVJtWDRVWjJVM0xJdXRINmk1ZFViTlNZUHgxSHpGUy1vT051eUg0elp0RnBuRVBzVnk4ZnhRVURvRHRKSjFtdk84QzVmLWRTX2hySFJLRjdqZmh5bm10bWVSWnVqV3VYSHJVTGhCV0h1OERhVTIwM0V2VXA4aHlwR2tkeXRpX2s0aFI3LXk3R3dSOWVZQVpFSTNPNkpfNWpFcVE3b3BjOUY0SVdKUEZKTm42a0ljemdVR1hwN0wyZG9vLVhmOHpHMlpJdlRKaHRPMl9LR09JZHNLdHBWY3ZaZ2I1LUM5cm5PamplRkpxVWZTRWxfZ0wzSUhLbkM2TGU1enBuU3pqeWlqVjZkRC16VTBSa0ZDRGVUaXZRTDlBZjR0MWVUS214QdIB_gRBVV95cUxQYlVMNWRFOVU0S0cyd1p3ZHY2TnpWOVhhX1A0MTZSUDFwVmVHaEY2a2NqeWhBaHR5Tk9VU01DdHhWVmIzdmJkbjdXeUNnalBrWGRQejA5MWVqSXVXb013YWg5OGxRQTNhZ3p2VE10YmVYOUppWWlpeVphZnZXbi1mem1DREltbXlrR2RZVWl5YU90TmxERGpKTTV6YktMQ0V2NmVLSnE2T2FtcWVKQlluVmh0ZWlOcndKV2tVVlRnbWVhbkkzLUVzcFp5dS02ejZ0NXBuZ3VUT1U3WWtMVzNLYzl0dDRfeEdLb0xmQ2FwWTV2R1FIX01abFo4cDZ2enJzUG9wM2NUUnhYdHFCNERoRGRuOGc0bUJEeTJtSFdmX2xVeXBEVHo5TERoNzF3VHl0WnIyUWFyS1oyR2ZYVU0wVW1YMnZobngzVWl0U1ZreWNpeTNnU1NFLXNyaFZwMVJtWDRVWjJVM0xJdXRINmk1ZFViTlNZUHgxSHpGUy1vT051eUg0elp0RnBuRVBzVnk4ZnhRVURvRHRKSjFtdk84QzVmLWRTX2hySFJLRjdqZmh5bm10bWVSWnVqV3VYSHJVTGhCV0h1OERhVTIwM0V2VXA4aHlwR2tkeXRpX2s0aFI3LXk3R3dSOWVZQVpFSTNPNkpfNWpFcVE3b3BjOUY0SVdKUEZKTm42a0ljemdVR1hwN0wyZG9vLVhmOHpHMlpJdlRKaHRPMl9LR09JZHNLdHBWY3ZaZ2I1LUM5cm5PamplRkpxVWZTRWxfZ0wzSUhLbkM2TGU1enBuU3pqeWlqVjZkRC16VTBSa0ZDRGVUaXZRTDlBZjR0MWVUS214QQ?oc=5",
+      "pub": "2026-12-01T17:08:38+00:00",
+      "id": "766f98afb8558dba"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "বাংলাদেশে দীর্ঘমেয়াদি বিনিয়োগ করতে চায় ফরাসি ব্র্যান্ড ডিক্যাথলন - Jagonews24",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WVEpnNHpacTNqM01Md0FSOHVGa0YxQU1PYXpaV0RkQXNabTBLTmQ5SVBaUXU3RkFsaHpuU2R1aUZGUGIydlRoSW84LWlkenFkZVh5Rnl0Z1p2Xzg?oc=5",
+      "pub": "2026-12-01T10:50:32+00:00",
+      "id": "44abdc89fa7aa0e8"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "শ্রমিকদের আন্দোলনের প্রভাবে পোশাক রপ্তানি কমেছে সামান্য - প্রথম আলো",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EVVg1TERUOGtvTTlmcEo1YXEyZEZYR3JMcmdQeTM2LTBfN3Z3UTA0Tnk0LUpUbHQ3MXM0NXptWl9iaC02STZ1S0dCeG9VMjJkODJIY243UGJsYTZ1bk9QTk9STEJ3UdIBc0FVX3lxTE1hbG5ZQkh3QmhJSDA2a2lyV3JSdjJEYmtWOHNzQ0tub1BET0EzblNrTk5XN3NkTU5Sd2lNYVBfWW1WNDk3SzlMNUo5Tng1VFJwSEFsX2NDLUFWaWFFMTRnWVZVaVFDTE1XanU0VFlKTy1nRDQ?oc=5",
+      "pub": "2026-12-01T16:45:25+00:00",
+      "id": "f27cf036f75075fc"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "নভেম্বরে সামগ্রিক রপ্তানি বেড়েছে ৩ শতাংশ - https://citizensvoicebd.com/",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEUVNiQWZSWE5ZaFVRZlFwY1pyRmNuMmxDRGZUc2pTSnpTMkMwY1E5Slc1NVZCX0VxTnNWYkl6b29hcVdFd09PNHUxQllQWnhINjZvMVhB?oc=5",
+      "pub": "2026-12-02T05:15:49+00:00",
+      "id": "fa0abc06b1079586"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "বাংলাদেশের তৈরি পোশাক খাতে কৌশলগত অংশীদারত্ব বাড়াতে চায় ডিক্যাথলন | শিক্ষা | সর্বশেষ সংবাদ | আজকের খবর - বাংলাদেশ বুলেটিন",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxWFZqYUQ3YlRnUENITU5XUTBfRjZyZnZFR29DU3NQVVRHWHVtNG5SVGoxXzNUYkkxOVNfenFjS1c3cVRzTXFBWGVkUnFoN0NscktKZVhR?oc=5",
+      "pub": "2026-12-01T11:18:00+00:00",
+      "id": "2eb50d416881af3c"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "পাঁচ মাসে রপ্তানিতে প্রবৃদ্ধি ৫.৩১ শতাংশ - Daily Kaler Somaj",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9feExCS01YMk41djNjSWRCdzRjdDV0NW9sandIV2swSGpMczI3XzJfeEZsR0JNZ1FSVHVfclhENl9CSG43TFkwSlJUbHF3YWtvOXVaY1lyTG4?oc=5",
+      "pub": "2026-12-01T15:40:00+00:00",
+      "id": "14707a012d4f6bef"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "বাংলাদেশে দীর্ঘমেয়াদি বিনিয়োগে আগ্রহী ফরাসি ব্র্যান্ড ডিক্যাথলন - কালবেলা",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LX1hUcGhRVXNqSEx1ZnJGdzZSRnNBOGtjVlZaTk85RHRHLUZEYUhDdV9vd2dHamludzZlVmNYVWszaE0wTHZOZ1lQcTRkSzNiT25PSkNuQQ?oc=5",
+      "pub": "2026-12-01T13:42:45+00:00",
+      "id": "69933de8fd3b6cd6"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "সুতায় ফের চালু বন্ড সুবিধা, বাতিল হলো আমদানিতে কড়াকড়ি বিধান - News Bangla 24",
+      "link": "https://news.google.com/rss/articles/CBMirwVBVV95cUxQQ1BEX1NiRjl2OXBLbGxLSk9OVEVHMWlUcGdyZmpPbEtuczZpNzdaRmd0bTU3UkRWRFEydjN4MC1ObGxmajBrdFV4Qm9nY0o0NHhEcUJBeGp2NmZ4NmcyWFZHRlRTaU5XTGt3RlZ6OEVUWlJhVURlR0ZZb3cyc1pBVWVlT1UtWFpUbXVkeFM4V1FEakpOU0VielJBdDhVU3RmU0hvSmUxdGhhenJvT1hweUgxeG1OY25vNXBldFZfMldqVXRuREZkLUVNUmtUeFdRaEpab00xYi1HcWRtZ1JrbXFZalJYWFFLeVJORXZKUkJNN2VOU0loaVNSQXBOZUNZM2lvWWw5WUluS0xaVm1FQTVoendZb05DcGFuc2pVUkhDVVFxOHZkSGdHZ0lkNVNYSkRHWmVoSU9RT1F2UXp4TlNBaEhEYV9MWnQwcVlEbk8wME5SRG5EbjJrTy1IUVA5RnowcFkzelFoNkM1bFJpOXBmQzN2T2x4UGJMQU1wQkZqZFc3OUlDTW5JM0VOWjhwcENpNkRqaDNTNkt2Q0xwWWQ1NDRYT0dITmFOLTFSQXpGd1M5bTJhZnpLbWVQTUsyejNGekREc1pOWWtNNlJYSWd1MDMwUzhMdjVEOFVQd09qMjlKTWI4ZE5CTy1KbTV3TFJTaktndlpCck1EakZJdjE5eUVoUnR3VFlGM1RpZ1dYTmJKVmp4VVN2WXZfQkJhdlUzSXM5cU1ma1JVOG1YckFiZlpVeXZuUGFUZkxMZnAtRUZPTS1YNEFqUXhteE5jMU9kaXV3RFF3VHRvNnJ0WVVDX0pKX3VZVHp5aWxaQW1zQWlTaHR4dTZDZEpQS2tQazl2cUJsNUo0WW54dDVuTUdpMUVPRldKUW9nX2ZVdk9RbTE5NDJ1cXhEb1RkbGc?oc=5",
+      "pub": "2026-12-01T18:42:00+00:00",
+      "id": "52c70e50ff8f677f"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ফরাসি ব্র্যান্ডের জন্য দিনে সাড়ে ৩ লাখ পিস পোশাক ও জুতা তৈরি হচ্ছে বাংলাদেশে - প্রথম আলো",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WYjhpRWxvY3BwMnZ6dXdyMnlPYmJBLXVNUW5MSjJpOHcxMDAzT3AtMmRSVVMyUUtWZWs0VzU4TVNQbHJkbF92VktYbkN0dVUzSkxEUmM5N1RhUzFWMF9hQ056eE5RUdIBc0FVX3lxTE5yNTN5Vk1rYk1DZWlUMkVjeHFTVkEzeW5jVGN3LWg4SHI0dVFMcDl2SGFLZGdrazB0SXhKZ01yQ3EwZTVtX1R2dWNkSWQ0Q3pFNlByNzl1Z3dKRnNuOVpCQWpMOVNhamFWbDc3V3Jfd0p2d0U?oc=5",
+      "pub": "2026-12-01T13:48:47+00:00",
+      "id": "fc2b6887f8e93271"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "পোশাক ও স্পোর্টসওয়্যার খাতে বিনিয়োগ সম্প্রসারণে আগ্রহী ডিক্যাথলন - Dhaka Mail",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBaRGJoajVvNGx0OUJFYndkMVd4cUJzaDJaZ0oxa01heFRvRGQzX1JabVVaaE1KaWpKMl9JY1hSTEtTWTlUZEVwYlM3UUnSAVJBVV95cUxNOHNEYTBKYzItbUExNXdoZi1JR1gwZnVwRjhFLXlZSGJydS1ZSXFOMXFheWRPR3h4REtwcW51WGZYVHBIclBaU3F4RlpqU2dzNnlB?oc=5",
+      "pub": "2026-12-01T11:32:23+00:00",
+      "id": "b00db6085bc740a9"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "বাংলাদেশে বিনিয়োগ সম্প্রসারণে আগ্রহী ফরাসি ব্র্যান্ড ডিক্যাথলন - dhakapost.com",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zSFdUVW9GMnpHa3ZRWXZzWjJhd0tLVXA1UlJEMjNVbnpxd1hKTFA1bTNqQUJQcHpQdFQ3Q1kwQ3BXd081ZE5LYnNTQmtaR1lXVHc?oc=5",
+      "pub": "2026-12-01T11:09:07+00:00",
+      "id": "85fae73a4e445e45"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "পোশাক ও স্পোর্টসওয়্যার খাতে বাংলাদেশে বিনিয়োগ বাড়াতে চায় ডিক্যাথলন - Orthosongbad",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOYnVMZDdwbXowVVAwNVAtT3hsT0M5WmZ3eVNMekIxZTlqN01JcHZUSlN0eF9XNGk2TEhjSjloVTdLb1B2SDNlcFZGLUhFeTB4cHcwaWpfYVBFc2sxcEpFZlFVQ1V2ZXQza3l6anpHbk9mZ3JyZ29yNGl5Q19aNTNsWVRKTWs3M1E5V253NnhKdjdWNUxfREJuM2J2YWp5ckdDVTZCQVh2a3dHRnBHUkJyS1BuVVRobDlaVEMwakZpMC1aX2g4YWg4aVFNcVlTWG1wd0dPdGpaV0s4XzBKTUpNR24zTTJiSVoxYlhJUm5hcndBTjBVZXJ6WHZVd05XOXNrbnNTcVdqVzJEakhYZVpON2djNl90cnNfaWFUN3NxNGprY1FhRGpjbktVMzlRME1qRHo1LU9PSC1vWUVSQzRlaFhwSkx2bnZKQ2Z5RNIBzAJBVV95cUxOYnVMZDdwbXowVVAwNVAtT3hsT0M5WmZ3eVNMekIxZTlqN01JcHZUSlN0eF9XNGk2TEhjSjloVTdLb1B2SDNlcFZGLUhFeTB4cHcwaWpfYVBFc2sxcEpFZlFVQ1V2ZXQza3l6anpHbk9mZ3JyZ29yNGl5Q19aNTNsWVRKTWs3M1E5V253NnhKdjdWNUxfREJuM2J2YWp5ckdDVTZCQVh2a3dHRnBHUkJyS1BuVVRobDlaVEMwakZpMC1aX2g4YWg4aVFNcVlTWG1wd0dPdGpaV0s4XzBKTUpNR24zTTJiSVoxYlhJUm5hcndBTjBVZXJ6WHZVd05XOXNrbnNTcVdqVzJEakhYZVpON2djNl90cnNfaWFUN3NxNGprY1FhRGpjbktVMzlRME1qRHo1LU9PSC1vWUVSQzRlaFhwSkx2bnZKQ2Z5RA?oc=5",
+      "pub": "2026-12-01T13:58:01+00:00",
+      "id": "caa9927f7afaed83"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "পোশাক কারখানায় শ্রম অসন্তোষ ঠেকাতে মালিকদের নতুন নির্দেশনা বিজিএমইএর - protifolon",
+      "link": "https://news.google.com/rss/articles/CBMitgZBVV95cUxQUUlxaC0tRTBOSEJBbEx5Yjl0SXhNR21rQmNXdFdDVDRNNTlheV83RmJvc3dBdGlQaFVtQVlqRENuQzU1dl82VWxNUWdZZVhNSkdHWmNfenJ2U1NJVGhzZjNOdUR5VnQwUjZBV0xEMWlFb2szQUVYcjRnRzA1Ql85VDE5MnVEbG9OMEdlcmNsLTIwZ3FaQnFBTFdzYXpPWjJ3M1ZKVXlhZG9MME9Wa3hNR3BCNlg2QjZDemJHTHFreEhWN0ViM2thczhJQkh2aWVMYUE0TWZfNHBBWTZNNWtxcFZxN3ZfR3dEM1QwSGlySlR3Um8yczdXVUdCREFlY0tvSWx4cENzX0t2NEFZRDV5aHpnU0VRWFFqU1JFcEItWVFXMElNLUhYV3ZqMURjRXBNcEFjaHJOeldOTzJPNDBmXzEtQzBwY1NScE9ENFo5Y0lLVFNLTXhPV0VEUEUzenJuNUZ2VHdLUWhJWmZiTFJGNW1NSlM0c1BKZVMzaVJvMm5kMmk4STBDaVN0eGlvUnJDN01KbzVDTFpRRjUzVDdxWHVBTjUybVNES2IwaXptUHpMVDhEX2NYcU5faWlfR3VkSk5oNGk4LWg0UnRzZE1hSVRJMEpUb3FFdEVoZjYtRUFpMFhWd3VFOXk0UHVjcVNWWG1mUGtQcDZnS2NyNnNwTmVhTnY2aFE0U1pXaGNWYXRnYjhyR1lWbjhJS25CNFRkWVFBVFo5alhXd0ZwSVRPa0xSenYyc1pILVNmX3ZteWtWUFdHd3ktbzQzeFk2ak51Zy00TmdVUERxTnJ5WU5WdjFtUTlfWW8xdC1CTzJKeFphaW9iMWVuNEZ1LTl1Ymw5V2tkTzN5YVctYm5RUzhTQ29rdWJwOFZMWTBFZzBPNXZRRE1mN2NCLWhaUVJMY0NZVEFrTHdydTg5eHZzTHVqY3NacTBCWkRnSS1scXVzdWRnZzlOaHlyX3B1Tm9TT3BOa1FjMGwwbFZkaTZGNElLZ2x2LW5yVk9sZ0l3dVg5bVIxeWlHa3pNd2JjTDAxWmYyd1cwa3N0R1BCaEdGRnVuSUFNV042OHU1UFBsZzIySWtsX2tfaHc?oc=5",
+      "pub": "2026-12-02T05:12:58+00:00",
+      "id": "c9ca819f30e8b3c0"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "শ্রমিক ছাঁটাইয়ের বিষয়ে কারখানা মালিকদের সতর্ক করল বিজিএমইএ - Banglanews24",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0SExCNk44NFlQaEpkbFJPLUFNTzVlUy1DeTlRVjRpQ0pDR0FpWDF6OGpGd3o1cFdLa1BuRWIzVGtRb2RHdmdpMkF2M3A4UGJyX3BEVTdjelZVMFBHZkF3VW5ld1BGaFFDQm1aUEhZel91UHcyMWI3OTd6OA?oc=5",
+      "pub": "2026-12-02T03:59:05+00:00",
+      "id": "5411a48a40dbdb84"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "দুই পুঁজিবাজারেই ঊর্ধ্বমুখী সূচক - কালের কণ্ঠ",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHMkV1bE5vOURaRkZTTkJYVU5peXlJSUg2OUw5ejR5MVNOcmZ6bjhzbDVOcmdNUXNleFI2a0VLcFNPZUp2MEQ0S0ZzdmJTYk1qdXBCRUdIeUVTbDQ4WnRpU1ZxbGNWSU05b2MyQWtXRQ?oc=5",
+      "pub": "2026-12-02T05:00:11+00:00",
+      "id": "bf81879263434b43"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "বিজিএমইএর সঙ্গে বৈঠক, কর্মসংস্থান ও সোর্সিং সম্প্রসারণে আগ্রহ প্রকাশ | অর্থনীতি | সর্বশেষ সংবাদ | আজকের খবর - বাংলাদেশ বুলেটিন",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UdFFjTnRMdDlBSW9WNzVTOGFFWjBJeENIaThHTTJJY0dRTGxzWUFQN3k1M0I5T0NSSGNRRC11Z1RadGl1emkyeFRBU1VPNXJNUmJacUNB?oc=5",
+      "pub": "2026-12-01T12:45:00+00:00",
+      "id": "a26f2ed4109b71b0"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "ফরাসি ব্র্যান্ডের জন্য দিনে সাড়ে ৩ লাখ পিস পোশাক ও জুতা তৈরি হচ্ছে বাংলাদেশে - প্রথম আলো",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WYjhpRWxvY3BwMnZ6dXdyMnlPYmJBLXVNUW5MSjJpOHcxMDAzT3AtMmRSVVMyUUtWZWs0VzU4TVNQbHJkbF92VktYbkN0dVUzSkxEUmM5N1RhUzFWMF9hQ056eE5RUdIBc0FVX3lxTE5yNTN5Vk1rYk1DZWlUMkVjeHFTVkEzeW5jVGN3LWg4SHI0dVFMcDl2SGFLZGdrazB0SXhKZ01yQ3EwZTVtX1R2dWNkSWQ0Q3pFNlByNzl1Z3dKRnNuOVpCQWpMOVNhamFWbDc3V3Jfd0p2d0U?oc=5",
+      "pub": "2026-12-01T13:48:47+00:00",
+      "id": "fc2b6887f8e93271"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "বাংলাদেশে দীর্ঘমেয়াদি বিনিয়োগ বাড়াতে চায় ডিক্যাথলন | বাণিজ্য | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCUUpodXBja29HYThQWkdhX29IRnY0U015SG9iUDc5NVRZZnJuVUdmUVh4eE5UeEJWSF9hMDJqR0pDVHFyQXBwdzdNMWxwallFazdYTTV3?oc=5",
+      "pub": "2026-12-01T12:11:00+00:00",
+      "id": "eb4f9b9c95a6f303"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "বাংলাদেশে দীর্ঘমেয়াদি বিনিয়োগে আগ্রহী ফরাসি ব্র্যান্ড ডিক্যাথলন - কালবেলা",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LX1hUcGhRVXNqSEx1ZnJGdzZSRnNBOGtjVlZaTk85RHRHLUZEYUhDdV9vd2dHamludzZlVmNYVWszaE0wTHZOZ1lQcTRkSzNiT25PSkNuQQ?oc=5",
+      "pub": "2026-12-01T13:42:45+00:00",
+      "id": "69933de8fd3b6cd6"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "বাংলাদেশে সোর্সিং ও বিনিয়োগ বাড়াতে চায় আন্তর্জাতিক ব্র্যান্ড ডিক্যাথলন - Bangla Tribune",
+      "link": "https://news.google.com/rss/articles/CBMi-ARBVV95cUxQdGhiV3VlZWZVcHhFM3I1a1lRMUYtWGcxeEQ1eU5GQThfMFpteTdQWGJyUWhWMEhHaUJRUHlyWGM2RFkzYjRucWZFVFhYODNOMnZOSmhUOHJkcFRJYXg1VzFJNTlsdFI1TEZJSTc3c09XMVBMbjN5b2VJUndlNTY2YWlwTzlKTXBMU0llMTdHdm9zR0RLQk9CcWV0NXlENHJZZHQ3cktUdDB3T1hkRG1Fb19PRDZNZ2FRX1dFMF9jd21FR2NqUXI2eTNiVUk5ejdadGxiTHZYYXVSUVFmRTdEQXExNV9ZeEFTZDlsb0libng2d1pZUEZCRmMzUUZ3eHo4c1RzZUI2eUMySkMxYnJsRnJndWJYSTVOY0lXZXBzZmV5UFBQNG1vZzhMaFI4LURXSWhkQy1PZ3hTMGVSVC1oVV81dzBVYnJHU1J0bXQxN3hJLUNsV2RMR3M4Y0FEU1NvUWZ2UlNGYk44WExmaTRtakFZMXowNEJLUzhvalpuOTJpQWlKQzFNYW5aNWxyZ1g0cHZMcGN6X0VxS0tmS21HQmxIemtxOVpWaHhSU0tEVGNMeGhmZ2FkRzhaY0FXd2Y4UE5UOXMxYUJIVDNwc0x5QmxxUDdmTXByLUcxQXc5b2Jtd29PcTdpcDE3TnZxNm04THpnclRCME05S1AxUGZFOU1yNWNUU2U4M1NxU0pRRmkxVm9uR0N4SGotUkxvNlJ2VjJZRjExYWx4Vm1fcGV3aWJJNlpCVFJYX0hTT0RTUHhveXBIdjJDLVNMeUxPWmdscW5mVmV5YUpnZ0JoZGxmbk5PUjhsQy1CX2hHNnY3elBXUkowWGtfTtIB_gRBVV95cUxQYlVMNWRFOVU0S0cyd1p3ZHY2TnpWOVhhX1A0MTZSUDFwVmVHaEY2a2NqeWhBaHR5Tk9VU01DdHhWVmIzdmJkbjdXeUNnalBrWGRQejA5MWVqSXVXb013YWg5OGxRQTNhZ3p2VE10YmVYOUppWWlpeVphZnZXbi1mem1DREltbXlrR2RZVWl5YU90TmxERGpKTTV6YktMQ0V2NmVLSnE2T2FtcWVKQlluVmh0ZWlOcndKV2tVVlRnbWVhbkkzLUVzcFp5dS02ejZ0NXBuZ3VUT1U3WWtMVzNLYzl0dDRfeEdLb0xmQ2FwWTV2R1FIX01abFo4cDZ2enJzUG9wM2NUUnhYdHFCNERoRGRuOGc0bUJEeTJtSFdmX2xVeXBEVHo5TERoNzF3VHl0WnIyUWFyS1oyR2ZYVU0wVW1YMnZobngzVWl0U1ZreWNpeTNnU1NFLXNyaFZwMVJtWDRVWjJVM0xJdXRINmk1ZFViTlNZUHgxSHpGUy1vT051eUg0elp0RnBuRVBzVnk4ZnhRVURvRHRKSjFtdk84QzVmLWRTX2hySFJLRjdqZmh5bm10bWVSWnVqV3VYSHJVTGhCV0h1OERhVTIwM0V2VXA4aHlwR2tkeXRpX2s0aFI3LXk3R3dSOWVZQVpFSTNPNkpfNWpFcVE3b3BjOUY0SVdKUEZKTm42a0ljemdVR1hwN0wyZG9vLVhmOHpHMlpJdlRKaHRPMl9LR09JZHNLdHBWY3ZaZ2I1LUM5cm5PamplRkpxVWZTRWxfZ0wzSUhLbkM2TGU1enBuU3pqeWlqVjZkRC16VTBSa0ZDRGVUaXZRTDlBZjR0MWVUS214QQ?oc=5",
+      "pub": "2026-12-01T17:08:38+00:00",
+      "id": "b29ace9995f447e5"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "বাংলাদেশে দীর্ঘমেয়াদি বিনিয়োগ বাড়াতে চায় ডিক্যাথলন - ডেইলি সান বাংলা",
+      "link": "https://news.google.com/rss/articles/CBMi9gRBVV95cUxOby1DZkRacGlwRGZYb29pZ2tNYjB0ankwZzdtQU5GaUJXdUNCU09KTVU4VUVhQWdKXzdqNm1xcnFFcUFXRTlXNnUzU2t6VFh5SWNkZ1VGZXUwTS1kdFdjUFdsOFE5YzBnSWNHTTZlbmNLa2FWdjYtdXNxRGxaT0RBMVNQc3pLYzZoODZVQ0E2bUFRU2JXdXdfZzI1QU5RU2hGSFNDSFdMSkdZd3V6TDdnWVZqc3hvMFhVTk5UUkVQSkwyWW9ZcHRJRXNJN2ViampycTg0Nmg1RnNab0pLR0ZEck9LTlJTdGlPeTl3WkhLU2t0QmhieGxaRFJTajhUcEdYVVJHa1dmXzFiejNRZTFzQWRVN21UNjBaenhiWGlSVl9EUnNZU3VCOVhzNUNhSEJ3ZVJBZFd4dDdKM1dqU2VrcnVjZjRsODlXOG1WcVhxcm9mS1pDQ2lEUTBneWJIMG4wWlU5Q3dWR0hTVGRvT0M1MktpOEdFdkdTZFVfVW13RXowbWF3Y2JnVW5VNERhaWpxcHhiUjZtaEJqTXVRcjlTSXluRVplNDBBck1fSzk5YjQyeXp2eHd3ajhyZURQUWxHSFRjLWFQRmpjMVg4NTRtVWZOMVF5WG83TnkxbGwxSi1VeDFMOTBwZjgwTWlLY0dMeEx2WjBYLXJRT3pNcUZaaGR3RXg1SVpyT2RtN2FGcktGS2RlckFKQVlnQmtMOG9vTVJITTNJM013aXVwY3J6YTRuYVNMV19GVHpMMTVSQmRTckxSeXpPSlFLUUV3ZWp6YVUyTkc5WjY3UjZLNmZmTW9mMkVsVldUVkNvVGU1eUI0Tk1wRmc?oc=5",
+      "pub": "2026-12-01T10:28:34+00:00",
+      "id": "dd8fad9e26a5d7bc"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "বাংলাদেশে দীর্ঘমেয়াদি বিনিয়োগ বাড়াতে আগ্রহী ডিক্যাথলন: Daily Naya Diganta (দৈনিক নয়া দিগন্ত) - Daily Naya Diganta",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uMV9xeU1DZ2VJNmc3V3UxOC1oTHBhV3BvM0pLRV9JVlFyZHA2MzE2dWp0cGhyVEw4ZzN3UXZ6Ml9rcnFqY2JnNF9kdjNwYTVfQlgxZS1Tc1pFUktf?oc=5",
+      "pub": "2026-12-01T12:29:00+00:00",
+      "id": "01a3adfb22ef22ba"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "বাংলাদেশে দীর্ঘমেয়াদি বিনিয়োগ করতে চায় ফরাসি ব্র্যান্ড ডিক্যাথলন - Jagonews24",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WVEpnNHpacTNqM01Md0FSOHVGa0YxQU1PYXpaV0RkQXNabTBLTmQ5SVBaUXU3RkFsaHpuU2R1aUZGUGIydlRoSW84LWlkenFkZVh5Rnl0Z1p2Xzg?oc=5",
+      "pub": "2026-12-01T10:50:32+00:00",
+      "id": "44abdc89fa7aa0e8"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "বাংলাদেশে বিনিয়োগ ও সোর্সিং বাড়াতে আগ্রহী ডিক্যাথলন - https://citizensvoicebd.com/",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ranBGUmhVUlBSNGVfOWtrSW96ZFBXMmxhNk5XZzgxVGhwMHFxcEZqT2x2Q2VObFM0OHNTenhrcklpYnVDS01xM2E2M1RJVWV2SjE1OFMwRHA?oc=5",
+      "pub": "2026-12-01T11:15:00+00:00",
+      "id": "77f74195cf43306d"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "শ্রমিক ছাঁটাই নিয়ে কারখানা মালিকদের সতর্ক করল বিজিএমইএ - Dhaka Mail",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QcWdOYjExeG16dU5NNzQ2X2E4RkNvR2ZXQk5FRFhmNTA1N05yYzRSV1h0eEhldVV0TjAyd19WRDN2aWRMM0o5Vk5lbmHSAVJBVV95cUxQdWxHbXNuZjNfWlR2eVp5Y1pycFBMYTFQRXl1M0xpcTcyU3lsM21oaXc4MFhTa3NHaUJaNFFwc2MydnNCbnI5eWIxTG9icTNKbXNR?oc=5",
+      "pub": "2026-12-02T04:23:00+00:00",
+      "id": "9ece487ebd8aa2cc"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "বাংলাদেশে বিনিয়োগ সম্প্রসারণে আগ্রহী ফরাসি ব্র্যান্ড ডিক্যাথলন - dhakapost.com",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zSFdUVW9GMnpHa3ZRWXZzWjJhd0tLVXA1UlJEMjNVbnpxd1hKTFA1bTNqQUJQcHpQdFQ3Q1kwQ3BXd081ZE5LYnNTQmtaR1lXVHc?oc=5",
+      "pub": "2026-12-01T11:09:07+00:00",
+      "id": "85fae73a4e445e45"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "পোশাক ও স্পোর্টসওয়্যার খাতে বিনিয়োগ সম্প্রসারণে আগ্রহী ডিক্যাথলন - Dhaka Mail",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBaRGJoajVvNGx0OUJFYndkMVd4cUJzaDJaZ0oxa01heFRvRGQzX1JabVVaaE1KaWpKMl9JY1hSTEtTWTlUZEVwYlM3UUnSAVJBVV95cUxNOHNEYTBKYzItbUExNXdoZi1JR1gwZnVwRjhFLXlZSGJydS1ZSXFOMXFheWRPR3h4REtwcW51WGZYVHBIclBaU3F4RlpqU2dzNnlB?oc=5",
+      "pub": "2026-12-01T11:32:23+00:00",
+      "id": "b00db6085bc740a9"
+    }
+  ]
 }
