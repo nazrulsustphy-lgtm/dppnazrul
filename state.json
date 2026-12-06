@@ -1,68 +1,5 @@
 {
   "seen": {
-    "5283d8d36eafaca2": "2026-11-06T20:17:14.053833+00:00",
-    "13c78c61dd78b0d3": "2026-11-06T20:17:14.053833+00:00",
-    "3a9c0891cbdc82c7": "2026-11-06T20:17:14.053833+00:00",
-    "6a43f8330c221021": "2026-11-06T20:17:14.053833+00:00",
-    "d7eceded970b8c71": "2026-11-06T20:17:14.053833+00:00",
-    "3dc1e1d6fabd5387": "2026-11-06T20:17:14.053833+00:00",
-    "368883ada9966bc5": "2026-11-06T20:17:14.053833+00:00",
-    "956ccff252fdf58d": "2026-11-06T20:17:14.053833+00:00",
-    "baf77bb44ac400b8": "2026-11-06T20:17:14.053833+00:00",
-    "11f8c8e1165705a9": "2026-11-06T20:17:14.053833+00:00",
-    "0800a132dc0cbd94": "2026-11-06T20:17:14.053833+00:00",
-    "070d6c0ea7576fb1": "2026-11-06T20:17:14.053833+00:00",
-    "68f0dd71f82a60eb": "2026-11-06T20:17:14.053833+00:00",
-    "d11281be0af92a2d": "2026-11-06T20:17:14.053833+00:00",
-    "404ad93c6afde98e": "2026-11-06T20:17:14.053833+00:00",
-    "4036a6cd0b8986fc": "2026-11-06T20:17:14.053833+00:00",
-    "fd57be2b4df9ab1b": "2026-11-06T20:17:14.053833+00:00",
-    "e56d4d922e578552": "2026-11-06T20:17:14.053833+00:00",
-    "ef700c3c9c348d1c": "2026-11-06T20:17:14.053833+00:00",
-    "a7768c6957fb4b79": "2026-11-06T20:17:14.053833+00:00",
-    "0cdc5858f15cafa9": "2026-11-06T20:17:14.053833+00:00",
-    "6b45000c0753e15e": "2026-11-06T20:17:14.053833+00:00",
-    "fc39c3aa152e5470": "2026-11-06T20:17:14.053833+00:00",
-    "a946551a98d2ecf6": "2026-11-06T20:17:14.053833+00:00",
-    "aacbdb2efd6659e1": "2026-11-06T20:17:14.053833+00:00",
-    "60ce76e9a50e5214": "2026-11-06T20:17:14.053833+00:00",
-    "25924050f41e4cbd": "2026-11-06T20:17:14.053833+00:00",
-    "f766e6f2c68f991e": "2026-11-06T20:17:14.053833+00:00",
-    "6d5908a051ee36a0": "2026-11-06T20:17:14.053833+00:00",
-    "f1f3b8ac28bd70d0": "2026-11-06T20:17:14.053833+00:00",
-    "5b012bc31c613c40": "2026-11-06T20:17:14.053833+00:00",
-    "832043f46ff5125e": "2026-11-06T20:17:14.053833+00:00",
-    "da381a9d0e5c7986": "2026-11-06T20:17:14.053833+00:00",
-    "d0e9daae42ce6b19": "2026-11-06T20:17:14.053833+00:00",
-    "67b29d7ba4e49d95": "2026-11-06T20:17:14.053833+00:00",
-    "5b067c26d9ff8364": "2026-11-06T20:17:14.053833+00:00",
-    "adb91514057f8543": "2026-11-06T20:17:14.053833+00:00",
-    "05a12816cf3de5c7": "2026-11-06T20:17:14.053833+00:00",
-    "71721564f9ea94f9": "2026-11-06T20:17:14.053833+00:00",
-    "da1c969f863a4f4c": "2026-11-06T20:17:14.053833+00:00",
-    "188bca5765032fc7": "2026-11-06T20:17:14.053833+00:00",
-    "e9428f6077edd996": "2026-11-06T20:17:14.053833+00:00",
-    "f19c65abea41ad57": "2026-11-06T20:17:14.053833+00:00",
-    "0798f5c5ec15493d": "2026-11-06T20:17:14.053833+00:00",
-    "33ccaa14a38fec62": "2026-11-06T20:17:14.053833+00:00",
-    "541c1f41d2421643": "2026-11-06T20:17:14.053833+00:00",
-    "8069151f9c5a491e": "2026-11-06T20:17:14.053833+00:00",
-    "39079fbb2860766b": "2026-11-06T20:17:14.053833+00:00",
-    "9ca7a32fb252d743": "2026-11-06T20:17:14.053833+00:00",
-    "b94aeac90e5100ec": "2026-11-06T20:17:14.053833+00:00",
-    "77b176b1ece63367": "2026-11-06T20:17:14.053833+00:00",
-    "4970a747c8974854": "2026-11-06T20:17:14.053833+00:00",
-    "d1d2399dc033830c": "2026-11-06T20:17:14.053833+00:00",
-    "8dd065d16b5884ae": "2026-11-06T20:17:14.053833+00:00",
-    "eb5c10ac8c507868": "2026-11-06T20:17:14.053833+00:00",
-    "9128fbcf40586823": "2026-11-06T20:17:14.053833+00:00",
-    "e0c246698c03f2b2": "2026-11-06T20:17:14.053833+00:00",
-    "bfc900c9fbf5b3f7": "2026-11-06T20:17:14.053833+00:00",
-    "a7f95edb6ef8ba97": "2026-11-06T20:17:14.053833+00:00",
-    "bf31e933986e61a3": "2026-11-06T20:17:14.053833+00:00",
-    "4e90c27453b361d1": "2026-11-06T20:17:14.053833+00:00",
-    "fb54bc33787fd688": "2026-11-06T20:17:14.053833+00:00",
-    "34a6359fac2fa3e1": "2026-11-06T20:17:14.053833+00:00",
     "c713d009d072cf7e": "2026-11-07T08:29:24.468629+00:00",
     "fc08c7e808993329": "2026-11-07T08:29:24.468629+00:00",
     "4f26d36dffe017a1": "2026-11-07T08:29:24.468629+00:00",
@@ -2924,7 +2861,404 @@
     "7506893f04cfe217": "2026-12-05T21:46:17.792111+00:00",
     "965d691dbda3b747": "2026-12-05T21:46:17.792111+00:00",
     "b4f13257a69150b0": "2026-12-05T21:46:17.792111+00:00",
-    "926f28105602a923": "2026-12-05T21:46:17.792111+00:00"
+    "926f28105602a923": "2026-12-05T21:46:17.792111+00:00",
+    "aad407ce84ef632e": "2026-12-06T21:39:08.506039+00:00",
+    "ee6d7c69ee7737fa": "2026-12-06T21:39:08.506039+00:00",
+    "92a491db6af3bfd3": "2026-12-06T21:39:08.506039+00:00",
+    "d47a716925b4ec5c": "2026-12-06T21:39:08.506039+00:00",
+    "ac68834bd09462a5": "2026-12-06T21:39:08.506039+00:00",
+    "b16608cbfcc57be3": "2026-12-06T21:39:08.506039+00:00",
+    "10fd9109517bc83b": "2026-12-06T21:39:08.506039+00:00",
+    "2305731af357ff76": "2026-12-06T21:39:08.506039+00:00",
+    "056680c9e98d9901": "2026-12-06T21:39:08.506039+00:00",
+    "4568b4d71edc16ad": "2026-12-06T21:39:08.506039+00:00",
+    "2412b527bd55ec11": "2026-12-06T21:39:08.506039+00:00",
+    "a93eec73a7251192": "2026-12-06T21:39:08.506039+00:00",
+    "abcffd88401f607a": "2026-12-06T21:39:08.506039+00:00",
+    "8ccee94175f50ae1": "2026-12-06T21:39:08.506039+00:00",
+    "ae38a6f688c89926": "2026-12-06T21:39:08.506039+00:00",
+    "6db42612953c6226": "2026-12-06T21:39:08.506039+00:00",
+    "3d13e06ad06fd626": "2026-12-06T21:39:08.506039+00:00",
+    "cd8a79645cf1fdf9": "2026-12-06T21:39:08.506039+00:00",
+    "2de8da536ce2a4ba": "2026-12-06T21:39:08.506039+00:00",
+    "b94dbaf74f6f858b": "2026-12-06T21:39:08.506039+00:00",
+    "20d30867d5309742": "2026-12-06T21:39:08.506039+00:00",
+    "e296f6eeaeb6e5ab": "2026-12-06T21:39:08.506039+00:00",
+    "4050fc557980817f": "2026-12-06T21:39:08.506039+00:00",
+    "3571eeac8aaed4a4": "2026-12-06T21:39:08.506039+00:00",
+    "0233f34f71ebe0aa": "2026-12-06T21:39:08.506039+00:00",
+    "55e57ce5770ae140": "2026-12-06T21:39:08.506039+00:00",
+    "46126b625eee4d8a": "2026-12-06T21:39:08.506039+00:00",
+    "bad0387c921fe2bb": "2026-12-06T21:39:08.506039+00:00",
+    "1d33cbededa5d8c1": "2026-12-06T21:39:08.506039+00:00",
+    "75957cb487c02bd6": "2026-12-06T21:39:08.506039+00:00",
+    "0c1ddbffe795ded0": "2026-12-06T21:39:08.506039+00:00",
+    "4d92a4891b149eb5": "2026-12-06T21:39:08.506039+00:00",
+    "b5d5bf2ce8185ca0": "2026-12-06T21:39:08.506039+00:00",
+    "0c8068036d6f9b37": "2026-12-06T21:39:08.506039+00:00",
+    "5ee98c41e65578b9": "2026-12-06T21:39:08.506039+00:00",
+    "fe3252649be5dc64": "2026-12-06T21:39:08.506039+00:00",
+    "ebd1bde428d60de5": "2026-12-06T21:39:08.506039+00:00",
+    "63cdb1773d71dca3": "2026-12-06T21:39:08.506039+00:00",
+    "2657b36a716b6ecf": "2026-12-06T21:39:08.506039+00:00",
+    "2a382bba28fe6af7": "2026-12-06T21:39:08.506039+00:00",
+    "d75308b0feb854a9": "2026-12-06T21:39:08.506039+00:00",
+    "4d8bced0cad65f42": "2026-12-06T21:39:08.506039+00:00",
+    "62152b822e670be4": "2026-12-06T21:39:08.506039+00:00",
+    "e8950a3942a49083": "2026-12-06T21:39:08.506039+00:00",
+    "ea4cfe2bc7b4929a": "2026-12-06T21:39:08.506039+00:00",
+    "e19bb6aa51b223c8": "2026-12-06T21:39:08.506039+00:00",
+    "fcf5d5fc7c780f6e": "2026-12-06T21:39:08.506039+00:00",
+    "66f8b63f09373fe6": "2026-12-06T21:39:08.506039+00:00",
+    "24a582a7bd2f202c": "2026-12-06T21:39:08.506039+00:00",
+    "94fa28f8404ca4a2": "2026-12-06T21:39:08.506039+00:00",
+    "e95dab737a204aeb": "2026-12-06T21:39:08.506039+00:00",
+    "895a737652ca1249": "2026-12-06T21:39:08.506039+00:00",
+    "025454b5ee60b46f": "2026-12-06T21:39:08.506039+00:00",
+    "5a2afb6fd393ef04": "2026-12-06T21:39:08.506039+00:00",
+    "aa2acf7ff725ccee": "2026-12-06T21:39:08.506039+00:00",
+    "06478c6af32d7c8c": "2026-12-06T21:39:08.506039+00:00",
+    "1cbb342a6e79fcba": "2026-12-06T21:39:08.506039+00:00",
+    "7e04cd7816fad56c": "2026-12-06T21:39:08.506039+00:00",
+    "b4264d55e958da2c": "2026-12-06T21:39:08.506039+00:00",
+    "8425411fb8e9dfca": "2026-12-06T21:39:08.506039+00:00"
   },
-  "yesterday_items": []
+  "yesterday_items": [
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Bangladesh Garment Workers Annual Wage Increase | Apparel buyers want wages to rise annually with inflation - The Daily Star",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdzR1V1p0TG1uSWdzS2IxNlBRTVdJY1h5Z0JLU082ZlRhSEFEcEdiNDV2OE03aUtXLXFPdDR0TnUyX0RlMUxNWnluZFhVaURUS0tpcDBnRUpEclFLaTM3VmtEN1lPVVlndG5UQ3J1SHNHNm1TMjUxOTEyVDZpcFpyY1FEYmxoUTc1dXRFdDdnZUxEX3VpX1Nhd2MwZGt4SmtaOHMtZTBScE5xLXNT?oc=5",
+      "pub": "2026-12-06T06:25:59+00:00",
+      "id": "b94dbaf74f6f858b"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Denmark Pitches Green Tech to Power Bangladesh's Next Growth Phase - Daily Voice Of Asia",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaTRmNjN6em4zdV84dURVU0tPRnZibXMyRmp0REZnalhmQjJsaHhEXzRKcFUtN0NnT1daNjY4SW5WaEoyODZ5eEFfTWJsS3lwQ1YxeTl3Y2dMNXEwMzhOelB4WUVGWk8ySTJHNE5acU52YTB1VVdSRG8wVEZtbjVHemNkbElzV1NqVG1tNzFSbXNUanp0cUMzSmt2LUxUVzJS?oc=5",
+      "pub": "2026-12-06T18:17:13+00:00",
+      "id": "20d30867d5309742"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "পোশাকশিল্পে ক্রেতার আস্থা ফেরানোর উদ্যোগ - Jugantor",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wYVlhVlBUM1V5LUVibTdoMHhQcUs5VGRfQy05SXNvMUM2MGVVZ2tvTTduTnQwTXlxdDdsZzFwbWN4Q05qcFB6SUVtMnVIdDhKaDBkLUVoaHM?oc=5",
+      "pub": "2026-12-05T23:01:34+00:00",
+      "id": "e296f6eeaeb6e5ab"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "বিলিয়ন ডলারে ফিরল ইয়াংওয়ান, অর্ধবিলিয়ন ছাড়াল প্রাণ - প্রথম আলো",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xSzdoUUw2dXRIR0VmbkZraWVIVzZ3MDRqY1NZX3F1ZjF4V3FnQVdYNTdPZm9XY2lIeFg1YVR3OGpnd2dxM3dhTUtabHNpRWt0LXN1NURpVVV4OHJWMWdTV01zc2J5UQ?oc=5",
+      "pub": "2026-12-06T04:00:00+00:00",
+      "id": "4050fc557980817f"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "দেশের মোট রপ্তানির ১২ শতাংশ ১০ শিল্পগোষ্ঠীর - https://citizensvoicebd.com/",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDZFFtblE0UTg3bXpVdC1xT1RpdDJycTFVdWhIWkxFSWR2SFNqb2ZZVVJJVW5odllqTlU3dkMySGhFMzFYU0F4YXFVRmFfZEZDWnZtOGI4VQ?oc=5",
+      "pub": "2026-12-06T06:30:06+00:00",
+      "id": "3571eeac8aaed4a4"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "কাঁকড়া রপ্তানিতে বাড়ছে বৈদেশিক আয় - News Bangla 24",
+      "link": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPZU02TzhQN3hkdUxTel84T2IwU3lWa25ISF9FcjVIY1JCbE93Uml3RjE1dV9Wc2t5LTl3NnRONDlBQmR6QUV6S3FMbzJxUU5TY3h1a011VHFDLXBPS1l6aDNXMTk2M1hNcVZOTzdObWp5S0RHSVZ3YXhBQjh4U3FEMHIyS21mTllyaDA4LWZMejlTNW9abjdOOVgzX3V1XzFFTGVaU3hvZzNnNFFiZlg4bzU5d042M21VTDhYZG8yOVlCaVAyOE5iTHpNMXNkVXBVN3RWWFVhYUhCbDNaRllOMmVqZ1lKaHVMeFZMNDYyMWllOUNqeWJoTC1qTFd6SVVZUkhJOGxrV3Z0RXBtdUt4ZTRMcE93NE5xRHBuRTU1b0s3TUZ0cXZ4SDhncGZhMVo0ZEM3dUJyRGtjUnFndkRVaGxOZjBjRm1HT3d4SDVRa01ZT2RuWWo5M19pNThONll0X2RpZU82MjdQNGdIc3hkNGM2d2lqeE0xVkdrT3pWdmJmTFY2MFZiRzVkWHd2em9IVHd4eE5mNTIwUDd4X0pmZUpJX2xYeWZNWjhMZEpCMFU1T3k2Qnd3dg?oc=5",
+      "pub": "2026-12-06T08:57:00+00:00",
+      "id": "0233f34f71ebe0aa"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "রপ্তানিতে ইতিবাচক ধারায় শীর্ষ ১০ শিল্পগোষ্ঠী, আছে নানা চ্যালেঞ্জ - CZN24",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0MWM3c1hXWk51UVN5UXNSWC1QLTBYZG93VHBrbVpHUHBla001YVd4a0NzSk1PZTQzQmdJeFJJYVB6ZmhqX3h6Z2pSU09pM3FqSld2LQ?oc=5",
+      "pub": "2026-12-06T14:30:26+00:00",
+      "id": "55e57ce5770ae140"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "খরচ কমাতে অটোমেশনে ঝুঁকবে পোশাক কারখানা - www.news24bd.tv",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SZG5kaHl6d2lydkdvTXJIMkpHeWI2cTRwSV9TT1hSeUlKY3Uya1I4VGI4aUxxQmtEc19hZTRMZDMwRTRJVHVySjJnQjJySDg?oc=5",
+      "pub": "2026-12-06T02:37:39+00:00",
+      "id": "46126b625eee4d8a"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "পোশাকশিল্পে ক্রেতার আস্থা ফেরানোর উদ্যোগ - Jugantor",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wYVlhVlBUM1V5LUVibTdoMHhQcUs5VGRfQy05SXNvMUM2MGVVZ2tvTTduTnQwTXlxdDdsZzFwbWN4Q05qcFB6SUVtMnVIdDhKaDBkLUVoaHM?oc=5",
+      "pub": "2026-12-05T23:01:34+00:00",
+      "id": "e296f6eeaeb6e5ab"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "নতুন মজুরিতে পোশাকশিল্পে বছরে বাড়তি ব্যয় ১৯ হাজার কোটি টাকা: বিজিএমইএ - Dhaka Mail",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hZ1R0bkxCUm9GRlRYdGw1dDAzUURmbHhoTVlqWU1qZDlZYllWb3NZWWU4SF8tWUswekYxdlJBNXV3d2kyZGk5VWVRcHo?oc=5",
+      "pub": "2026-12-06T05:01:56+00:00",
+      "id": "bad0387c921fe2bb"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "নতুন মজুরিতে বাড়তি ব্যয় ৪৮০০ কোটি টাকা : বিজিএমইএ - দৈনিক আজাদী",
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNa0twd0F2bTY4am42WVczZFljbDdHNUdNVWxRTzhoRElZUE9xay1FTXg2MXlteFVyWk92a3dHYzJyTlp5OVo1b09TOC16Yld5dE5xMW1sZG5QcXJ6R0hKUk9rbllPM3FPNXRZckg5TmxnMGJkVEhyRjAwV2prVXpCV19OMkdyaVplRDFMMlB3RkxQNjFyTkhWMDdmWGFPY2VoSnlzSHpoWVB0TUZvdGY3LW9rbU82OXk4Q0hXdFRnT25sbjdRQktsTXNxaXZrRHZtbTRQQVQ2UHNIUnRaWndqaFd6cTBtOVMwcG1MdDdYRmlCV013MW5sYW91bVhqNWxRVFdvU0doaFR6SjVlU2lBZVhVUjRNWDBEVWpwN0FuLWxzZmp4WHNzelVxeUhjcjA1TFVRY19Ec00zVjA0TERB?oc=5",
+      "pub": "2026-12-06T00:15:00+00:00",
+      "id": "1d33cbededa5d8c1"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "জাতীয় বস্ত্র দিবসে রাষ্ট্রপতির কাছ থেকে সম্মাননা পেল বিজিএমইএ | অর্থনীতি | সর্বশেষ সংবাদ | আজকের খবর - বাংলাদেশ বুলেটিন",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWMXNqNVF5SVIta1N2R0wtX2FyX1dQUnRDMjNWOUczakF4a2lxcUF0V1RjbHBoeXFvZUptVE1UVnAzbkhFWFdvVGF6ZWNjY3JUb3dFWk53?oc=5",
+      "pub": "2026-12-06T04:00:00+00:00",
+      "id": "75957cb487c02bd6"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "সাক্ষাৎকারে বিজিএমইএ সভাপতি মাহমুদ হাসান খান / নতুন মজুরিকাঠামো বাস্তবায়ন করা পোশাক খাতের জন্য চ্যালেঞ্জের - Khaborer Kagoj-খবরের কাগজ",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VMFhEX2J3V3AwZ2pXYnhNNnZjOERfWGpkMURaaVJnX2ZKa1NvZWJjalRvX1VRWnYzUWlyOGRpempOaE1FQ2NkRi05REN0ZzRjZ3hlSTY3SmhvWGVOWGc?oc=5",
+      "pub": "2026-12-06T13:37:13+00:00",
+      "id": "0c1ddbffe795ded0"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "নভেম্বরের অস্থিরতা ও নতুন মজুরি কাঠামোয় চাপে পোশাক খাত, বাড়তি ব্যয় ৭ হাজার কোটি টাকা - Daily Vorer Pata",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oM1JZaW9rYk05WjZGNTJqQWsydnBTNS1BVVhhV2ZkNjJwcTN0U1RVZkc1dGp2enBTTWYwRE9FZmhndDB6U09fM0FPUGdMY1gxaEVoUg?oc=5",
+      "pub": "2026-12-06T16:14:00+00:00",
+      "id": "4d92a4891b149eb5"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "নতুন মজুরিতে পোশাকশিল্পে বছরে বাড়তি ব্যয় ১৯ হাজার কোটি টাকা: বিজিএমইএ Source: Dhaka Mail - Shironam",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSzFYRmxxSnQ5TV9MY0F6YVhYT1k0dTdkbkgtdnZQemxZNGM2b3NVNXdEUDZIZXFMNDZuUFF0UGtiSmx2YnJ2S21lVzFDQU9JUUxGZVJLMmNTSlU4Y2hnZUk1QjVweVJSeEZzMmh3a3VXZnEwb29FLTlMRWZyaVRCcjZ1dEJheXBpQlRwXzRoQ1Nja3VFa0RkZF81WEFFcndRbUV6cHZxRW4?oc=5",
+      "pub": "2026-12-06T05:48:40+00:00",
+      "id": "b5d5bf2ce8185ca0"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "‎পোশাক খাতে উৎপাদনহীন সময়ের মজুরি বাবদ ব্যয় ২,১৫০ কোটি টাকা: বিজিএমইএ - CNI | CREATIVE NEWS INTERNATIONAL",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGNlkwRHQ4dlFwakxDQ2tWdWQxY1lRanViejF4R0tTZ0FGRlAwTWZhSWd5ZmlsSWpCd2J1cENZNjFYdTB1V0dhbEhfSTg0LUFYU2c?oc=5",
+      "pub": "2026-12-06T04:41:15+00:00",
+      "id": "0c8068036d6f9b37"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "সাংগঠনিক তৎপরতায় গতি ফিরছে বিএনপিতে - কালের কণ্ঠ",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQRFlxVG9NWUhtZW1fTmltLURWc1ZrUWV5SjRRWUpQcEFiSzIyMkZCSnRWMEY4UjAwNVVUWUJoeGVWTHh0UkFhMmFuNFQyQUduMFVmcHczYzdfYWQwWkVnRDRMVldmUlM4SVdCTVM1QmxnczV6Y3pKMk90TQ?oc=5",
+      "pub": "2026-12-06T07:28:31+00:00",
+      "id": "5ee98c41e65578b9"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "উৎপাদন ব্যাহত ও নতুন মজুরিতে পোশাকশিল্পে প্রায় ৭ হাজার কোটি টাকার চাপ - https://citizensvoicebd.com/",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10NHpKZkppSEJHSkF4Zjlna21wVHZKZE5URmdldnBGdDg3UFlYMmJhNm9KOW84YnUtM19XNkdOTWh6TzBoSGVlVHZwVHpnZFRzWU82Ymdn?oc=5",
+      "pub": "2026-12-06T04:15:12+00:00",
+      "id": "fe3252649be5dc64"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "কাজ বন্ধ, তবুও মজুরি দিতে হলো ২,১৫০ কোটি - The sangbad",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1kaThFczBvSU1acjR5d1RJTnBlN3RaMmJ6MkQ2TkNZOU9DclR5S2FNNWpibFpJakxheDBKenRWWm1TM2FQV3c?oc=5",
+      "pub": "2026-12-06T04:55:00+00:00",
+      "id": "ebd1bde428d60de5"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "শিল্পের চাহিদা ও উচ্চশিক্ষার সমন্বয়ে বিইউএফটি - দেশ রূপান্তর",
+      "link": "https://news.google.com/rss/articles/CBMiuARBVV95cUxPTUNDQ1l1OUU3V3IwV2lLWEdmd2pjUlRrT2lHNlZQMWdlMVJPTFU4M1kyYXRob05ZUURlZHNpNEdXeTJyMGFZREt0d2hPNGxqZGJ2dWlNSmVTV3N3V1h4UnhrN2t0NXRXWERzaUtEWU42YnI1bWtlZzloZ0NBQ1hidFNCZTlER2lqWVJWMGotRjF1eTM3UWxBa2R6M0pZWktLYXMtYUxHQ0N1QzU0Z2RRaDBTWjlkcElZTFRIeU1reUpLeGVPS0s5LTZGV29rTTM0TDcyYkJjSUlHaTc2RUNiUFgyVnNGV0tXNjlWbTBHRUUzTlI2RGZuTHoyZElSeXVqUFBDZXNjWHZKWHpBd1UtZGduMThfVV9GZDNnd0JkVVk5Q0dxVGc4emQ3UjhSbzhDN0RPVDdsZEgtUmFnSXhxNWRJNHE1aUpWVmdPU1g1MkdNMjhKY1hjMm5XdHBlRG5Oc1VNSlh1NWJ2VFVsbW5CUzRnd2NqbUxqWDhMdjJ5ZjVTajV6NVZKVmdnbUFrd1dBZUpyelhpc0RNLXozZDd5dGNkdUVVZ1BJTm1jaGRfUjFodkdGTUNtTEJGVUZUSWFqRUotMWR2LWdPR1preDZfUEowR3doa0ItVFctUndUdDBOYVRNelMyRG9wTTNmUWtQU2lBRkxuYnhmTGRhb1kyblZhRFQ1dTVkOXBUOUkwOHpYQ0V6UmozOVdaU2hQSGNKQkJFWmNiVjFpNTFncDh0bno4N2lWUGxL0gG4BEFVX3lxTE9NQ0NDWXU5RTdXcjBXaUtYR2Z3amNSVGtPaUc2VlAxZ2UxUk9MVTgzWTJhdGhvTllRRGVkc2k0R1d5MnIwYVlES3R3aE80bGpkYnZ1aU1KZVNXc3dXWHhSeGs3a3Q1dFdYRHNpS0RZTjZicjVta2VnOWhnQ0FDWGJ0U0JlOURHaWpZUlYwai1GMXV5MzdRbEFrZHozSllaS0thcy1hTEdDQ3VDNTRnZFFoMFNaOWRwSVlMVEh5TWt5Skt4ZU9LSzktNkZXb2tNMzRMNzJiQmNJSUdpNzZFQ2JQWDJWc0ZXS1c2OVZtMEdFRTNOUjZEZm5MejJkSVJ5dWpQUENlc2NYdkpYekF3VS1kZ24xOF9VX0ZkM2d3QmRVWTlDR3FUZzh6ZDdSOFJvOEM3RE9UN2xkSC1SYWdJeHE1ZEk0cTVpSlZWZ09TWDUyR00yOEpjWGMybld0cGVEbk5zVU1KWHU1YnZUVWxtbkJTNGd3Y2ptTGpYOEx2MnlmNVNqNXo1VkpWZ2dtQWt3V0FlSnJ6WGlzRE0tejNkN3l0Y2R1RVVnUElObWNoZF9SMWh2R0ZNQ21MQkZVRlRJYWpFSi0xZHYtZ09HWmt4Nl9QSjBHd2hrQi1UVy1Sd1R0ME5hVE16UzJEb3BNM2ZRa1BTaUFGTG5ieGZMZGFvWTJuVmFEVDV1NWQ5cFQ5STA4elhDRXpSajM5V1pTaFBIY0pCQkVaY2JWMWk1MWdwOHRuejg3aVZQbEs?oc=5",
+      "pub": "2026-12-06T20:07:48+00:00",
+      "id": "63cdb1773d71dca3"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "পোশাকশিল্পে সাড়ে ৬ হাজার কোটি টাকার বাড়তি চাপ - Bangla Barta",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yeGw3Z285QXQ5dWRFZXAxVjFTLUtmbTFPai1OMl9xZVhCSk9reEFoZEh4T3NhRlZjUDhhV2R4dE80cldSU3lkVl9QV3lhZWx4QmNSbHdycU1xeW5q?oc=5",
+      "pub": "2026-12-06T02:57:00+00:00",
+      "id": "2657b36a716b6ecf"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "গ্যাস-পানির সংকটে থমকে মিরসরাই শিল্পাঞ্চলের বিনিয়োগ - Daily Times Of Bangladesh",
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNSjR6dmRNR2JUQUstVEVxM0lHTmt3a1JCdXVSTThEclpzRXJHZGJ4U3FxbXd4dm9BSjVOeFREUHlrYTdWWUpWMnpkMndJa25XN2lSZlI0REpXQWJmbU1GWUdweUxuZERTUGY1cmtBdmk2VWlrZlZNVkIwS1ZKQmktRHpsRkF3NTlWMGpiX0I5YXB1Rm9peWdndkdYNUZNYV9ZUTJ2OXVQQXl3b3hsVTd1a2RJMzM4SU9ORzJnNkRUTkEzd0hfSkpMQy1HOERPVzdWX091bnIyaFN3TmkzZEpfYlZRZG82ZzZGVDl5MnluVGlVV2VsMmp6eW91dUNub0psUDFvNElRbVFxbUpJc2o0UHh3U2FteEtSTHBSdzlWQnhhc3Ayd1I2TXhZYm5Fb29nWFhhUjZELU5yNjRTZURMaFJ3?oc=5",
+      "pub": "2026-12-06T05:51:27+00:00",
+      "id": "2a382bba28fe6af7"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "সরকারি প্রতিষ্ঠানসহ দেশজুড়ে ডিজিটাল মার্কেটিং সেবা দিচ্ছে ডিজিটক - Dhaka Mail",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VR3kwRkN1dkFQTTNlLUsyZEpVeXZneVEwSllYRG1rdmptWUhaQl9sejZELTVFdzA0MHlRU2lnTWQ1UVg2dUVzWmJvU0g?oc=5",
+      "pub": "2026-12-06T11:55:00+00:00",
+      "id": "d75308b0feb854a9"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "লিটারে ৩০ টাকা কমল জেট ফুয়েলের দাম - Dhaka Mail",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wUjZtb3RaclRMMmNuMnFJNUFaZk13T1F1dkJyLTdxMVc1QTFLTkhfODJta3VJbkJJckNWdlNTRUJONUFzZkpDOTRPZXlwTnBqeFE?oc=5",
+      "pub": "2026-12-06T11:03:36+00:00",
+      "id": "4d8bced0cad65f42"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "সাতক্ষীরায় বিএনপি নেতার বাড়িতে পেট্রলবোমা হামলা, প্রাণে রক্ষা পেলেন ঘুমন্ত বাবা-মা - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wNllCZGlINm1XV0NkVFQxcDUwZkVqT3RKdjdMOVg2QUg5NV96VFI2NUgtM09ZbmJFVEt4M0VTa0lmbFFCMFNrX3JyajR5UHZqT09QSndpU3c0aThuSzd2b3FZc0dNM1VhTGlhWHd3?oc=5",
+      "pub": "2026-12-06T18:45:23+00:00",
+      "id": "62152b822e670be4"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "শেয়ারবাজারে লেনদেনের সময় বাড়ল ২০ মিনিট - Dhaka Mail",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jQkU0TEVIU1cwSUZianRwVUEzejZ0Sm9leVk3VGI0UTB4VVBodEZOOXNhS0dLTEIyWm9vdlRMZzd5ZnpWNmRaZHJrZzJaQldBSWc?oc=5",
+      "pub": "2026-12-06T08:18:18+00:00",
+      "id": "e8950a3942a49083"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "৩ বেলার খাবার জোগাড় করতেই হিমশিম খাচ্ছেন শ্রমজীবীরা: গবেষণা - দ্য ডেইলি স্টার বাংলা",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zZmtid2xIMDE2VjkwN2hiMlNUdUo4aVAtYTltdzFfWWhQaVZlSVBzVFBXV3lqWGxrWXJGT0k4TU9EZDlLVkd6SEdkUWZJZFZRQko0dkxob1JoeFlnUnFzX2t3?oc=5",
+      "pub": "2026-12-06T10:05:37+00:00",
+      "id": "ea4cfe2bc7b4929a"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "নিম্নতম মজুরি বোর্ডের চতুর্থ সভা চলছে - bbarta24.net",
+      "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxPR1ZWWXZoYTRlNDNYaGhCeU5pdF8ybDNmN1ExYmo1eGZOU2VjV0VzNUtybEl4VGQ1djBGRUVIM0VTTy1GMFIwYUdUWU5fSHQyY1VIeUp6WnNVeFVIZ2tyWW55WmhpNDVJWDBHY1QzUExzVTJmeUk3MmxOTTJyUVFtSWtJaFgyek5ZdGczcF9ORnhKdkw0YjNjQ3BiY1Z5YTl6RUVtMjVjcERXYUhydTc3ZTNQNk1KQUJNRlBscUVjLWtHMTVPbEcySFprN3RBcHJjSXdtU1cxQ3U2VTlCWC1pV0JOSUhFUnNZZURxV2l5aFBjd3VGNU4xMDgweEZmTlI5NmJ0eDVxeWNhcnczd0ItUVB5dHFpVWlXTWotbEI5djlueF9vcGZnOU1CdnpjbTh5TVJzcm1JbUpKQXZjazJWVlJYcFh3RGhOSnhTbno2UG5PQ0hsX2w3MVJJMUljSTRWZVZBOGpPbTZrYlFwXzl6TUl6Yi1TblA1MDM3a3NGLUJhcUoxX3BfejQ4M3FIVTluRmZFcUpYYWpwZ0pkQ01qWmxCRXdPaWpJSy0tdFFlMFcwRUpUWWdSZllvY1owbzZPSDVVUTBiM25aQmRzLVNfUDlGcVZpbFZBbjRMUXNzeE8?oc=5",
+      "pub": "2026-12-06T13:41:44+00:00",
+      "id": "e19bb6aa51b223c8"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "রমজানে বাড়বে না ভোজ্যতেলের দাম: বাণিজ্যমন্ত্রী - Dhaka Mail",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmWFV4RWx1QlFtR1Z6c3JoZkpDRW1vVzk0alBRTzNKU2Y2ZEZLMzFKOGFpRGNUZFF0SGxWRFNrX0w3M3VhNkgzU2tfTHk3RFlpMVE?oc=5",
+      "pub": "2026-12-06T10:40:07+00:00",
+      "id": "fcf5d5fc7c780f6e"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "পোশাকশিল্পে ১৬০০ কোটি টাকার বাড়তি চাপ - খোলা কাগজ অনলাইন",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1OaVFwTko2dkJ0Q1VzTEM1a1FyZGprWndONlNkTUpoUFJpUjUzeEExdldUa2VJQUJCUlRxUmUycVF3U3dkUzhLbWJibw?oc=5",
+      "pub": "2026-12-06T04:48:00+00:00",
+      "id": "66f8b63f09373fe6"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "ক্যালেন্ডারে খালেদা জিয়াকে ‘শেখ হাসিনার মা’ হিসেবে ছাপার ঘটনায় জাতীয় বিশ্ববিদ্যালয়ের ৪ কর্মকর্তা গ্রেপ্তার - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TUzJLTEFjMkx3U3VwY2RJd3FMV2xTcnktQS1ucU03U2xNdEZ4NlA5T3RyemdjWkhoQjVVeFpkUU5JaU41cURjaXNscmkycGlPM1Rmd1MwcmVnNDIyaEE4VHF6YWJMRlVUcEx2SkZB?oc=5",
+      "pub": "2026-12-06T12:45:46+00:00",
+      "id": "24a582a7bd2f202c"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "স্ক্র্যাপ আমদানিতে ৭০ লাখ টাকার শুল্ক ফাঁকির চেষ্টা বিএসআরএমের - Dhaka Mail",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jRVlpeGVLeldTNE5RTzVDSjVxWWMxdHptMHJTUFYtQ09FeXlzTzZ0Nlc3N0NfbmhTWXNMNFAtZHk5WktyRDNCNmpiSnpIMkFGRVE?oc=5",
+      "pub": "2026-12-06T10:38:37+00:00",
+      "id": "94fa28f8404ca4a2"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "১৫৯ কোটি টাকা লোকসানের মুখে সাইফ পাওয়ারটেক - Dhaka Mail",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jUjgyMGxSdW11TjA1MmZBbVJjcVlodlEtd3ZpQ0pkVzA5TS1IUGdNQ2dtVlFydHoybGRFbzlvQ1Nod0g5bHdrOG9UWFQ?oc=5",
+      "pub": "2026-12-06T08:57:04+00:00",
+      "id": "e95dab737a204aeb"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "পুরোনো ওয়ার্ক অর্ডারে বাড়তি দাম চান রপ্তানিকারকরা, রাজি না বিদেশি ব্র্যান্ডগুলো - দ্য ডেইলি স্টার বাংলা",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fa2ZZdWFqazhRa1V6VGJjRWhGMm9qX19aTFVHeTVqYlNTb1hFNnMweVRwcVd6emxnRXduZU9mM0trZ3hIQVhBVG13b1ItdUpHY0NiX0taUDc3QTh6ZnR4NE5LNWN2aGtNTTlBOUtn?oc=5",
+      "pub": "2026-12-06T06:19:50+00:00",
+      "id": "895a737652ca1249"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "পোশাক খাতে স্থায়ী স্থিতিশীলতা চায় ব্র্যান্ড ও ক্রেতারা - SAMAKAL",
+      "link": "https://news.google.com/rss/articles/CBMilwVBVV95cUxOZmZwQ1V4b0ZmXzhjbHhrQlc3T19wVlh4QjJLNDZVckNBM0VDRWlEYzZIU3lRbXlKTGpiZ2JXY29YWFdXblAzdlB2WXBseG81WGtwbm4ya2dTaWlfcGtEWm9yUkMyUHcwUHcwRVR6NFpsRjBfU1NoYnZHQjhUU211UEtSQ3MtMVh6aFh6YlJxdnJyb2w5Y0FYb05vTXBTOFlySlBnSjM2NGMzTDZiT0EzdU9fYXVmcjVScjNXSjU4aEVrUmlsb2Rzd3FzdXZlTEx3S2QzRTFWb2xYbDIzQUg5VjVhcTNKaklnUDlZRWFNcmFLVExJZENYNkpyU1FFVXRKaGlVY1dNWGs1eWV1ZXZoMW1NalN5LXlxbUNmdlByTGd5dWVEU191TjBPRGt5Slo1REhfb2tQVlBIMlpMZVlvS3VhaDExdHhUOS1RY3Y5NWZnbVpXd3gyTGVGN2l4SkJSZ2JxRGhMdkQ0SU00NXE0Wjk1b3E4QjNKTjZwNWtxQW0taWh5akhBaVV0TkNVbWZnSGtMSjN2XzQ5Q2FINjhJM1dWMmhHbjJMcDYtWEwxblhWTHdHSkNIQ19pVE9oOVFUenh6THVZdFU2dDhtek1hWnkwNi1DbkhMU2RGX0xET3VZLTZ1ajZyd29iRXh2dWNWQ0ZjOWIxRUcwT3hOTTBydExzeTZFQkhaTlpuSnhZOS1aRl9NTURrM0E5aGNNWmVsczVZSXhMT3NOdGwwbFNKLVJRMW9Mb3F4TFcyd3J5aG5vdVRfWEtGRWlJR1N5MHZBOUdEeUgwa1pnWnliQS1zSjlTQU40b2pMa1VKZmFDbjBkT0pockV6S0NZSmtWWHJVdldxRlRRYWpueWhfRkFxWi00azljS2s?oc=5",
+      "pub": "2026-12-06T02:36:00+00:00",
+      "id": "025454b5ee60b46f"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "পুলক পুরকায়স্থ - Dhaka Mail",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VekJ1dTBfT2M1emp0d2hRaGt0S0lXOEhyYlZrMVNFbm55WWNZcDBwN3FlSUxsOUMybk53Qk4xZkFqY3BuY2Z6ZDZFc19yWGJpUk5XMkgxNWNMUQ?oc=5",
+      "pub": "2026-12-06T10:01:00+00:00",
+      "id": "5a2afb6fd393ef04"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "প্যাকেজিংয়ে সৃজনশীলতার স্বীকৃতি পেল টুরাগ অ্যাক্টিভ - Dhaka Mail",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MLXF2aVF6U0xnMUZSa2w3cFU0dmxHc1dwU0FQbzBmSWJweWtKX2xnNm5Fbll3bGZJYmpmOWVsUU9UZFB1TmtDSHp1TUM?oc=5",
+      "pub": "2026-12-06T09:49:14+00:00",
+      "id": "aa2acf7ff725ccee"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "‘বাংলাদেশের অর্থনীতি পুনরুদ্ধারে কাঠামোগত সংস্কার জরুরি’ - Dhaka Mail",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iWFFFMi05bzZhRDVmZmI1RVJ6MUxSV1N3ZklFWThSME95QnVwRHNVM1Q5aDMxS0xCTkk1cWEzUFAydERVaUZpMWVoOEU?oc=5",
+      "pub": "2026-12-06T05:09:04+00:00",
+      "id": "06478c6af32d7c8c"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "মজুরি বৃদ্ধিতে তিন মাসে বাড়তি ব্যয় ৪,৮০০ কোটি টাকা, চাপে পোশাক খাত - দৈনিক ইনকিলাব",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QVUUxQzBxTEhPa21qLWVWQXowODFCZWg2a1ViSTBocU9yaE9zTXVuYldvSVNVeHpjUWprM2ZmVG5EOVU3bXNTSW91VFFMUUFQamNMM1EtdG8?oc=5",
+      "pub": "2026-12-06T04:38:37+00:00",
+      "id": "1cbb342a6e79fcba"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "বিইউএফটি’তে ১ম আন্তবিশ্ববিদ্যালয় সাংস্কৃতিক প্রতিযোগিতা ২০২৬ - The Daily Campus",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDcUFwNXpYOEV4eVpCUlZ0Z1c4S2s4aTE4QXEtOXFnX3dEVzllOFVIOE1wdkhyOHR6Zmg0ZFQ4Nkg4NUhieHlmWE8yU082d1FXQ09qcFZqMmRIY2swSnhudTJn0gFnQVVfeXFMTlFUbFAweFFxZm5xalVDS0laRjk2N2xVXzNVZ1FzemctRVgyTkswalFrTVppZ2ZULVNCSV9aNkpwd0pwaDRRUUpENUZ6WEpqUEJEZzVzRmdiR1R0RS0xWVdodEF0TjBRSQ?oc=5",
+      "pub": "2026-12-06T14:20:01+00:00",
+      "id": "7e04cd7816fad56c"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "সরকারের ইকুইটির বিপরীতে ১১২ কোটি টাকার শেয়ার ইস্যু করবে ডেসকো - Dhaka Mail",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wRkkxVmJ4bzdXX0hYb29BcmFKOGFGSUM5MHBVRUtLMUZzX2ljajl2V2V4V3ZJeGZsZExpeFdvSjFOb0dqWVVrXzdRQ3pnVFFZZVE?oc=5",
+      "pub": "2026-12-06T08:37:21+00:00",
+      "id": "b4264d55e958da2c"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "বিমানবাহিনীর প্রেসিডেন্ট প্যারেডে যোগ দিতে যশোরে প্রধানমন্ত্রী, দুপুরে গঙ্গা-কপোতাক্ষ সেচ প্রকল্প উদ্বোধনে যাবেন কুষ্টিয়ায় - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13RzhvTG1uYjVLSnlBWTJCd255NEZHNWpmbmNlbUFvMnBDYkV6cDFNMTN2RFF3aDJia25YZzktRjJTSEwxZGJtVGh3VWtBazUwZ3BqUTB3S0NSX3d1RVdMLXUwMkZKRGVuM2hGbTJn?oc=5",
+      "pub": "2026-12-05T23:06:54+00:00",
+      "id": "8425411fb8e9dfca"
+    }
+  ]
 }
