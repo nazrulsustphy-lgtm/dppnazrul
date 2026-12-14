@@ -2,8 +2,9 @@ name: DPP News Monitor
 
 on:
   schedule:
-    # Instant alerts: 8am, 2pm, 8pm Bangladesh time = 02, 08, 14 UTC
-    - cron: '0 2,8,14 * * *'
+    # Instant alerts: ~8:13am, 2:13pm, 8:13pm Bangladesh time = 02:13, 08:13, 14:13 UTC
+    # (off the top of the hour, when GitHub delays or drops many scheduled runs)
+    - cron: '13 2,8,14 * * *'
     # Daily summary: 8:05am Bangladesh time = 02:05 UTC
     - cron: '5 2 * * *'
   workflow_dispatch:
@@ -17,6 +18,12 @@ on:
           - instant
           - summary
 
+# Only one run at a time. Before this, a delayed instant run and the summary run
+# often started together; both changed state.json and the second push was rejected.
+concurrency:
+  group: dpp-news-monitor
+  cancel-in-progress: false
+
 jobs:
   monitor:
     runs-on: ubuntu-latest
@@ -25,10 +32,14 @@ jobs:
 
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
+        with:
+          # Use the newest main, not the commit from when the run was queued,
+          # so a run that waited for another one starts from its saved state.
+          ref: main
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
@@ -66,5 +77,10 @@ jobs:
             echo "No changes to commit"
           else
             git commit -m "Update state [skip ci]"
-            git push
+            # If main moved anyway, rebase onto it and try again
+            for i in 1 2 3; do
+              if git push; then exit 0; fi
+              git pull --rebase -X theirs origin main || { git rebase --abort; exit 1; }
+            done
+            exit 1
           fi
