@@ -2209,7 +2209,316 @@
     "f9cf684f767fcb41": "2026-12-16T03:41:11.821540+00:00",
     "f81191e248994be8": "2026-12-16T03:41:11.821540+00:00",
     "c4bd0ffb9da0ed3e": "2026-12-16T03:41:11.821540+00:00",
-    "690e24eb24204135": "2026-12-16T03:41:11.821540+00:00"
+    "690e24eb24204135": "2026-12-16T03:41:11.821540+00:00",
+    "b753c2200662c163": "2026-12-16T18:53:38.235438+00:00",
+    "f942dcd023b7b026": "2026-12-16T18:53:38.235438+00:00",
+    "994d77c030ee6dfb": "2026-12-16T18:53:38.235438+00:00",
+    "449151031fa9f5ed": "2026-12-16T18:53:38.235438+00:00",
+    "216a886e61c04cee": "2026-12-16T18:53:38.235438+00:00",
+    "5c1728f7a9f32d46": "2026-12-16T18:53:38.235438+00:00",
+    "0e6c96daf752997d": "2026-12-16T18:53:38.235438+00:00",
+    "abf65fe2dfd79b83": "2026-12-16T18:53:38.235438+00:00",
+    "94308759b0bdfd53": "2026-12-16T18:53:38.235438+00:00",
+    "fa28374e9009c83c": "2026-12-16T18:53:38.235438+00:00",
+    "e48b6356fe3d502d": "2026-12-16T18:53:38.235438+00:00",
+    "014bdc01dea7a6fc": "2026-12-16T18:53:38.235438+00:00",
+    "89d3751c750a3dd0": "2026-12-16T18:53:38.235438+00:00",
+    "5a65e19922889a0e": "2026-12-16T18:53:38.235438+00:00",
+    "501c92c4217916a8": "2026-12-16T18:53:38.235438+00:00",
+    "821276a7764a102f": "2026-12-16T18:53:38.235438+00:00",
+    "e5f0a22c981b3da8": "2026-12-16T18:53:38.235438+00:00",
+    "6f4a1ba0b29d9d7f": "2026-12-16T18:53:38.235438+00:00",
+    "425b2c7efcbfb3dc": "2026-12-16T18:53:38.235438+00:00",
+    "796c443582e9335a": "2026-12-16T18:53:38.235438+00:00",
+    "5108701e72b7495f": "2026-12-16T18:53:38.235438+00:00",
+    "d5598f4532d54a46": "2026-12-16T18:53:38.235438+00:00",
+    "9ff7c3554ac49cbe": "2026-12-16T18:53:38.235438+00:00",
+    "b8618850e4e67563": "2026-12-16T18:53:38.235438+00:00",
+    "850603d0a3227e46": "2026-12-16T18:53:38.235438+00:00",
+    "cda847d870fe187a": "2026-12-16T18:53:38.235438+00:00",
+    "054289ef4d49c3ba": "2026-12-16T18:53:38.235438+00:00",
+    "bd592180499ff7ce": "2026-12-16T18:53:38.235438+00:00",
+    "ca3c57c5b13df9eb": "2026-12-16T18:53:38.235438+00:00",
+    "568892f809bfbbe3": "2026-12-16T18:53:38.235438+00:00",
+    "1e74f887a6d162e6": "2026-12-16T18:53:38.235438+00:00",
+    "db5029efacbf087f": "2026-12-16T18:53:38.235438+00:00",
+    "28ebd26ba107ed69": "2026-12-16T18:53:38.235438+00:00",
+    "e5bc67662c850bbe": "2026-12-16T18:53:38.235438+00:00",
+    "a68ba01b7572005a": "2026-12-16T18:53:38.235438+00:00",
+    "80fbd28c59ee0d31": "2026-12-16T18:53:38.235438+00:00",
+    "65188eee4f8815d1": "2026-12-16T18:53:38.235438+00:00",
+    "8008164ac2360105": "2026-12-16T18:53:38.235438+00:00",
+    "068d758947af61eb": "2026-12-16T18:53:38.235438+00:00",
+    "fa1165f000ed10b3": "2026-12-16T18:53:38.235438+00:00",
+    "5af6a2ebcfd3654f": "2026-12-16T18:53:38.235438+00:00",
+    "10677632114cf62c": "2026-12-16T18:53:38.235438+00:00",
+    "888320326bca7503": "2026-12-16T18:53:38.235438+00:00",
+    "64bd7110fc5d697c": "2026-12-16T18:53:38.235438+00:00",
+    "8144788818460d23": "2026-12-16T18:53:38.235438+00:00",
+    "9f1196ff4c6d25e8": "2026-12-16T18:53:38.235438+00:00",
+    "f14b6009f08ef3cc": "2026-12-16T18:53:38.235438+00:00",
+    "8596a6d8791c1140": "2026-12-16T18:53:38.235438+00:00",
+    "d5b13d22e049ca12": "2026-12-16T18:53:38.235438+00:00",
+    "3d2b62b67875abf2": "2026-12-16T18:53:38.235438+00:00",
+    "e2a80d7a96a697fc": "2026-12-16T18:53:38.235438+00:00",
+    "3001c02236743051": "2026-12-16T18:53:38.235438+00:00"
   },
-  "yesterday_items": []
+  "yesterday_items": [
+    {
+      "section": "international",
+      "source": "GoogleNews: ESPR garments",
+      "title": "| EU Ecodesign: Can brands secure scarce textile-recycled polyester? - Fibre2Fashion",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeXVCb1FtaGplZ3djemJxZUhYOWRQWTg1YjRIS2hzNUNjY3hqaGJ2QzhMcWRWYkhiRmRlQXBPTG4yM0gwMnYxRjRYNkJzbE1QNmdzdnZSTE9NdDhZLXNMVDFrbUh0blk0V0ZTMjdWanpGa0VvLTkxdDFyWjdLOG9qeElBNWZQMFY2YjNfLTZnS1RCQmhZa00tazhJNVVpSFFXdWdidXNJTURfNXB2OFc3dzlhd2ZTNi1MSWg2NWlXX3hXbnhFX2JLaEcwUTl3aGJFYTE1UmhyM1Q3LWVqUUJ3V3JGMHE?oc=5",
+      "pub": "2026-12-16T13:14:49+00:00",
+      "id": "1e74f887a6d162e6"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: ESPR garments",
+      "title": "EU seeks input on circular textile rules under ESPR - Fibre2Fashion",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN19qYzdCem9WbmtPbktJRU9qbWFmZTlldW9hbXZSdTZLTlhyZFhBQzdPSl9SbHNFQWN0Ny0tVEoxejNGZ1hPQlJGeG00bVhhNy15WjFaVDVVWDhOVmNEVmlaQTJteU5pMXBZZ2lsRDc0VHlWaWdmdTQ3WjhwQ0dndzA5NURDWGFjSUgxYmJfM19mVWV5RkVqcm5hT1h1QjBycWpTNmZHenk3VldEYzgydDMyMEg0VENvR2UwM0l5WQ?oc=5",
+      "pub": "2026-12-16T07:18:50+00:00",
+      "id": "db5029efacbf087f"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: ESPR garments",
+      "title": "| EU Ecodesign: Can brands secure scarce textile-recycled polyester? - Fibre2Fashion",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZnh6NUFOWjBRZG1zM3FXRjZGZU5RZFpIa1dEcWV5UHFjdnBGSGJEZnZHeC1lNDFfTVBwd3BKQlRzWGxWU2U5dHpLNmMxeThxTWpEZ1RtV3d4cXdvVkZiSzFhd0wySHJRR0hmRU9CX0JQNWttVU9JeUcyTThFNl93Q09HckZxTTlOYmc1ZVdOV3p2UTJIS0s4T1k5cXlXNENBT3Rib05OYlpHaEdITnpxcGFLS000UEN5UjNsdEFQWUNtQzhZRWxMMTkwX3BPWkNVQ1NKcVFHRkZZaXhIRmtla193QUl3WE5iblpvYWJMSkg?oc=5",
+      "pub": "2026-12-16T11:03:59+00:00",
+      "id": "28ebd26ba107ed69"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: ESPR garments",
+      "title": "EU launches apparel ecodesign consultation - Ecotextile News",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSHp2QnlUeHFzSzVtYmtjZjVUcE5oUm9yTVVQYXl4TWRzaVdEaloxUGZpUzBTbk1YS0o2MjdLSjhBV1k4N3ExU3FSVE1YMGt0b3pDTG5od1JVaWQxQmwxR216Rkg0RFozcG1JR0c4WXlmaTZtMWVlQ2tYdzRYN0VZWFhiZU9UN3gwQ2phakpDSHN3Y1ZNT09xVnVqSWFVM0lqczlN?oc=5",
+      "pub": "2026-12-16T13:58:59+00:00",
+      "id": "e5bc67662c850bbe"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: ESPR garments",
+      "title": "Fashion groups demand EU rules to curb textile microplastic shedding - Just Style",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZTTdEMEg3UnNFT0xra2ZsMkh6d3RxemRwVEhSUHAwcEpRZVNNUDNZbjduS3JpQTNsaG00N3cyVDBoUHVOb1B0UFZNWFAwWUg1aWgyOThmUnBvTVRxYUk5Z3E1Z3BFT2l5dHAzdFpBUQ?oc=5",
+      "pub": "2026-12-16T10:30:07+00:00",
+      "id": "a68ba01b7572005a"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: ESPR garments",
+      "title": "What is fashions new direction? Asias most comprehensive textile fairs hold the answer - ANTARA News",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWmZyWFlOY2c2am1peGVWaURIUGNTNkJjY1VHS3JQVW1CcGtFMnBSOGM1a2F4WmJ4RmwzNGdUUkZaSVpvckJCMHZpVkdvV0lXbHVqLU4wcEVfaU9tOTBxT0pIYXFlZ0VlaTVKNEROZmNTNkVwXzJtbENhN2NETnNaeUYzSXhIMFlWZ2ZhNXJjRWFDbzJPWGdzQ1VqY2E2dWVGR2F0YW1rRVg5dzdFZTYxVHJLcnFXVEJfeTNJSExXbEtQMXU0cGfSAcYBQVVfeXFMTVpmclhZTmNnNmptaXhlVmlESFBjUzZCY2NVR0tyUFVtQnBrRTJwUjhjNWtheFpieEZsMzRnVFJGWklab3JCQjB2aVZHb1dJV2x1ai1OMHBFX2lPbTkwcU9KSGFxZWdFZWk1SjRETmZjUzZFcF8ybWxDYTdjRE5zWnlGM0l4SDBZVmdmYTVyY0VhQ28yT1hnc0NVamNhNnVlRkdhdGFta0VYOXc3RWU2MVRyS3JxV1RCX3kzSUhMV2xLUDF1NHBn?oc=5",
+      "pub": "2026-12-16T09:41:10+00:00",
+      "id": "80fbd28c59ee0d31"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: Ecodesign textiles",
+      "title": "EU seeks input on circular textile rules under ESPR - Fibre2Fashion",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN19qYzdCem9WbmtPbktJRU9qbWFmZTlldW9hbXZSdTZLTlhyZFhBQzdPSl9SbHNFQWN0Ny0tVEoxejNGZ1hPQlJGeG00bVhhNy15WjFaVDVVWDhOVmNEVmlaQTJteU5pMXBZZ2lsRDc0VHlWaWdmdTQ3WjhwQ0dndzA5NURDWGFjSUgxYmJfM19mVWV5RkVqcm5hT1h1QjBycWpTNmZHenk3VldEYzgydDMyMEg0VENvR2UwM0l5WQ?oc=5",
+      "pub": "2026-12-16T07:18:50+00:00",
+      "id": "db5029efacbf087f"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: Ecodesign textiles",
+      "title": "EU launches apparel ecodesign consultation - Ecotextile News",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSHp2QnlUeHFzSzVtYmtjZjVUcE5oUm9yTVVQYXl4TWRzaVdEaloxUGZpUzBTbk1YS0o2MjdLSjhBV1k4N3ExU3FSVE1YMGt0b3pDTG5od1JVaWQxQmwxR216Rkg0RFozcG1JR0c4WXlmaTZtMWVlQ2tYdzRYN0VZWFhiZU9UN3gwQ2phakpDSHN3Y1ZNT09xVnVqSWFVM0lqczlN?oc=5",
+      "pub": "2026-12-16T13:58:59+00:00",
+      "id": "e5bc67662c850bbe"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: Ecodesign textiles",
+      "title": "European Commission Opens Consultation on Ecodesign Rules for Apparel - Oui Speak Fashion",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeFRMcWdBYUpUNENXRlR5S2J1U3J4Yk1wbXR2cVF4c3JQTUdPdHlBeFUyaHZaMWJsdUY5azFjQUlWU1EySW15RnRVMmV5UmYxTkJXYmtXOW51dng5SkNhVTU3SndVWUJ2YlVyc2taZWg0ME9UZHZyN3Z1d0Q3bjl6TWRfdnc4R082UzBTWWVYdHRkMlR0MjI2aGpSMjA3YXd1aUE?oc=5",
+      "pub": "2026-12-16T05:37:59+00:00",
+      "id": "65188eee4f8815d1"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: Ecodesign textiles",
+      "title": "Fashion groups demand EU rules to curb textile microplastic shedding - Just Style",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZTTdEMEg3UnNFT0xra2ZsMkh6d3RxemRwVEhSUHAwcEpRZVNNUDNZbjduS3JpQTNsaG00N3cyVDBoUHVOb1B0UFZNWFAwWUg1aWgyOThmUnBvTVRxYUk5Z3E1Z3BFT2l5dHAzdFpBUQ?oc=5",
+      "pub": "2026-12-16T10:30:07+00:00",
+      "id": "a68ba01b7572005a"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: Ecodesign textiles",
+      "title": "| EU Ecodesign: Can brands secure scarce textile-recycled polyester? - Fibre2Fashion",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeXVCb1FtaGplZ3djemJxZUhYOWRQWTg1YjRIS2hzNUNjY3hqaGJ2QzhMcWRWYkhiRmRlQXBPTG4yM0gwMnYxRjRYNkJzbE1QNmdzdnZSTE9NdDhZLXNMVDFrbUh0blk0V0ZTMjdWanpGa0VvLTkxdDFyWjdLOG9qeElBNWZQMFY2YjNfLTZnS1RCQmhZa00tazhJNVVpSFFXdWdidXNJTURfNXB2OFc3dzlhd2ZTNi1MSWg2NWlXX3hXbnhFX2JLaEcwUTl3aGJFYTE1UmhyM1Q3LWVqUUJ3V3JGMHE?oc=5",
+      "pub": "2026-12-16T13:14:49+00:00",
+      "id": "1e74f887a6d162e6"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: Ecodesign textiles",
+      "title": "What is fashion’s ‘new direction’? Asia’s most comprehensive textile fairs hold the answer - The Malaysian Reserve",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUG1kTUttbm9JVzRNOG1uanlXVnM4NWtuaW16OGtWc3Bob1Y1SXdLdUUwOXFZclRlUk5lUkx6VzhSMUVTaURfYXJVZGdXdE9FRzlmZGpTMkdwMWRCb0tKcXVYWS1jMkItaF9WX2hwNnRwRVFFTHFpbEVRREgtZkc0NVk5azVkWHZ6XzNXSGJyWDJFTHZGbnNrWTZjTkYyYjJSQTdlSVlia1pOSXF5S2F3VWRIWFUydDg4V2Raa0FEWURMTWtjM1ZlOA?oc=5",
+      "pub": "2026-12-16T04:34:32+00:00",
+      "id": "8008164ac2360105"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: Ecodesign textiles",
+      "title": "| EU Ecodesign: Can brands secure scarce textile-recycled polyester? - Fibre2Fashion",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZnh6NUFOWjBRZG1zM3FXRjZGZU5RZFpIa1dEcWV5UHFjdnBGSGJEZnZHeC1lNDFfTVBwd3BKQlRzWGxWU2U5dHpLNmMxeThxTWpEZ1RtV3d4cXdvVkZiSzFhd0wySHJRR0hmRU9CX0JQNWttVU9JeUcyTThFNl93Q09HckZxTTlOYmc1ZVdOV3p2UTJIS0s4T1k5cXlXNENBT3Rib05OYlpHaEdITnpxcGFLS000UEN5UjNsdEFQWUNtQzhZRWxMMTkwX3BPWkNVQ1NKcVFHRkZZaXhIRmtla193QUl3WE5iblpvYWJMSkg?oc=5",
+      "pub": "2026-12-16T11:03:59+00:00",
+      "id": "28ebd26ba107ed69"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: Ecodesign textiles",
+      "title": "Europe adopts circular economy package with textile consultation - Fibre2Fashion",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQnFXM3Zwb3lTWlpkUXlVU3Zkc3d2T2NLVWRrR19vdjdDaDRfc0FINk5fVGIxUldHUnV4dkctRm0zNXdQSEo4T3lzOU9EOUdPZGZuYVFJcDlId24yZS1HVy1UbjZ3eXBKd0JxRlpNUzR4dHRVX096TDlzRkd6MWlLdGU2alVVdFgzMm04VWR4UTJFbUVIel9NSHR6VmQwa3d3MzFvdWV5bHpYX3l0cEVURjFGU0k0empFQTBYLXN1eGFDVV83V0VkbU5rcXRUQkJI?oc=5",
+      "pub": "2026-12-16T08:53:19+00:00",
+      "id": "068d758947af61eb"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "How the India-EU FTA To Reshape Indian Textile & Apparel Exports - Textile Excellence",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQby1NalVXbXkyR2E2eFZiYlZzcjVMUTNQNVNwMzg2cEhuRnlIeVhzeHkwQy1NY0tmS1A5VnJEc21qMERmZnEyckxZMGc5d0VHbTNIRlVGYW9UX241VEZoZHNYMHUzbVZBUDhfWWFocV9YbXFVOFBKal9zZHhhRy1GSEtrNmdaODhybVVwYzEwakx3OS1MaHpHYi1XWFlhX1Q4dmFKZkFkd3VfVWpNSVRvVnRzcw?oc=5",
+      "pub": "2026-12-16T17:53:19+00:00",
+      "id": "fa1165f000ed10b3"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Three basic categories drive 66% of Bangladesh apparel exports as high-value share slips - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWt1VG1janVWNldodDVqa1ZLamRhVk5RVFNkeUpybE9uQ2E4eFlZRnNjaXAzMm9icHl2Mk13eTZuY1V6SUowbjdNOGZUelo1TmhtUlBDSFlMa0xuR0hFNWY4SlQwMV9KYkxhVHdKUHZhanpvNE10dGd4QnRiNWxDSF8xRVJKazJ5UENCUmtjbTI1cHZoQmVmb2YzcVB6QnRzc2JOOEpsT0VpWlJWV3ZiZU4xbXRGWmhO?oc=5",
+      "pub": "2026-12-16T04:59:44+00:00",
+      "id": "5af6a2ebcfd3654f"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "Three basic categories drive 66% of Bangladesh apparel exports as high-value share slips - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWt1VG1janVWNldodDVqa1ZLamRhVk5RVFNkeUpybE9uQ2E4eFlZRnNjaXAzMm9icHl2Mk13eTZuY1V6SUowbjdNOGZUelo1TmhtUlBDSFlMa0xuR0hFNWY4SlQwMV9KYkxhVHdKUHZhanpvNE10dGd4QnRiNWxDSF8xRVJKazJ5UENCUmtjbTI1cHZoQmVmb2YzcVB6QnRzc2JOOEpsT0VpWlJWV3ZiZU4xbXRGWmhO?oc=5",
+      "pub": "2026-12-16T04:59:44+00:00",
+      "id": "5af6a2ebcfd3654f"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "পোশাক রপ্তানির প্রায় অর্ধেকই সস্তা ট্রাউজার-টিশার্ট, কমল উচ্চমূল্যের হিস্যা - muktokontho.org",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxUGR1clQwWFBYc0JEb2ZXVEJLSlYtTFB5MXNudU9keGxOeTBzVHVJRkRFbEI0a2JwYzBGS1RGang2a3B3RGhPWWpOcFB0TEF3bHlNZXExQVFqNm04dXA1bnI3Tk95MUZrcmM3Y1V6UWxFb1FQbkhjVw?oc=5",
+      "pub": "2026-12-16T16:59:30+00:00",
+      "id": "10677632114cf62c"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "২০০ কোটি মানুষের বাজারে নতুন বাণিজ্যিক দিগন্ত, ইউরোপীয় ইউনিয়নের সঙ্গে চুক্তি ভারতের - Najarbandi",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ldk93d1Y2bm9ja2tNeWMtOFRCbUYzVzdMOTFIYjFQVG9PX0hJQlZYRXJuc3hha05zZjdCXy1aZEI1N0duMDJYaVdEdmh5RVFHd1Q4N1c2Yl9lWEY1X3YzVmF4Wm9PdldOc2F0YkR3?oc=5",
+      "pub": "2026-12-16T17:34:31+00:00",
+      "id": "888320326bca7503"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ভারত-ইইউ মুক্ত বাণিজ্য চুক্তি স্বাক্ষর! ২৭ দেশের বাজারে শুল্কমুক্ত রপ্তানির সুযোগ ভারতের - Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQd1E2RnpYV1hJT0dtYTZZWlBFdERSWVlkWkV5d29UdkY0c1FyLXhpNWUzcVhQRVZ6LU9vVnpBTWFnbVN5OEdWUVlTcnluQmJqN3ZONC03eE9teHEtSlh6QThJeHY0X3VPZlZHUUluMHFtSk42ejd4MDBDdUdLVHVBY25qaDBLaGUzLUppb3BOdlFPeDVFR0xkN1Z0YzNocXc5U3RpNDJJUlJHcjhpSG9lVWY2VEk5SkgxRHRTS2g4M0pYRllzWHp4WVBZdW5OM1RGcVp3OF8ybWZzbGsxQnlkZE9pQ1AzZm42WEpoLW5VcE5sZDJKaGpEU2JSNE9IYTZ1UG9mSTVUY28yUQ?oc=5",
+      "pub": "2026-12-16T17:23:47+00:00",
+      "id": "64bd7110fc5d697c"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ব্রাসেলসে ঐতিহাসিক ভারত-ইউরোপ মুক্ত বাণিজ্য চুক্তি (FTA)! বিলাসবহুল গাড়ি, ওয়াইন থেকে ইতালীয় পাস্তা—ভারতীয়দের জন্য কী কী সস্তা হচ্ছে? কবে থেকে মিলবে সুবিধা? - Sangbad Ekalavya",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPemFJb0lfVEFHTVV4bVFta2lDX1hSbEhQWFJacGl1VnNxRmdueTI1S0hUd04zWVJFcDNNUWNqSmNkVGVPdjZQNmlyckhrb0NWWWNwSDhobnh5M01Fb3BSTE1pMkEwRmpscDl2bDFCT2lFcjV3R1Q2M3Rlb3UtMnRNcFNMZlA4UGJOWkx6TVJZdEp1OER0VDlXM2Y4VXRtNnFCZE5JekZrcFpXRmc3VmV2U2c1NDMzZVFQMlJpRm9SOA?oc=5",
+      "pub": "2026-12-16T11:20:00+00:00",
+      "id": "8144788818460d23"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপের ‘হ্যাঁ’ অন্যদের ‘না’ - দৈনিক এদিন",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DaWRTbmV5TkZZNzZIbTZwMnpLZ0xTaHdlREhuVno4OTlEU09OeXVpdS1MMUJ2OG1ibFBkRkdQdHMwVXdXbnZhd2tkMm5WQ1p2eHc?oc=5",
+      "pub": "2026-12-16T04:21:00+00:00",
+      "id": "9f1196ff4c6d25e8"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "আফ্রিকার বাজারে রপ্তানি সম্প্রসারণের ‘বড় সুযোগ’ বাংলাদেশের - nagorik tv",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBycDZnak5wdGMzNHlqMThYY3hFWkU4MERxRWx0MHdzYzV1QlV2aWQwdU9ESG9LMzVMY0RGbDltTGQ?oc=5",
+      "pub": "2026-12-16T05:15:48+00:00",
+      "id": "f14b6009f08ef3cc"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "আফ্রিকার বাজারে রপ্তানি বৃদ্ধির সম্ভাবনা - Bangla Barta",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iM29iVzJaVGNndTV6dGdQcm0xSWhXeThMNGhzT0Q5ZjdLLUxwMDBNSkhFXzN5UHdwa2JIdElMclJPVnpyQUd6TzVnelpubi1SMU1mR0pLU0Z6QXFF?oc=5",
+      "pub": "2026-12-16T03:22:00+00:00",
+      "id": "8596a6d8791c1140"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "আফ্রিকার বাজারে রপ্তানি বাড়ানোর বড় সম্ভাবনা বাংলাদেশের - Protidiner Sangbad",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wa2p0RnBGZVFUZkVFQ3BKb3BVUnlZa1RlbGd3bV9BbE1iM2llUFZwS2lzRzlvVllEbkZDUzFXYjdHcVRESmNqRXJzcnBvZ0FJMEJ3dlZXQUQ2dw?oc=5",
+      "pub": "2026-12-15T19:18:39+00:00",
+      "id": "d5b13d22e049ca12"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "India EU FTA | ভারত-ইইউ বাণিজ্যে নতুন দিগন্ত, ২০০ কোটি মানুষের বাজার খুলতে ঐতিহাসিক মুক্ত বাণিজ্য চুক্তি - Uttarbanga Sambad",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZzczWHlkWGZpNDdPcm9qWUpGOWhCYUYyT3FaYkR2aS1jbXFha0RseEtMZVFDYnpKbDF1NzFIamVzVFhyN21SSkM0X2RSa2lpQ1VON2ZENzFhT0FRTTMyNXZfN2J6emNHbHFuUEJMamJzV0RqWnM1NUxIdXpnQnNFZA?oc=5",
+      "pub": "2026-12-16T16:27:00+00:00",
+      "id": "3d2b62b67875abf2"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "বাংলাদেশ-কাতার সম্পর্ককে কৌশলগত অংশীদারিত্বে রূপ দেওয়ার আহ্বান স্বরাষ্ট্রমন্ত্রীর - Gulf Bangla",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqQkpSOVY1SHJYRG5CYmtDX1NwTmhRd2I0ZEMtb0VXTllrdW5WeV9SVGhwWlRDLVQ5SkxROFRuYTJoLTB0T1NBVXBwdzNza3pRRWxZcQ?oc=5",
+      "pub": "2026-12-16T03:08:28+00:00",
+      "id": "e2a80d7a96a697fc"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "২০০ কোটি মানুষের বাজারে নতুন বাণিজ্যিক দিগন্ত, ইউরোপীয় ইউনিয়নের সঙ্গে চুক্তি ভারতের - Najarbandi",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ldk93d1Y2bm9ja2tNeWMtOFRCbUYzVzdMOTFIYjFQVG9PX0hJQlZYRXJuc3hha05zZjdCXy1aZEI1N0duMDJYaVdEdmh5RVFHd1Q4N1c2Yl9lWEY1X3YzVmF4Wm9PdldOc2F0YkR3?oc=5",
+      "pub": "2026-12-16T17:34:31+00:00",
+      "id": "888320326bca7503"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ব্রাসেলসে ঐতিহাসিক ভারত-ইউরোপ মুক্ত বাণিজ্য চুক্তি (FTA)! বিলাসবহুল গাড়ি, ওয়াইন থেকে ইতালীয় পাস্তা—ভারতীয়দের জন্য কী কী সস্তা হচ্ছে? কবে থেকে মিলবে সুবিধা? - Sangbad Ekalavya",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPemFJb0lfVEFHTVV4bVFta2lDX1hSbEhQWFJacGl1VnNxRmdueTI1S0hUd04zWVJFcDNNUWNqSmNkVGVPdjZQNmlyckhrb0NWWWNwSDhobnh5M01Fb3BSTE1pMkEwRmpscDl2bDFCT2lFcjV3R1Q2M3Rlb3UtMnRNcFNMZlA4UGJOWkx6TVJZdEp1OER0VDlXM2Y4VXRtNnFCZE5JekZrcFpXRmc3VmV2U2c1NDMzZVFQMlJpRm9SOA?oc=5",
+      "pub": "2026-12-16T11:20:00+00:00",
+      "id": "8144788818460d23"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ভারত-ইইউ মুক্ত বাণিজ্য চুক্তি স্বাক্ষর! ২৭ দেশের বাজারে শুল্কমুক্ত রপ্তানির সুযোগ ভারতের - Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQd1E2RnpYV1hJT0dtYTZZWlBFdERSWVlkWkV5d29UdkY0c1FyLXhpNWUzcVhQRVZ6LU9vVnpBTWFnbVN5OEdWUVlTcnluQmJqN3ZONC03eE9teHEtSlh6QThJeHY0X3VPZlZHUUluMHFtSk42ejd4MDBDdUdLVHVBY25qaDBLaGUzLUppb3BOdlFPeDVFR0xkN1Z0YzNocXc5U3RpNDJJUlJHcjhpSG9lVWY2VEk5SkgxRHRTS2g4M0pYRllzWHp4WVBZdW5OM1RGcVp3OF8ybWZzbGsxQnlkZE9pQ1AzZm42WEpoLW5VcE5sZDJKaGpEU2JSNE9IYTZ1UG9mSTVUY28yUQ?oc=5",
+      "pub": "2026-12-16T17:23:47+00:00",
+      "id": "64bd7110fc5d697c"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "পোশাক রপ্তানির প্রায় অর্ধেকই সস্তা ট্রাউজার-টিশার্ট, কমল উচ্চমূল্যের হিস্যা - muktokontho.org",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxUGR1clQwWFBYc0JEb2ZXVEJLSlYtTFB5MXNudU9keGxOeTBzVHVJRkRFbEI0a2JwYzBGS1RGang2a3B3RGhPWWpOcFB0TEF3bHlNZXExQVFqNm04dXA1bnI3Tk95MUZrcmM3Y1V6UWxFb1FQbkhjVw?oc=5",
+      "pub": "2026-12-16T16:59:30+00:00",
+      "id": "10677632114cf62c"
+    },
+    {
+      "section": "bangladesh",
+      "source": "Prothom Alo (Bangla)",
+      "title": "পোশাক রপ্তানির প্রায় অর্ধেকই সস্তা ট্রাউজার ও টি–শার্ট, উচ্চমূল্যের পণ্যের হিস্যা কমেছে",
+      "link": "https://www.prothomalo.com/business/industry/dfjstdzgnl",
+      "pub": "2026-12-16T16:59:30+00:00",
+      "id": "3001c02236743051"
+    }
+  ]
 }
