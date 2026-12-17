@@ -2185,7 +2185,422 @@
     "d5b13d22e049ca12": "2026-12-16T18:53:38.235438+00:00",
     "3d2b62b67875abf2": "2026-12-16T18:53:38.235438+00:00",
     "e2a80d7a96a697fc": "2026-12-16T18:53:38.235438+00:00",
-    "3001c02236743051": "2026-12-16T18:53:38.235438+00:00"
+    "3001c02236743051": "2026-12-16T18:53:38.235438+00:00",
+    "40e40bfbe326a41f": "2026-12-17T08:21:12.349626+00:00",
+    "988c795cccf9d777": "2026-12-17T08:21:12.349626+00:00",
+    "819ef12e5ced99b2": "2026-12-17T08:21:12.349626+00:00",
+    "56e7ea86765511fd": "2026-12-17T08:21:12.349626+00:00",
+    "a2219ba43801f02e": "2026-12-17T08:21:12.349626+00:00",
+    "3521e4ae7fbc4438": "2026-12-17T08:21:12.349626+00:00",
+    "be641737d5da195f": "2026-12-17T08:21:12.349626+00:00",
+    "5e2a249e70394cf2": "2026-12-17T08:21:12.349626+00:00",
+    "6f85ce2d4fbdcd2d": "2026-12-17T08:21:12.349626+00:00",
+    "c4e1304b42df5f72": "2026-12-17T08:21:12.349626+00:00",
+    "ad7800d76e98661c": "2026-12-17T08:21:12.349626+00:00",
+    "54e8a037619d4182": "2026-12-17T08:21:12.349626+00:00",
+    "0d640f3bb7059022": "2026-12-17T08:21:12.349626+00:00",
+    "be28deafadd5bbca": "2026-12-17T08:21:12.349626+00:00",
+    "5dce14a1fa50f03b": "2026-12-17T08:21:12.349626+00:00",
+    "6bcad2700ba52119": "2026-12-17T08:21:12.349626+00:00",
+    "c713548d9779e7b0": "2026-12-17T08:21:12.349626+00:00",
+    "6ffd553aaba3c207": "2026-12-17T08:21:12.349626+00:00",
+    "1518642651e71ef7": "2026-12-17T08:21:12.349626+00:00",
+    "1fd95b04ec7c97a4": "2026-12-17T08:21:12.349626+00:00",
+    "544c38363cfbf30b": "2026-12-17T08:21:12.349626+00:00",
+    "cfd3e58a9f81ebb5": "2026-12-17T08:21:12.349626+00:00",
+    "458a56fbd7ce6557": "2026-12-17T08:21:12.349626+00:00",
+    "49abe68cfc16cdf2": "2026-12-17T08:21:12.349626+00:00",
+    "4b50f5ea5eceb10a": "2026-12-17T08:21:12.349626+00:00",
+    "38629d718c15cfd2": "2026-12-17T08:21:12.349626+00:00",
+    "c40c30698135176e": "2026-12-17T08:21:12.349626+00:00",
+    "dbf7e56733a581fa": "2026-12-17T08:21:12.349626+00:00",
+    "c0db74b7783a26fa": "2026-12-17T08:21:12.349626+00:00",
+    "6dc879cff141d567": "2026-12-17T08:21:12.349626+00:00",
+    "036b11dec6762b93": "2026-12-17T08:21:12.349626+00:00",
+    "91155c23a889ea9a": "2026-12-17T08:21:12.349626+00:00",
+    "483eb02cd86f1e23": "2026-12-17T08:21:12.349626+00:00",
+    "28c2bb931e7ef3c6": "2026-12-17T08:21:12.349626+00:00",
+    "fcf9468f2fd4c4fd": "2026-12-17T08:21:12.349626+00:00",
+    "4a61629cace0efa9": "2026-12-17T08:21:12.349626+00:00",
+    "14c6a3a8ed69df40": "2026-12-17T08:21:12.349626+00:00",
+    "890f672fb53334a8": "2026-12-17T08:21:12.349626+00:00",
+    "b5194800dbbc5bea": "2026-12-17T08:21:12.349626+00:00",
+    "37b670c30ce4dc61": "2026-12-17T08:21:12.349626+00:00",
+    "78ddd92ebc6df1a9": "2026-12-17T08:21:12.349626+00:00",
+    "aed15f1d6f943fd0": "2026-12-17T08:21:12.349626+00:00",
+    "8cb428a09ea55635": "2026-12-17T08:21:12.349626+00:00",
+    "7455a2a296443818": "2026-12-17T08:21:12.349626+00:00",
+    "98eabb98b39e2cb0": "2026-12-17T08:21:12.349626+00:00",
+    "2a33232f77b134c5": "2026-12-17T08:21:12.349626+00:00",
+    "c04c3d54ba8e0613": "2026-12-17T08:21:12.349626+00:00",
+    "0f31cc53ee84cf6b": "2026-12-17T08:21:12.349626+00:00",
+    "4abaa20175c87fb2": "2026-12-17T08:21:12.349626+00:00",
+    "ef051f97c1c46257": "2026-12-17T08:21:12.349626+00:00",
+    "d6a2aa4a0979c184": "2026-12-17T08:21:12.349626+00:00",
+    "04a12f3a8f7af9ba": "2026-12-17T08:21:12.349626+00:00",
+    "f20d2c8e6d86f082": "2026-12-17T08:21:12.349626+00:00",
+    "a8f95271fc05b6d6": "2026-12-17T08:21:12.349626+00:00"
   },
-  "yesterday_items": []
+  "yesterday_items": [
+    {
+      "section": "international",
+      "source": "GoogleNews: DPP textiles",
+      "title": "SIMA applauds India’s Triple Trade breakthrough with Canada, US & EU - The Textile Magazine",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOVJRRTlNVkVYSlpRYWpBVjZmS1dTeEU1NGY3SGRWMEFPaFlBN0ltV2ZCaF9qTnBmVjlLc0QxVmg4U1RvVTlvVURoZEhYUGFQS2VqckJYdnUzVjVDampIUlVRZVNqdENsU3BIbmpBX2ZPVnJYcWF0bWpKUm1ZdWVvWThweFdFUl9MNWhKSExyTlMwQ1NldThoc3pfWUpHWVY0bkFMcg?oc=5",
+      "pub": "2026-12-17T05:31:36+00:00",
+      "id": "544c38363cfbf30b"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: ESPR garments",
+      "title": "| EU Ecodesign: Can brands secure scarce textile-recycled polyester? - Fibre2Fashion",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcWl5ei1WYkpXbEtxZGlnY19PRlc0ZWtpRUNFRGN0ZHlJOC1aQTFuSnR5TE5yRXBWRVNtdkRrb2NidUhhMG5yTnBTWWRzV2dhSnhxaXpUWm4tZVdHa3kxS2hfQVI1RERKS1VvRkZjanlkU3VjMG9lY09qekhZSndKazBXM1M2VXRhOV9icGVia0pQeHhQclFuNzdpVk1sUjhpbnNyLWpGQUtnSnN0YldnRlVPWWVlX05xQk5oWVI2cWNJanVKazNoUk5JN1FOTVphQ2pueWFkby1od1VfOXRUazlkTQ?oc=5",
+      "pub": "2026-12-16T17:29:29+00:00",
+      "id": "cfd3e58a9f81ebb5"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: Ecodesign textiles",
+      "title": "| EU Ecodesign: Can brands secure scarce textile-recycled polyester? - Fibre2Fashion",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSWVDQ3M3WWZUa3VrSmFVbFhFM3JFOHlTVC1TS1VHTEE2eWRuV3dMYndBU0wzU2tRSEdDRUxFRjZqaFBJdUdIR29zbEpReFkzVWNDQlZPSGJJOHVMcDBwTnJRZFkwNUF3S3l3dlFMR0dfeFNoQl9PblhZTmVSa0dBdzliSW9KVkI0ZmgxMW1LeXR6ejhoTzZhNExuM19vNDhkNlRQUzlCNkpOWVhqa2l2d0JjQS1KNlBXSDlzNEY2Rm1SSm5od0VGbVQzRjBCcVhYbGdaTHVJcERtbEYyQmZzUUhnQUp5R0w5TTcxUkFB?oc=5",
+      "pub": "2026-12-16T16:59:12+00:00",
+      "id": "458a56fbd7ce6557"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: Ecodesign textiles",
+      "title": "EU adopts Circular Economy Act with new EPR rules and landfill levy - letsrecycle.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd0ppRXJyb2RTa3lodWFObl93VmI2cFhUendZWkl3NTlLNWo5ejFDMlZraU9hNDZCTUtOZHVmY2tEeFVwZXU5TFpkQTgyYV9KRlloa3djQzNOTE5WUXB6N3BnQ2JfYzdud3hhSVRTemJXaDhDTjRIc2huSzNYclZfT3VjZWhWUVhXZXBJMDRqdExvd2dLTTQ5LVJGZ2lPNTlDSHVB?oc=5",
+      "pub": "2026-12-16T13:36:37+00:00",
+      "id": "49abe68cfc16cdf2"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: Ecodesign textiles",
+      "title": "Supercircle develops automated technology for footwear recycling - Textile Today",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHczYTZfTUxIVy0zWDBnWi1iS0NEZDlTdjB4cHJEQlZoTnpPMmJqUEZwbWVFckhJLUdKSlI5MnI3eDJXbXJfVllEWUdmOWMzTWdNcFJrbWptWHREdkxmZVZnRlZReXlEZENpVEZETTE0M2JnNFBxNExjSnd1NldseDVHdEp4VjFDamhrZ09EbUtNdHplNlhFa2Y4TUk?oc=5",
+      "pub": "2026-12-17T05:58:26+00:00",
+      "id": "4b50f5ea5eceb10a"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "India and EU sign free trade deal covering $25 trillion market - Daily Voice Of Asia",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXk1a2VMTDJpQmExcFpMdkFES1ZVVjF5b1djaDhNV0tJWkpqQ0U2UEh6bkFIVGVqYzR2QnNxTDlOZUFVcjV2T1cwWDJGTkN4dlpfOVdZN2cxTWJuR2VtR2FBZTFaVDM5RGZ1Y3pQTWlZMUx5T3NrclJoYU5nNGx1cEl3TXBxaUNsMFBmbzM2WEN6dXZfaGY5ODFITQ?oc=5",
+      "pub": "2026-12-17T06:44:21+00:00",
+      "id": "38629d718c15cfd2"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "How India-EU mega FTA has Pakistan, Bangladesh spooked - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeEx4MVZUV1dEQTZmX1JUYndKeDU5b0lEdmR0c3FPUmQ1RGIyb2hxSTlEZDZSWVdtdFRKVlVWdndfWTBDSjVibG9maktCNTl2V2VXRmpCZWtRalBrZm1Bb0lwZU9uVG42WWtqc0Z0cUY3MVhHaHhVTDdaMjZ4Qm40OVpYcWlNTkVOVEpJd3BiM0VhTGpVbEVJNEQwNFI5SWR5VUw2OVAxdWd6RHJVSFhnNl9DOS0wbGJYTnpFcFczaWdIcEc4bWNoUGRvSDRGZzM4UmVUQXZGTVJfd9IB2gFBVV95cUxQeEx4MVZUV1dEQTZmX1JUYndKeDU5b0lEdmR0c3FPUmQ1RGIyb2hxSTlEZDZSWVdtdFRKVlVWdndfWTBDSjVibG9maktCNTl2V2VXRmpCZWtRalBrZm1Bb0lwZU9uVG42WWtqc0Z0cUY3MVhHaHhVTDdaMjZ4Qm40OVpYcWlNTkVOVEpJd3BiM0VhTGpVbEVJNEQwNFI5SWR5VUw2OVAxdWd6RHJVSFhnNl9DOS0wbGJYTnpFcFczaWdIcEc4bWNoUGRvSDRGZzM4UmVUQXZGTVJfdw?oc=5",
+      "pub": "2026-12-17T01:00:00+00:00",
+      "id": "c40c30698135176e"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Renata expands EU market presence - New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56UE1BQTlyWkl4VG55X0h5Wko0WjdGU2VGR182YkxNVExsTkJBU1FhWGhpLXRRcXpjVlF4YzBfNGtYb01ma2RfU3FOZTc3bC1McGZPTlBqQXlOUHBMRm5lWFpwOF9mcm1taVRFaWtWZmRhdWoyNUdjZFNrOHRNMTA?oc=5",
+      "pub": "2026-12-16T18:33:17+00:00",
+      "id": "dbf7e56733a581fa"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Just transition for RMG - New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSc21taF9sWTlyM2ZxYm1GZi1QSDdFQVYzNndtWS00ckxneUo1SlVVUDJiZVF1WU1FWDQ5REF3UVpwUXhLTG1Ua3otUHpqR2F1MnNYclBvZ0xhZG1jT1lNTG9DbGxMV0RuMUdXVTd5UzhMdXFo?oc=5",
+      "pub": "2026-12-16T08:45:20+00:00",
+      "id": "c0db74b7783a26fa"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "As India signs EU trade deal, Pakistan and Bangladesh risk losing their tariff edge in Europe - News9live",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSUdISUdfSDNWSU5JR05LU2UxU0Q0VDRMT3RnNndiVTM2VGlDblI5dUNrbVhPWVFTRUFvSllLbHZlUGc2ZGNwTHRlMWt3UEdxMlBMeXpyOVNwbFpNVnp3eHd3YUFOcjVrTVFjOTFnOTZjSWlMbzZWYmJXNnFmdzNKd05USkluMnIzZXJJQkdCWWFmV2JFV01DcGVMbzFPQmZjNzYtdDJ2QmZMWHJZVEdKT1luLVV5Y09TUWtXVHYyallFVUo5TWxQdVFFRVJDTEZpOXfSAdIBQVVfeXFMTklHSElHX0gzVklOSUdOS1NlMVNENFQ0TE90ZzZ3YlUzNlRpQ25SOXVDa21YT1lRU0VBb0pZS2x2ZVBnNmRjcEx0ZTFrd1BHcTJQTHl6cjlTcGxaTVZ6d3h3d2FBTnI1a01RYzkxZzk2Y0lpTG82VmJiVzZxZnczSndOVEpJbjJyM2VySUJHQllhZldiRVdNQ3BlTG8xT0JmYzc2LXQydkJmTFhyWVRHSk9Zbi1VeWNPU1FrV1R2MmpZRVVKOU1sUHVRRUVSQ0xGaTl3?oc=5",
+      "pub": "2026-12-17T05:00:28+00:00",
+      "id": "6dc879cff141d567"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "India EU Trade Deal Sends Shockwaves Across Asia! Pakistan and Bangladesh’s Textile Dominance Faces Major Test - DNP India",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM2dvdTBEalFHREp3NENfX0FFOXE0YnB4ZXF5S21uS3JfUnU0VndaV0doaGVYQWs0VzJIU1pGM0NFQU8xZDV2dk42RVdKNC1YLXhJZWNqMXEweFdiXzI4T0dRODlNY19HYkJJYnFWekd2SXBmN0xrblZOci1aWDRNWm1qcHFncHJyZG5Hb05PTlFYWm13UzVsTzRUVUx6TmZSbnU2bzRmVGdRMFhmRE9abTkzNkpaajh3Ri1QRUdCMUpGSUFrLWxJM1U4MXl3bjBTRGRHYzQ4cnB0N0tBOUVZ0gHfAUFVX3lxTE0zZ291MERqUUdESnc0Q19fQUU5cTRicHhlcXlLbW5Lcl9SdTRWd1pXR2hoZVhBazRXMkhTWkYzQ0VBTzFkNXZ2TjZFV0o0LVgteEllY2oxcTB4V2JfMjhPR1E4OU1jX0diQklicVZ6R3ZJcGY3TGtuVk5yLVpYNE1abWpwcWdwcnJkbkdvTk9OUVhabXdTNWxPNFRVTHpOZlJudTZvNGZUZ1EwWGZET1ptOTM2SlpqOHdGLVBFR0IxSkZJQWstbEkzVTgxeXduMFNEZEdjNDhycHQ3S0E5RVk?oc=5",
+      "pub": "2026-12-17T05:42:36+00:00",
+      "id": "036b11dec6762b93"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "India-EU FTA: Apparel exporters get an edge over China, Bangladesh - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOby1wZWptTkVtem1sRk5WWFZKcHRsVkJ6d0tPRl9RWjEwMklzZTBMWFI4OW1NYTBJWVlmdmpOQnNLVV94YVpkV0ZYemctNEVzN3kySTFJWnF3Z1JOVlZnWFNLVERwXzhDdVR6T0hrY3h6emRHazdlLV9zc19qTUJfeWhiMUtFMVRicDcwRXE0X1Z1aE5MMnB1Q19LUkdJUFpYOFBHb2hpdDRBTjQxcU9JeDdHUkk3QlQxbVJCUVlzaVM5REdsVXMzaUQzM211ek4tRXlXcXRxT1RWRVRzRFJQVkZR0gHnAUFVX3lxTE5DZ0Zha0FXMFBPUkVIT2l1SnB4ZWxHcnJSdDh1RURBd09PQ0lzYV85VHppSzlfcnRsdEpkckVCWWxYZThNd2ZxT1FKRnA3X01CS201bjhMU04tV2phcWFvVDRuaERrWWNtRWthTmhvQnhLMmliUWZ3eDRzVlhxR0VnVGVCa2E0dy1wT3dVbkRtajlkWFcwekNVLUt5eTBzMktsYk1kZGpMeVBMMjdiMkdsNmpCQUt6U2UtdGhoMm1OWmdYX1lWZ25Wdi1EbzYxTFgwXzllR25xR0hnS0hpaW9PN1habC05VQ?oc=5",
+      "pub": "2026-12-16T19:40:29+00:00",
+      "id": "91155c23a889ea9a"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "Basic garments lead RMG exports in Jul–Nov - The Daily Ittefaq",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUmxnZzBkSEk1aldYSGVJd3FsZ0dFLWZIOWR4cG1YU18wSnNVZWEzUWx2MHoyNVZ6VFViYzdUMmh5dGYxMWxvNDdiZ3pEbERybEtNUjQySktBOEhxXzNGc2JRSXlTOVpxaXRKVGZ2Y3k0VEM2elNHaTdkSGlvQXVtRnVkU2NVMzQ3b2fSAY8BQVVfeXFMUGNXOUw1eko1bFZBRGRjcFdiMDJCT3YwNm9yYWREQkdQRTNVYU5LcnZNRjVIWFhFaUhnNm5XTlNNR3FrYWJrUjlxSjZaYnR4X1dKeWZjcWxVRTJ0bU1MX2VMNnlmYlB1Q1NsbnlQMVYtUGFWbmVuZi13TC1zMmxXMWFtUGIwUF9JYkY3Nl9fTnc?oc=5",
+      "pub": "2026-12-17T03:20:40+00:00",
+      "id": "483eb02cd86f1e23"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ভারত-ইইউ বাণিজ্য চুক্তি, চাপে পড়তে পারে বাংলাদেশের পোশাক খাত - সুনামগঞ্জের খবর",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hMDVuQS1TX0QtVjBFYXZ3TEoxRDVLc0tra3ZJZjFUM3JsNHl1UlFYQlZRSXR6amY4LXF5WFN4Q2tzY1M2QnR0ZnVub2RTRGJYTkZFUDR4cDh5MFU?oc=5",
+      "pub": "2026-12-17T06:33:00+00:00",
+      "id": "28c2bb931e7ef3c6"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ভারত-ইইউ বাণিজ্য চুক্তি, ইউরোপে কাজের সুযোগ বাড়ছে ভারতীয়দের - বাংলাদেশের আলো",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ua0Q2SXF2cTNqdmFnZGFxZVNXRC1uMHQ2Z2U4cnBtYmNMdWFRSTZfZnVteW85SU9jSkdPVVh1a19ZZURCSHRHUk0yZl9xb09EN25Tbm1NQUQzX2hkbWNjR2FFSDNUdmc?oc=5",
+      "pub": "2026-12-17T05:10:08+00:00",
+      "id": "fcf9468f2fd4c4fd"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ভারত-ইইউ বাণিজ্য চুক্তিতে চাপে পড়বে বাংলাদেশ? পোশাক রপ্তানিতে বাড়ছে প্রতিযোগিতা - Dhaka Today",
+      "link": "https://news.google.com/rss/articles/CBMijgdBVV95cUxQQnNYZXU2Wk1EMlhhOG5OUHhxWHY1Y2FXck5UcUxid0hpSEpBbG9hbmlsV0ZGYmFMT3VlX2JjQS02S3FiLXE3QnNCcURkME9VRUtOYkR3Znk1UFZaLTdUMTdXRFZUakJycXUtc092Y1gycGtkTW9maDEtR2RxRDBUTlZuMHRYYVptY3NpeDEyTVl4ZUc5SHl3eGtCSmgxZG5DV2g4MEJtUHh5LUxpT25QdjdyTW1xUi16d21uYjJOR1FGS0MxdnVrX0VEVjlNWmp2cUdSS1JzNmFwWXNQRmExNDM5TWxvNndYaG5CUFI1c3NxTnZNRE12bDFBcEg0M1ppTWt5RlI1MGNFZFlRUy03bGxxYzEwY3JQUENRbktaQy1WZ1V2enRyTjdvQnZmRHFEak5LMmZ4WmdsM0dyb2RGNlhuOFBHYWtORkpTN3hGcHBoeFpxWXdHYllqb1g0dFVmLUhXb1lfZFNwLU9OSF9lZ2t2NzFodDlWMFZBaGFCM0dHcXVsd0Y2X0ItQ0F1RlBtcVpfU0o2UkJpN1lDM29xa0lkak03UmduQ1B0UWJpcUJzVkpCM3pJWWZwd1dyendqbVcxaHVaZkpDMDdwcXVabGtaTVdPa25YWTdnWWIwYU5PT3l5MUcyT0oyemJlSUZIbkpOX3Fwai1kQU5QSjNXMGlRVGZwZlUxay1XN0ZpbGduSGpQU09oRUlGZjI5VW1vcFJyemoxTjAzcTl5SHBQY25NMnlzNE9VZ0RtSjRWdjRMNDFScnVqcjhXRF9qQThmdTZWbFNEc2lwM1VIMHZ6RGE5X1RfeHdBaktaMmNGbWFrOTdOUUViMU83YjdIekRVcmlMMmZXYnFsYTRtbUtpNnlOYkRIcGNEdHdobk13MDc1dFlFLW9PbTA4SHdrUC1ZLXNaY0NRdk9GaGxOZ2xPbUhlZnFOcjV5TFJKclFxbWdEb0NuUkdHSDNUZ1lfS1BKLV9RRXNlaldyM2pEMV9ZZDZpeUVDVlZjQ00yNHZmU3d0UTBwYktXd3F3RkpMQzEtbU5YR0FJRDJuUzF5dElCY3V0RHozcWRtQlNRY3g1NVRZSXNBQlJzVVd6VnZFWjcwdVZoX0pKUU5IdVJucWEtQUFpc045V2FUMUxQQnNRVnR2M1A3cmZwRlVzQk5JcGtWcWYwSFdSVHFueUdTZDExankyQVNZdklldXlqRUVB?oc=5",
+      "pub": "2026-12-17T05:34:40+00:00",
+      "id": "4a61629cace0efa9"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ইইউ-ভারত মুক্ত বাণিজ্য চুক্তি: বাংলাদেশের পোশাক রপ্তানিতে বড় ধরনের ধসের শঙ্কা - ONP24",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONk1xU3dTRUlCSlBhUVpqbGZ4dzBibXhKTlhDaWpyWlF6S041a29YMWZtSWgxNGxLeEltaXUxWjdoZTV3aUdjUDNPSTdhYW9LOTNIZy1fVzZDZWZwNWZTWWszRzRFTUJyRi1JTy1KZ2dNcFJrUnNkNHQwc2xRMGQzVXJhS045VUtsNUFNOW9WNm1zQU5kNTBicTh0U29uWDNha3hZ?oc=5",
+      "pub": "2026-12-16T22:37:00+00:00",
+      "id": "14c6a3a8ed69df40"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ভারত-ইইউ বাণিজ্য চুক্তি : বাংলাদেশ ও পাকিস্তানকে কতটা চাপে ফেলবে? - Banglanews24",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RV1JtS0g3a0dQTmg0SXNPS01kVGlTblJQZ1BXS0lfQ3pNeWk2aTc4MEJvRDZadXloc08zeVNBSFYtTUItRUZFb3FVc013d1luRjg0bXRPaUhyS3VyckxVcHBPem1qc1dZZTRXa0lDeW1Ja3ky?oc=5",
+      "pub": "2026-12-17T04:56:01+00:00",
+      "id": "890f672fb53334a8"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ভারত-ইইউ মুক্ত বাণিজ্য চুক্তি সই - Anandabazar Patrika",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMERrdUdvZnFCZnNqQV9iVzhKSmRMSHg5dDVlTEdyNk9wWG84djBoVWd5ck96N05yWl8xTy1oNmc0Q3JhZTlKVHVaTjQ2Z0FXVXVwdWdCaEtXTjFrWVRDaDFzbzBaNXhQU0JGTjM2amZNZHBqbWlZSEJuZFhYZEFOMVR2QTBHbklIS0xKSU9MOA?oc=5",
+      "pub": "2026-12-17T05:16:10+00:00",
+      "id": "b5194800dbbc5bea"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ভারত-ইইউ বাণিজ্য চুক্তিতে যেসব সুবিধা পাচ্ছে ভারত - কালের কণ্ঠ",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iTWJYMGZDLWR2SF9qblZGc1NRSC0yaWQwb29SOWhsUjlsZ1loWll2UTBsVnNJS3N0NnByS3NQRTlTbUlhbVY1TS0zNm1uZ09uY0VBR2pNMVNKTTFQT3JpUER2NzNZWmJjTzdJ?oc=5",
+      "pub": "2026-12-17T03:30:13+00:00",
+      "id": "37b670c30ce4dc61"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ভারত-ইইউ বাণিজ্য চুক্তিতে বাড়ছে প্রতিযোগিতা, চাপে বাংলাদেশ-পাকিস্তানের পোশাকশিল্প - Daily Amar Sangbad",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DYXh4amZKT0RGRU1pX29COENvUzVHaFFyZG9jVW90ZHNON2hxNVNqdkpVb196Wl9wVndaT1NiUU1zV09OeDFhdWdPMm9SRjBTRkMwZEV1cUVRRVVYTXBNcVAzc9IBaEFVX3lxTE96eDl5b1c0d29ra1NleXJ6VnZIcWwwTGhpaDZENUtxT3FsV3RUMWZtRkxhSGh1eDBhWnNFVVZZdlRnRmozQ2ctN2NkSjFDV2pUeE5nLU92RURUQ2VQcno3elZKT3dEZXpw?oc=5",
+      "pub": "2026-12-16T23:52:47+00:00",
+      "id": "78ddd92ebc6df1a9"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "পুয়ের্তো রিকোতে পর্দা নামল ওয়ার্ল্ড রোবট অলিম্পিয়াডের, আগামী আসর ভারতে - কালের কণ্ঠ",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TdjFQczJFR1NaY0FqWEFuUzVub0p4LUQtZ3g5U1RsQUNFNjhSVmp0T3pfa3FCRE84TFZLcFhYQWRDN3NEQ2RoN2FTTEo1dmVVVGxiRlB1eVVhYUwyUlIyNFBmdUNraUtuWHQ4?oc=5",
+      "pub": "2026-12-17T03:24:55+00:00",
+      "id": "aed15f1d6f943fd0"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত - প্রথম আলো",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43bVUzbTU5X0pWbHhhUXl2Ri1BWmZaRWx5NjRmQnJoMXJ6SF9XUUo3UDNxYjc0LWZXMjlUeWY4N19fZzlmSlFpNE9oZVg0eVcxRmtWSHhZN3ZEQdIBZ0FVX3lxTE5Yb0ZLZURNR05nTi1oRnBDa0lPVU12Vzh6cHVJUy1OX1A5RlVtajJHOVBONU5Menh4aHd0M2lqVk1UUmNjXy13UzUyTHk3akd6RHdmTGZ0N2RYS1VEWmFHdUtuR3BBM3M?oc=5",
+      "pub": "2026-12-17T05:17:09+00:00",
+      "id": "8cb428a09ea55635"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "India-EU FTA: বাণিজ্যচুক্তিতে সই ভারত ও EU-র, ৯৩% রপ্তানিই এ বার শুল্কমুক্ত? - Ei Samay",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHFDVkRiNWtYSFNacW15Z0l6RU5iLTBDQnRNRldYUTNFOXFYNnpyd0M4X3lNQ2tLc1A2dUdVY0l2SUVQRWYwd1ZWcDJlRW1MMDdVQlIwVC1xY25ieDNrczh3VVl6YmFYanBoVHIxOXE2SW42YjBpUktnY0d5YWpDWUtmc3dYZ3FEN25mZFNaYmRHM3gzb2xHeU5HUDktbWo2RXBiMnhTakpydk9EYmtKQXBrbE5QSHFtSlBGajN5NNIBzAFBVV95cUxQVTNPbWRYbmUxMlhCZGNsNXBLN1NtUGxWYW54U2Z6bXE4eFNJU0R4S2ZQOFJWNWtJSDlNRnVIMHJkdmZnYi1kR0J6clJpU2lSZXcwRzVELTlRMjA5Z2Y1TmhLSWxCY0xVTUY2MlZ1XzdaTm9NeFJyTTdPTEY4cG1PNGtSOE1Mdm8tUk9tY1Z4OUl4emJPQUZ6eDlvbFJ5Smt6bjdCcFlnQXBVX1k0S0FzcFp0djNWVDFyT0luSzRKTkNBWGZ6VTRhVlBFRXg?oc=5",
+      "pub": "2026-12-16T17:01:52+00:00",
+      "id": "7455a2a296443818"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "'ঐতিহাসিক' তকমা মোদির ! ভারত-ইইউ মুক্ত বাণিজ্য চুক্তি সই - ETV Bharat",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX19rOTVhV1NvbTRIVzlMeVpYTTB3Q2tmUnRRMG1EMkJDSHg1cWMtdVVKdFdDall4WmxtV0NUckpuMkZXeVQyakk2MWpEZkNZSF9uOEJ6LVBqR3JnSzBpZ3I1Z3pDeEFWajdPblpzWEx6elNPZGFjNjZ1djY0enRIUTNrNGI5UzZFYUdteDFNYm02X1ItZG1wSHZ1bEdHRlJVeFNvdVlTMEhsaHliQ3NBRkNyN2s1SmFOQXpMellMMjh6TzZpb1djVWVuZ3ZON0E3YjhsYXh1SVB2LXFLMlc2QzRKaHBPd9IB6wFBVV95cUxQMFl5ZDlLeHU4SmtXQnlacUExMkpjSGcybWdKRlBjS05jRkg4c282d1htRlhMNVdYRzdxSU5PUnQwN2ZoQXBTMkUwMVNyN3FQbEVUTm04eF9yczFXVVZqbDQ3cGVpTVZ0UW5KeWlEUksxdHJjX1haMUY1N2ZMUkRSUE1ORzM3Z08xMmQ4Q1lFZ2t5Z2tSSmlmYjM2WG1RSXNUTGNqV0pLX1F1ZHlNREpwNnROTWNocE9IVHg5ek1PVE54V295RjdZWkdQM2kzOXpBMkZlNFRaMFQ5ZUZXcXdmTF9HSnRDOWlYM2NR?oc=5",
+      "pub": "2026-12-17T07:48:58+00:00",
+      "id": "98eabb98b39e2cb0"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "মোদীর নেতৃত্বে সৃষ্টি নয়া ইতিহাসের! ভারত-ইইউ ঐতিহাসিক মুক্ত বাণিজ্য চুক্তি স্বাক্ষর, 'সোনালী অধ্যায়ের সূচনা', বার্তা প্রধানমন্ত্রীর - Indian Express Bengali",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSV9pSnNOeHJoUFEtbi1EaFdPVEFGZUV5dDMxQnFiVUhxZk9penVjSHoxWXE2bjdJTjFxYk8tRHdjQ202eGJ6SjdnMHJIVlhIaG1zaWNORmF4YncyVTRFc3RJNGtmbFF3TldDZGpQcmVmOG9OaHFQeElESGdpQm02bUNqeXRBdUc2T1hpUGlUYnBOME9xdktpRktxdzZjMEhsRnl2M1lKdld4TFdPd2R0eHcxaTF2UXktZ3p6MtIBvAFBVV95cUxOSV9pSnNOeHJoUFEtbi1EaFdPVEFGZUV5dDMxQnFiVUhxZk9penVjSHoxWXE2bjdJTjFxYk8tRHdjQ202eGJ6SjdnMHJIVlhIaG1zaWNORmF4YncyVTRFc3RJNGtmbFF3TldDZGpQcmVmOG9OaHFQeElESGdpQm02bUNqeXRBdUc2T1hpUGlUYnBOME9xdktpRktxdzZjMEhsRnl2M1lKdld4TFdPd2R0eHcxaTF2UXktZ3p6Mg?oc=5",
+      "pub": "2026-12-17T03:32:37+00:00",
+      "id": "2a33232f77b134c5"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "রোবটিকসে ভারতীয় তরুণদের সাফল্যে মুগ্ধ মাহিন্দ্রা, দিলেন চাকরির ইঙ্গিত - কালের কণ্ঠ",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYSllsS2tCQ1I4WHo1ZkV3bTVqM1BlZTdSNWtGM3YzRk82OEh5OGZuanNobGgzMGh3N2xycFlnNTc1V29zNDI2cVR1Vk42VnJzcjgwNFozazl4NExWYlVhVWp1Nm5jcGswbUxB?oc=5",
+      "pub": "2026-12-17T03:54:04+00:00",
+      "id": "c04c3d54ba8e0613"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ভারত-ইইউ বাণিজ্য চুক্তি, বাংলাদেশ ও পাকিস্তানের ওপর কী প্রভাব পড়বে - Amar Desh",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82SWxzSURTU1hyUmFpNnpSSTRNU203elV6U0FGajhYdE5Jc2J2OUZCSV9rNzI4SEQ5Q24temp2ZDRsSUxGOTJ4bkVmRDA3eHZMWVYwUFlZb04wTndRNkpWeTAwa2PSAWpBVV95cUxNVWxfTl94azZPRlNMUV94ZHBvbFVMNlJqV0pCZ3JCT193U2F5WXFrNUEwdXNmNnVPb0NqbDNfaHdUeVkxT21WWExPVFE2Ul9QbmZHUm5RRVBnaUpnVmlLX0xGU2xNbUlLUDhn?oc=5",
+      "pub": "2026-12-17T04:49:31+00:00",
+      "id": "0f31cc53ee84cf6b"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ভারতে বিরল মৃত্তিকা চুম্বক কারখানা চালু, কমছে চীনা আধিপত্য - কালের কণ্ঠ",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSaFd6ZUxhYUx4WnB2RGdyc3R2TUVvaXh1TmI1UVVoU19Wc0tnNDFfejZGdkFBM29HcTVOZ2pQSXB2TXIyeVlHQXhTMjBrQ1NZUG1yMFN5cnF1Zlp0MmpQTUpZck5SU0dxTVhN?oc=5",
+      "pub": "2026-12-17T03:45:00+00:00",
+      "id": "4abaa20175c87fb2"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "‘মাদার অফ অল ডিলস’-এ বাজিমাত ভারতের, ইউরোপের বাজারে কোণঠাসা হল পাকিস্তান-বাংলাদেশ - Aajkaal",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZTJjMUVVRjc4S2c3S3lQSlUxVVhQQkwxbzlic2VYdjUxeUl2X1dpRFN3MlFYREJrR295SWwzYVNDQnRvNU4tZEVHT3h1X1V0ZndhbER3ZVJPTUo1RHRUaGtaX1c2SWpjSUhjOGxZNElqcUhoTlVpZUZGeHJzS3hWUnZFRkRWRjRpQ1ZsQnVsSnRSOEdSNjBRZDdZQVR1Uks0dDZINHFZSmFSYXdSVWhLeHJuSm55UzNtbTROcncydEVYWlFZbFNscDdoanZaU1hvNHUxSTVYNA?oc=5",
+      "pub": "2026-12-17T02:54:00+00:00",
+      "id": "ef051f97c1c46257"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ভারত-ইইউ চুক্তিতে চাপে পাকিস্তান-বাংলাদেশ, ইউরোপের বাজারে বাড়বে ভারতের দাপট? - Kolkata24x7",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZHAtQ3RoVjgtaEpfVEN2c3J2dHI2bGMzU3NaeWc0dzQzVS1OVFVXOHFxaUpmQUNIRWhyLUFRbklaUVBmV01MTkVaWGRhbjN1UXJyQk90TktydjNSMThCYUN3UUIwcGtoQjlHZ2hNRmxReGVqMUV4NEJlN0gwdm5Xdlln?oc=5",
+      "pub": "2026-12-17T05:35:48+00:00",
+      "id": "d6a2aa4a0979c184"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "India-EU FTA: বাণিজ্যের পর এবার AI ও প্রতিরক্ষায় জোর, ব্রাসেলসে ঐতিহাসিক চুক্তির পর বড় ঘোষণা মোদীর - Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQS1EzYTZaaWJYU3RGWWw1dF9ROTE0VHo0Y1laR1l4d2NPR3RPeVNiaEhEWFd4dTEzN2NnYm1TYlFWb205MzlESng0b2FoeURmNmp6eGZNRjdrMmVPbU81ai1NYUNMS2owNXBWNVgwbFY2dEQyeGw0cEdlMUFNbnlvMEpTbnByTXJUWFBYOXdhMWpydzg5cVE4c1l1WEJTQThfVXAyekFUVVdYTUw1enF6MW83THJROVEtUFNhRTZNcnNJNUpaaEgwV1BfZW9xblJzdjJDREVYWTZrRzlzcHBXejJVUTBsN3Bqa05pdlFYUHZVZU1pODlHRkhtbHRBcUczQ0xaaGhhYUxxVTloS182enoyRkxubGQ4QnZ0RTl0UWpQUG1nZHBORXViM21uaGhwWURRajJJbG9RZFNSRm15eGZ1bXRHUnJEekR3SlVuaTFhd01wai1JelJoeG5UNF9JSzhJbDRjNkh0R0NrbHpkTWtqYVo4Z0tGejFnZi1hMHBlT2ZScUE?oc=5",
+      "pub": "2026-12-16T22:31:18+00:00",
+      "id": "04a12f3a8f7af9ba"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত - প্রথম আলো",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43bVUzbTU5X0pWbHhhUXl2Ri1BWmZaRWx5NjRmQnJoMXJ6SF9XUUo3UDNxYjc0LWZXMjlUeWY4N19fZzlmSlFpNE9oZVg0eVcxRmtWSHhZN3ZEQdIBZ0FVX3lxTE5Yb0ZLZURNR05nTi1oRnBDa0lPVU12Vzh6cHVJUy1OX1A5RlVtajJHOVBONU5Menh4aHd0M2lqVk1UUmNjXy13UzUyTHk3akd6RHdmTGZ0N2RYS1VEWmFHdUtuR3BBM3M?oc=5",
+      "pub": "2026-12-17T05:17:09+00:00",
+      "id": "8cb428a09ea55635"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ভারত-ইইউ বাণিজ্য চুক্তিতে চাপে পড়বে বাংলাদেশ? পোশাক রপ্তানিতে বাড়ছে প্রতিযোগিতা - Dhaka Today",
+      "link": "https://news.google.com/rss/articles/CBMijgdBVV95cUxQQnNYZXU2Wk1EMlhhOG5OUHhxWHY1Y2FXck5UcUxid0hpSEpBbG9hbmlsV0ZGYmFMT3VlX2JjQS02S3FiLXE3QnNCcURkME9VRUtOYkR3Znk1UFZaLTdUMTdXRFZUakJycXUtc092Y1gycGtkTW9maDEtR2RxRDBUTlZuMHRYYVptY3NpeDEyTVl4ZUc5SHl3eGtCSmgxZG5DV2g4MEJtUHh5LUxpT25QdjdyTW1xUi16d21uYjJOR1FGS0MxdnVrX0VEVjlNWmp2cUdSS1JzNmFwWXNQRmExNDM5TWxvNndYaG5CUFI1c3NxTnZNRE12bDFBcEg0M1ppTWt5RlI1MGNFZFlRUy03bGxxYzEwY3JQUENRbktaQy1WZ1V2enRyTjdvQnZmRHFEak5LMmZ4WmdsM0dyb2RGNlhuOFBHYWtORkpTN3hGcHBoeFpxWXdHYllqb1g0dFVmLUhXb1lfZFNwLU9OSF9lZ2t2NzFodDlWMFZBaGFCM0dHcXVsd0Y2X0ItQ0F1RlBtcVpfU0o2UkJpN1lDM29xa0lkak03UmduQ1B0UWJpcUJzVkpCM3pJWWZwd1dyendqbVcxaHVaZkpDMDdwcXVabGtaTVdPa25YWTdnWWIwYU5PT3l5MUcyT0oyemJlSUZIbkpOX3Fwai1kQU5QSjNXMGlRVGZwZlUxay1XN0ZpbGduSGpQU09oRUlGZjI5VW1vcFJyemoxTjAzcTl5SHBQY25NMnlzNE9VZ0RtSjRWdjRMNDFScnVqcjhXRF9qQThmdTZWbFNEc2lwM1VIMHZ6RGE5X1RfeHdBaktaMmNGbWFrOTdOUUViMU83YjdIekRVcmlMMmZXYnFsYTRtbUtpNnlOYkRIcGNEdHdobk13MDc1dFlFLW9PbTA4SHdrUC1ZLXNaY0NRdk9GaGxOZ2xPbUhlZnFOcjV5TFJKclFxbWdEb0NuUkdHSDNUZ1lfS1BKLV9RRXNlaldyM2pEMV9ZZDZpeUVDVlZjQ00yNHZmU3d0UTBwYktXd3F3RkpMQzEtbU5YR0FJRDJuUzF5dElCY3V0RHozcWRtQlNRY3g1NVRZSXNBQlJzVVd6VnZFWjcwdVZoX0pKUU5IdVJucWEtQUFpc045V2FUMUxQQnNRVnR2M1A3cmZwRlVzQk5JcGtWcWYwSFdSVHFueUdTZDExankyQVNZdklldXlqRUVB?oc=5",
+      "pub": "2026-12-17T05:34:40+00:00",
+      "id": "4a61629cace0efa9"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ভারত-ইইউ বাণিজ্য চুক্তি, চাপে পড়তে পারে বাংলাদেশের পোশাক খাত - সুনামগঞ্জের খবর",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hMDVuQS1TX0QtVjBFYXZ3TEoxRDVLc0tra3ZJZjFUM3JsNHl1UlFYQlZRSXR6amY4LXF5WFN4Q2tzY1M2QnR0ZnVub2RTRGJYTkZFUDR4cDh5MFU?oc=5",
+      "pub": "2026-12-17T06:33:00+00:00",
+      "id": "28c2bb931e7ef3c6"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইইউ-ভারত মুক্ত বাণিজ্য চুক্তি: বাংলাদেশের পোশাক রপ্তানিতে বড় ধরনের ধসের শঙ্কা - ONP24",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONk1xU3dTRUlCSlBhUVpqbGZ4dzBibXhKTlhDaWpyWlF6S041a29YMWZtSWgxNGxLeEltaXUxWjdoZTV3aUdjUDNPSTdhYW9LOTNIZy1fVzZDZWZwNWZTWWszRzRFTUJyRi1JTy1KZ2dNcFJrUnNkNHQwc2xRMGQzVXJhS045VUtsNUFNOW9WNm1zQU5kNTBicTh0U29uWDNha3hZ?oc=5",
+      "pub": "2026-12-16T22:37:00+00:00",
+      "id": "14c6a3a8ed69df40"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ভারত-ইইউ বাণিজ্য চুক্তিতে বাড়ছে প্রতিযোগিতা, চাপে বাংলাদেশ-পাকিস্তানের পোশাকশিল্প - Daily Amar Sangbad",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DYXh4amZKT0RGRU1pX29COENvUzVHaFFyZG9jVW90ZHNON2hxNVNqdkpVb196Wl9wVndaT1NiUU1zV09OeDFhdWdPMm9SRjBTRkMwZEV1cUVRRVVYTXBNcVAzc9IBaEFVX3lxTE96eDl5b1c0d29ra1NleXJ6VnZIcWwwTGhpaDZENUtxT3FsV3RUMWZtRkxhSGh1eDBhWnNFVVZZdlRnRmozQ2ctN2NkSjFDV2pUeE5nLU92RURUQ2VQcno3elZKT3dEZXpw?oc=5",
+      "pub": "2026-12-16T23:52:47+00:00",
+      "id": "78ddd92ebc6df1a9"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "রোবটিকসে ভারতীয় তরুণদের সাফল্যে মুগ্ধ মাহিন্দ্রা, দিলেন চাকরির ইঙ্গিত - কালের কণ্ঠ",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYSllsS2tCQ1I4WHo1ZkV3bTVqM1BlZTdSNWtGM3YzRk82OEh5OGZuanNobGgzMGh3N2xycFlnNTc1V29zNDI2cVR1Vk42VnJzcjgwNFozazl4NExWYlVhVWp1Nm5jcGswbUxB?oc=5",
+      "pub": "2026-12-17T03:54:04+00:00",
+      "id": "c04c3d54ba8e0613"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "India-EU FTA: বাণিজ্যচুক্তিতে সই ভারত ও EU-র, ৯৩% রপ্তানিই এ বার শুল্কমুক্ত? - Ei Samay",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHFDVkRiNWtYSFNacW15Z0l6RU5iLTBDQnRNRldYUTNFOXFYNnpyd0M4X3lNQ2tLc1A2dUdVY0l2SUVQRWYwd1ZWcDJlRW1MMDdVQlIwVC1xY25ieDNrczh3VVl6YmFYanBoVHIxOXE2SW42YjBpUktnY0d5YWpDWUtmc3dYZ3FEN25mZFNaYmRHM3gzb2xHeU5HUDktbWo2RXBiMnhTakpydk9EYmtKQXBrbE5QSHFtSlBGajN5NNIBzAFBVV95cUxQVTNPbWRYbmUxMlhCZGNsNXBLN1NtUGxWYW54U2Z6bXE4eFNJU0R4S2ZQOFJWNWtJSDlNRnVIMHJkdmZnYi1kR0J6clJpU2lSZXcwRzVELTlRMjA5Z2Y1TmhLSWxCY0xVTUY2MlZ1XzdaTm9NeFJyTTdPTEY4cG1PNGtSOE1Mdm8tUk9tY1Z4OUl4emJPQUZ6eDlvbFJ5Smt6bjdCcFlnQXBVX1k0S0FzcFp0djNWVDFyT0luSzRKTkNBWGZ6VTRhVlBFRXg?oc=5",
+      "pub": "2026-12-16T17:01:52+00:00",
+      "id": "7455a2a296443818"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ভারত-ইইউ বাণিজ্য চুক্তিতে যেসব সুবিধা পাচ্ছে ভারত - কালের কণ্ঠ",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iTWJYMGZDLWR2SF9qblZGc1NRSC0yaWQwb29SOWhsUjlsZ1loWll2UTBsVnNJS3N0NnByS3NQRTlTbUlhbVY1TS0zNm1uZ09uY0VBR2pNMVNKTTFQT3JpUER2NzNZWmJjTzdJ?oc=5",
+      "pub": "2026-12-17T03:30:13+00:00",
+      "id": "37b670c30ce4dc61"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "এক বছরে দীর্ঘতম কথোপকথন শি-তাকাইচির - কালের কণ্ঠ",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zSnpETXlYVWRsTHBfeDRmaVpzSEpjcEhCQ3hzSThTU2dGUVJCcjROaExaVTYyZDRFYUNVV294LUxPYUhZdldMVWFmVVEtWUFMSUN1aHJTUGMzUEVoMzN2QlFmZHkycFppVFZZ?oc=5",
+      "pub": "2026-12-17T03:09:40+00:00",
+      "id": "f20d2c8e6d86f082"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ভারতে বিরল মৃত্তিকা চুম্বক কারখানা চালু, কমছে চীনা আধিপত্য - কালের কণ্ঠ",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSaFd6ZUxhYUx4WnB2RGdyc3R2TUVvaXh1TmI1UVVoU19Wc0tnNDFfejZGdkFBM29HcTVOZ2pQSXB2TXIyeVlHQXhTMjBrQ1NZUG1yMFN5cnF1Zlp0MmpQTUpZck5SU0dxTVhN?oc=5",
+      "pub": "2026-12-17T03:45:00+00:00",
+      "id": "4abaa20175c87fb2"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "‘মাদার অফ অল ডিলস’-এ বাজিমাত ভারতের, ইউরোপের বাজারে কোণঠাসা হল পাকিস্তান-বাংলাদেশ - Aajkaal",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZTJjMUVVRjc4S2c3S3lQSlUxVVhQQkwxbzlic2VYdjUxeUl2X1dpRFN3MlFYREJrR295SWwzYVNDQnRvNU4tZEVHT3h1X1V0ZndhbER3ZVJPTUo1RHRUaGtaX1c2SWpjSUhjOGxZNElqcUhoTlVpZUZGeHJzS3hWUnZFRkRWRjRpQ1ZsQnVsSnRSOEdSNjBRZDdZQVR1Uks0dDZINHFZSmFSYXdSVWhLeHJuSm55UzNtbTROcncydEVYWlFZbFNscDdoanZaU1hvNHUxSTVYNA?oc=5",
+      "pub": "2026-12-17T02:54:00+00:00",
+      "id": "ef051f97c1c46257"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ভারত-ইইউ বাণিজ্য চুক্তি, বাংলাদেশ ও পাকিস্তানের ওপর কী প্রভাব পড়বে - Amar Desh",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82SWxzSURTU1hyUmFpNnpSSTRNU203elV6U0FGajhYdE5Jc2J2OUZCSV9rNzI4SEQ5Q24temp2ZDRsSUxGOTJ4bkVmRDA3eHZMWVYwUFlZb04wTndRNkpWeTAwa2PSAWpBVV95cUxNVWxfTl94azZPRlNMUV94ZHBvbFVMNlJqV0pCZ3JCT193U2F5WXFrNUEwdXNmNnVPb0NqbDNfaHdUeVkxT21WWExPVFE2Ul9QbmZHUm5RRVBnaUpnVmlLX0xGU2xNbUlLUDhn?oc=5",
+      "pub": "2026-12-17T04:49:31+00:00",
+      "id": "0f31cc53ee84cf6b"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "রপ্তানি বাণিজ্যে ফের চাপে বাংলাদেশ - SAMAKAL",
+      "link": "https://news.google.com/rss/articles/CBMixgNBVV95cUxNM1JETm5oM05Yc0VkdGE0ZTVhMG9ZQzl3NkNSM0xNRHptOXMtVnRhbVRIVlE5cUd5Ym1EM2xJemRiV3RTaENqbVJ0ZUdoUTRpRzI3TF9NRjgtc2NXTlZKTXVRaVhwOGRFeXZVa3c0bTVlTkNjYXZPSEQ0Z1c5YnNOZHhYaW5KQU0zWUxNWEFlT1Y3OXZndDR2cTQ1T3BHTnVwa3R5WWVJR01QdjlOOVhWdTR4d0VFa0RwdXpHY2pBQ1RqLTV1allrWWlFNXZNRmh2LVIwS0dfQnVGU2Nfb1A4b2dqN2ZrcU5lTXdqb3ZVRVRnYVo3YTZFcUZWSDlzak56TkQ0Z0V4NEVPcTJQSkNCdlQ3YXdfQzFQV0J2Z3pmbjZDVmdBNFhhd2JtN21SYWJOTGQzdE1qRHNjUVRwM2laOERpR2lDOG10R3Z5cFNxT3RhNUlYaTI3V1hGeGlCWGlfRUJPUk11dUFHYUUxTTJpUVI2cXlkU2R5RlF6Wkl2ZlVqZGxHQk0xQnRWRmFNWC1IYThEWkdPenBGeWt5dncwdVoxRXVMT2FlX0VxdngyUnRDcXNBZkJHZ1Y1VWVDb2RIcEZIZ0hR?oc=5",
+      "pub": "2026-12-17T03:33:45+00:00",
+      "id": "a8f95271fc05b6d6"
+    }
+  ]
 }
