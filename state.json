@@ -2194,7 +2194,382 @@
     "31b42f3cefdca97a": "2026-12-17T18:58:31.305980+00:00",
     "2f6c2a1ff00b0171": "2026-12-17T18:58:31.305980+00:00",
     "4ee9eb454fe9bd12": "2026-12-17T18:58:31.305980+00:00",
-    "87e941423003355c": "2026-12-17T18:58:31.305980+00:00"
+    "87e941423003355c": "2026-12-17T18:58:31.305980+00:00",
+    "c1e7b232bd43d4d2": "2026-12-18T08:06:37.407838+00:00",
+    "d30eced92e378399": "2026-12-18T08:06:37.407838+00:00",
+    "0fde40d89baec604": "2026-12-18T08:06:37.407838+00:00",
+    "5148bf12dd55be0f": "2026-12-18T08:06:37.407838+00:00",
+    "27fe65f81417806a": "2026-12-18T08:06:37.407838+00:00",
+    "a10eecba6d2986fc": "2026-12-18T08:06:37.407838+00:00",
+    "fb138d50d06e5b80": "2026-12-18T08:06:37.407838+00:00",
+    "32782db1863b26be": "2026-12-18T08:06:37.407838+00:00",
+    "3427101b0048549e": "2026-12-18T08:06:37.407838+00:00",
+    "87c21198c245c509": "2026-12-18T08:06:37.407838+00:00",
+    "5f044afcb9f0ad9a": "2026-12-18T08:06:37.407838+00:00",
+    "7ef68ad817f4fca0": "2026-12-18T08:06:37.407838+00:00",
+    "446c8a1ab2eefa97": "2026-12-18T08:06:37.407838+00:00",
+    "7ff2dfc1ffcbd663": "2026-12-18T08:06:37.407838+00:00",
+    "21687af8164d8a3c": "2026-12-18T08:06:37.407838+00:00",
+    "a984b166d1450060": "2026-12-18T08:06:37.407838+00:00",
+    "5666568e8ed32e71": "2026-12-18T08:06:37.407838+00:00",
+    "6edcaea95d58132e": "2026-12-18T08:06:37.407838+00:00",
+    "2abab79d2d4df24d": "2026-12-18T08:06:37.407838+00:00",
+    "d491851da2bf8e79": "2026-12-18T08:06:37.407838+00:00",
+    "79bb3c35db61b7a6": "2026-12-18T08:06:37.407838+00:00",
+    "e23a9c8a9ba3baad": "2026-12-18T08:06:37.407838+00:00",
+    "1b84954ecef005b7": "2026-12-18T08:06:37.407838+00:00",
+    "863a9b1fae91d881": "2026-12-18T08:06:37.407838+00:00",
+    "8b99c41805c93fac": "2026-12-18T08:06:37.407838+00:00",
+    "2059b1140795b7ab": "2026-12-18T08:06:37.407838+00:00",
+    "2d2fbb533a8001b2": "2026-12-18T08:06:37.407838+00:00",
+    "87e2c3ce24b02fdb": "2026-12-18T08:06:37.407838+00:00",
+    "59b4634636ba0cac": "2026-12-18T08:06:37.407838+00:00",
+    "291218bf1d819067": "2026-12-18T08:06:37.407838+00:00",
+    "c98cf791b8d85eee": "2026-12-18T08:06:37.407838+00:00",
+    "b07052f88d599962": "2026-12-18T08:06:37.407838+00:00",
+    "e1afc2d1a0bb79c0": "2026-12-18T08:06:37.407838+00:00",
+    "904ab4cadcefba9c": "2026-12-18T08:06:37.407838+00:00",
+    "1e5b1e2cb14a835b": "2026-12-18T08:06:37.407838+00:00",
+    "601ab3b5615249be": "2026-12-18T08:06:37.407838+00:00",
+    "d83194c45d96ceac": "2026-12-18T08:06:37.407838+00:00",
+    "b32efa9c4f2ea752": "2026-12-18T08:06:37.407838+00:00",
+    "566fc5d3eac7e3bf": "2026-12-18T08:06:37.407838+00:00",
+    "55227ffdf7fed541": "2026-12-18T08:06:37.407838+00:00",
+    "f770e810c2c1a4f0": "2026-12-18T08:06:37.407838+00:00",
+    "60ef981b5562b2ec": "2026-12-18T08:06:37.407838+00:00",
+    "3e8d92cfb68f3c41": "2026-12-18T08:06:37.407838+00:00",
+    "0bf93de561ff73c1": "2026-12-18T08:06:37.407838+00:00",
+    "72b7bf8c8bfac099": "2026-12-18T08:06:37.407838+00:00",
+    "4de469c6d8ceec30": "2026-12-18T08:06:37.407838+00:00",
+    "2b9f39927f1b0d50": "2026-12-18T08:06:37.407838+00:00",
+    "862828286b57a457": "2026-12-18T08:06:37.407838+00:00",
+    "d06c7a39fa1d6ea5": "2026-12-18T08:06:37.407838+00:00",
+    "4ebc65f7cc030203": "2026-12-18T08:06:37.407838+00:00",
+    "07d411f940e75cca": "2026-12-18T08:06:37.407838+00:00",
+    "e5a01e62248637f5": "2026-12-18T08:06:37.407838+00:00",
+    "76b5c4c45e4f48b7": "2026-12-18T08:06:37.407838+00:00",
+    "88ccbc634a983f9a": "2026-12-18T08:06:37.407838+00:00"
   },
-  "yesterday_items": []
+  "yesterday_items": [
+    {
+      "section": "international",
+      "source": "GoogleNews: DPP textiles",
+      "title": "Public Consultations for EU’s Delegated Act on Textiles Have Begun - WWD",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZFhsM3Job3pkSDNfSnZQWnRTOEdUeS1VTWlWVTR4WWJEU0ctRmNXQ1Bna2hLLTk4T01FV19hZFZrakRYaHpxQm5SdlV0cUJITVEtVENZRkIyV3NESndxVkRaWmlndUlybldIbTZMU2hWTE1od0JmR1RWNVRwVEpZaGxLWWxKa2VYWFdSRmdtczBCcTlqcjc1czR3UllSUUtVTFpKVVZueXlab25vWFE?oc=5",
+      "pub": "2026-12-17T21:17:05+00:00",
+      "id": "e23a9c8a9ba3baad"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: DPP textiles",
+      "title": "Loop Industries Signs 3-Year Polyester Deal With On - StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcF9sOEtsQ3g0aXlBM296NnBkTmg5Q19zbE95OUlnd2F0WHRRczBKenNMTkRkSnlJOFdSNEV1RlYzcE5Gd3lmRXVoR2p5YnBzUkM4anhvZFhZNkZxMWtZeW1zWVBneXUyUmZTb3NYTzhfaVpWVWNaSndPVHV6bGZ5QUxfMWJwb3Q0UVNsQ3VaelVhVFZRWmJERi1pWWZuWmwzejE4YXBmX1UyZ1o4MXY4dUNvVkZxUzlZdDl2MlJn?oc=5",
+      "pub": "2026-12-17T21:15:00+00:00",
+      "id": "1b84954ecef005b7"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: ESPR garments",
+      "title": "Public Consultations for EU’s Delegated Act on Textiles Have Begun - WWD",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZFhsM3Job3pkSDNfSnZQWnRTOEdUeS1VTWlWVTR4WWJEU0ctRmNXQ1Bna2hLLTk4T01FV19hZFZrakRYaHpxQm5SdlV0cUJITVEtVENZRkIyV3NESndxVkRaWmlndUlybldIbTZMU2hWTE1od0JmR1RWNVRwVEpZaGxLWWxKa2VYWFdSRmdtczBCcTlqcjc1czR3UllSUUtVTFpKVVZueXlab25vWFE?oc=5",
+      "pub": "2026-12-17T21:17:05+00:00",
+      "id": "e23a9c8a9ba3baad"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: Ecodesign textiles",
+      "title": "Regulatory Review: Circularity, SFDR 2.0 and the UK’s hydrogen policy update - Sustainable Views",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMFBVSVRtN1ZKZEZ5cUMxZHcxZXlta29zeWdLMm9LOGpDV0IxOUlDQ0RuV1BDZXVtZ3p6UndHdDZ5d1ZYeEVzQVhTcHdWNTdnb2tjcnAxcGVSU1dkc3dkMldnREMxX1RVZzU2V05XS2hXb01DZkNRZmxfUHBwUGdyMnZXNA?oc=5",
+      "pub": "2026-12-17T21:11:25+00:00",
+      "id": "863a9b1fae91d881"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: Ecodesign textiles",
+      "title": "Hong Kong Reviews Progress on Hydrogen Fuel Trials and Regulation - OpenGov Asia",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZkdVdXpJUUhSaXpETEdpRnhYam5kNmY1M0tMNmI3SkVLbU9hd0dKMHBjYWpPVnFzN3JlaUJDdWtYd0ZiaFdzcGlKR3phcTA2cXRVcUhyTHB2dXRvY0lBSU1DVXppbXN4SG9xX2g4bUpoVThVZm5pRjVTdmVtMDl3MzZjSGRzbjVaSjNsLTEzYVMtbGR1?oc=5",
+      "pub": "2026-12-17T12:39:00+00:00",
+      "id": "8b99c41805c93fac"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Why the India-EU FTA is worrying Turkey, Pakistan and Bangladesh - Firstpost",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZzZKaGZqYjBybGpqX3VxQktZb3lxSnNaSkJ2UE5vVGloWWZWVjhldE9kY0twYktaUF81b0FDZC00THZwWkpmVzZqXzRnY2w5R0NSSmt2WnJqc2VCSmhPY01sTGUxSXpaY2RkUG0zY1ItUlM5M2U4VUxmS1lKNHc0R2hGYlVSd3NpVUhydmNUQkZjOUxMR3g2X1B5VnlmUUtuTmk2cGF4OG9tREpybVRwWmUzd09JR0U4QmE5OG9TUWx2TGhYNkpRaUMxMllTZ9IB0wFBVV95cUxQQ1l1ZEhPcnJIYkZjSE9Eblk3d3YtWUxaQnRmMDVSVm40SnlPZWdLbGtkcDVmZVdKZXJiRmxYVlZQcUQ3bXlQSS1GVzd0bDZZZ1BISExBUVRKdElrdG81aC02dmc4RDltc1h3empXMzM0REtZa1dzWWlKcU5ORzA2ZnppMU5QSUNnZmdFQ2oyRkNGQ3dWLVJIakFsSTU2aVYxaHNzOURRMFhfVzNRNnpGLTl1QVU0Y3Jja1FTLW42ZElDMGpKMVpySVVDNmtFR3d3blZn?oc=5",
+      "pub": "2026-12-18T06:15:17+00:00",
+      "id": "2059b1140795b7ab"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Major brands fail to ensure justice for workers facing repression at factory: report - New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZG9EV3RwWklsZUN2WUF4MnZTNVVtYlAtVTlRX3hHczEtS0pjUW5aZnVtWWRGMDU1NUF3Z0F2NUdfMWFRU1RhT1NnRS0wMG1WS1Z5dnN0NEhOV01uNzVPVFZXUEJZelNkT3ZpV1VXaXlGUXQ1OXlOZHpsRUV5RXh4ejA1QXJ3UGlVemh2U1l0MWx3blNIaFJIVktyOHdiT0dfWkVjbXVabnc5cXNscDRYMlNCWTQteGQ0SVZyS2xoczN0UFk2VWdB?oc=5",
+      "pub": "2026-12-17T18:28:00+00:00",
+      "id": "2d2fbb533a8001b2"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "RMG factories turn to fan upcycling to curb power use, emissions - The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNazdnVVJYZ244c2hvUXhBRlJRU3VlRzZXdzVtWmRqXzJZaDY0WHVoOUFwbnAxZGw0R3Ezd2lwNlZ6emdRdlpPY012QkVJTVJwakRLU1VYWVRSTDFGVVN6NnAzSVg3dXBhQTlQaGRCVjBjbWxTenBtRUgwaUo0VnhnWnFidDNjTHdTZzRPNHNqTTJkLWg5eWpWcnl1NUxVbmtEcFJNMXNhYjZVRUM4eWM1NGx6V0tTeWVhVXZwYkVFR2ROR2xNSmtr0gHTAUFVX3lxTE5Ya19GZ2tIZWIwX1VhSENmV2NqRG9zOUt6aUc4eURLcWVIWVMwVkc5bEZfR1p1bzhOSjhkamJxLXpxcThOQWxsZEtOSEdiUndOa05mcjVBcmc3VDJycmxReUFVN3MtXy1VUEdHd0RCN1M5NEhncF8zaTBRdHpsUUpMVUp1NklVWkZDQ3MycWg2TlhsZ01Ec1htZ1NUdFllSmlqY1puai1kbjZSdzBVNHo1bHBWSlZOQWxhQkpCM2FkX3Y4MVR6Q1FzUzdyMFQtaktSRjg?oc=5",
+      "pub": "2026-12-17T18:04:22+00:00",
+      "id": "87e2c3ce24b02fdb"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "2 RMG labour leaders arrested over factory vandalism in Savar - New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10c0pTYlhMVzByRHdHVkY1X3NPTUt2dGVPX2JjWXFaMlJHQU1BR0JLQmFsOUtqRjBaNmIwYlBFZTRTX0d0SlhMeTFJbWs4dUVpT0ZPcWpvUGY0SWt0dWwyZzNHTGZWMEswOXJmMS14NG1zcTJMc0E?oc=5",
+      "pub": "2026-12-17T10:14:00+00:00",
+      "id": "59b4634636ba0cac"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: BGMEA/BKMEA EU",
+      "title": "Compliance and safety in RMG sector - The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPclpxQXRDMEdGMFhSdi15NkV2Q29pNzhVM1BSMEFYN2owYkY2VHZXTTBEOURsanFGeUJNLTVZZGJkLXdocFo0SFVheHNHbDE3ckFvS3kwVWhRbkN1X0JhUmVEWXdmdERad2dSVnVEa3ExTzVjdDdTOEVNd3g4bW1uR2IxNUQ1TmROY1A3aHFNMWNMcUFrWkdSRURsVnhiUdIBqgFBVV95cUxPeHlWM01PX1VGSzVqdkNxQ1NaX2toWmdqVFAyMjRwTEkyX1ZxTXViLTIxb01tcGZWNkE1eEVfT3hES1FsYzR3VUV0TnJEZXNjRUIzSjNrRk1oeXNVLVdpckJuMjhJWVJZaVlFeW8wS01MMU9MdHlkWFpLUlNTa1NleWp2QzNnV3V5dmlsOTlvZGJYWFZxdjc2T3BMdTl6c2QzUzhiQ29mN2ZYUQ?oc=5",
+      "pub": "2026-12-17T18:04:54+00:00",
+      "id": "291218bf1d819067"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "Bangladesh’s Apparel Exports to EU Fall 9.25% in 10 Months - The Daily Inqilab",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlNtcHlnRUVFRGRfNzdrQVhJVkVnMHJ1NFVxbnoxbjdMaWN6UGM4R0N0VkdSRnpfNUt6Z3RXRlNHTzRBY3FFMVFSaWFJT3ZQMS1fZENNOUVjTFFmQ09BcDZLMThRT3ZDVnM3VHFQTkFHWHNDSjU5SVh2ZVVPcXE3c0wwMmIxRkJVLWVJMjVR?oc=5",
+      "pub": "2026-12-18T03:58:05+00:00",
+      "id": "c98cf791b8d85eee"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "Major brands fail to ensure justice for workers facing repression at factory: report - New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZG9EV3RwWklsZUN2WUF4MnZTNVVtYlAtVTlRX3hHczEtS0pjUW5aZnVtWWRGMDU1NUF3Z0F2NUdfMWFRU1RhT1NnRS0wMG1WS1Z5dnN0NEhOV01uNzVPVFZXUEJZelNkT3ZpV1VXaXlGUXQ1OXlOZHpsRUV5RXh4ejA1QXJ3UGlVemh2U1l0MWx3blNIaFJIVktyOHdiT0dfWkVjbXVabnc5cXNscDRYMlNCWTQteGQ0SVZyS2xoczN0UFk2VWdB?oc=5",
+      "pub": "2026-12-17T18:28:00+00:00",
+      "id": "2d2fbb533a8001b2"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "Winning a Case with Help from ChatGPT - The Daily Inqilab",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5scWtiS0E5QnF1Nm11NzZhbXpqRnVqNDd2TEttOVBWYnFvUjFDVkNaM1hoUXJrdnJUTUNfT2NGUm9XY1ZyWWRUemJRd3NsY2w2WFFBcW9JXzFma1dPalcySXBvdzRDLVdiRENycXlJWll1REky?oc=5",
+      "pub": "2026-12-18T03:58:03+00:00",
+      "id": "b07052f88d599962"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "World record at 98 - The Daily Inqilab",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByb1BBWVktcWVHajgxMFdYZWFTclY0NUI2aXEyUV9ZNnRuWW54U3pIaFVrZ24yeXlfYkRxNEpoc2JnbkZoOVNDRnJIaXhvcjJwNGpMQjhUVkNzb0E?oc=5",
+      "pub": "2026-12-18T03:58:15+00:00",
+      "id": "e1afc2d1a0bb79c0"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ইউরোপের বাজারে বাংলাদেশের পোশাক রপ্তানি কমেছে ৯.২৫ শতাংশ - Daily Vorer Pata",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42eGJEcHBTV0szLWlLY2JYRU9xWmRlZnFIMmpiVmpIMWN6MWJYYlY5QzZXbVRFR2owT1lKaEVOMXVyYklzMjBYZWZoWFhJUUlkTUExTw?oc=5",
+      "pub": "2026-12-18T04:57:00+00:00",
+      "id": "904ab4cadcefba9c"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ইউরোপের বাজারে বাংলাদেশের পোশাক রপ্তানিতে বড় ধাক্কা - Janobani",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0talR0NlVBMHlYSHpDMHVsWVBVZWU1clhCV0hmSnJVM2JhdXE4dGs0bDNaclZHQnBTUHRPTXJhN0k0MFByQnpmNEs3T0Z2Q3Z6RHc?oc=5",
+      "pub": "2026-12-17T11:30:00+00:00",
+      "id": "1e5b1e2cb14a835b"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ভারত-ইইউ বাণিজ্য চুক্তিতে খুলছে ২০০ কোটি মানুষের বাজার - The Daily Ittefaq",
+      "link": "https://news.google.com/rss/articles/CBMivwRBVV95cUxNZ3ZwZDJ5QWNteWNrLS1leHBzRWNuMVpvMEp1WTBLcWlJcUZld0o0QTFQTy1VRWN6ZjRDUEpvVGhUc2xjUmtWZHk1bS1ZdkJnOV8wdkNlcEU2bWg0UkN0dGVrTlV5NzdYQlBKRjlEQ0VrQnRiNXJ5bjd1cU02cGp6R0E1OEtLRzhlVmRDbzliSXZjLVFicVFXUkU2R3h1dWZMb2FENU1tZk81cWpJSDJ2N0NDZHJIdzliUHZ5ejJISk96b2htbEdxZWswYmpHMG54YWhIMDJQaklOWGVvOXZXcmo0ZzZza0VrSkJPeWl2VjRNbmZZcHJpTXREbmNhbmgxV0tPX1liTmFqOWdGeTFUUTRaa0hvalVGN2pFdS1mVEY3bGlxSDM3LXVnNTA0S25NMXVHcEd2dUdYcnN0MTZfSkdzNjZQRDV0bEpBTzBSX19HeUxXQ2QxWklUejNpM3ZTMklab3p6WnctS21PenFYc0pYdm8tSERFZnlHcUFVckpFSDNRVnN0d0JwTXc3M2xYVTRpQkUzT3NDb3NzUnlxWFZPQm5hOE0xODl5Y0s4U3pjalFjMkdGV2RxREJyQkxuWXRWUkVrRUZ3ejhBQTlpUDA0YUhRTy1VeFVhZzA1dDV5dllzSWZzdzhvVzlYb0lTRWxqbnRQcHZNYW5xSVFQMEl1ZG0zSWZmVEFHdTRSSU4taTd2RTVIaTU5SkNxWEVpUEFJNUlKVHB0dzdha0hLOFl5eU9kR2FzLU4wMzhsSdIBxARBVV95cUxNMy12ZENIdlFwLVFQYVJrRUxLZTVrb2pwcnp4UFFQXzVqMkNySFI4WDJOTVNUT1E2WkNyWmxsdmE4ZElWc1hSR0RPVjVLQ1FLMWNWbTlOSnVBOWRaekhKZElsXzFaUUtWcWdpWnY0c3hENE83Yk4tTV9qeU1JY25JeW5fTHVQLXVLVjFjUDQ4dFdSb2J6NFlhVXdXV1JjSlpqVGdTMTdiWGdVWVRJUjN1cllvM200ZlNkT1RWSlV5V2pyNlB3eEdMazVmbDhXMGtuOE1IaXBycVVjYmhwWTFqLWZqNFdCNUN2WVpLS0ltWTVibVdLNjhTeFZuWHNBMi15bllLdThiVkNMMTZzdXBSYkRWalZRcnNrSXVPOW9FY3pKaVRGNkZsZ0RLQnZxS196MDJpUjMxY1A3M1RFeXp2cDhmMmV4ZDRxMXNpSHF5UjU3U1pDM1BFYjJENWozWGlGVy1Fc1B5T0QyUWQ3MGwtbWNGZ2lxMmo3OXplYnd2cGlEenpRQVdJYmpNSWd4Q3lqS2IxOC1sdkszeTJFVTNxTGN6Z1pUeUUxU0wzZjlubkVSbDdwdDdPYmdkTGFCN0FZbDNLMWdNUU5xT29rNC1PcWlvMklXQTVBcDFtTGNYdEh0NzRiSjFCOXphd1p3Y2psVDBnTFVZVmVEYV9tdVE2WGZobmFHeUpkT3o5eWNUamxuNklGSGEtclhPNExhaXJiYmNyM2FiMjVjcF8yVGo3T2VQWHZqYVhBTF9YaGdlUTBNVXVX?oc=5",
+      "pub": "2026-12-17T18:58:17+00:00",
+      "id": "601ab3b5615249be"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "এলডিসি-উত্তরণ পরবর্তী বাংলাদেশের চ্যালেঞ্জ - SAMAKAL",
+      "link": "https://news.google.com/rss/articles/CBMiowRBVV95cUxNbTMzVjNNaExMb0ZsczctZXl2dnNmU2NXc0FyS2hna3VKUndhS0I5cWRIOWxCYnVRNXBYUXNNR2NsSVdONnNvR3pZSV9vWnN6bUJwdTduaDVRSVRJRUJrdWE1UFVZbEVQSndvRzJOOG9hb0tuSTYxc2Y2YnFPWFVGLU1pVTl1dHRaRHBlVnFURnlvdFJESnBJZjZTVWhoci1DODVDcTRoZTZSejVDUlROYVNKZTRsQ2x6VDZYVF9tQk4xS1hKZDJlQ1JVcE5neTNwUHBjT29iMGpCM1Jvd25mM2VFN0gwU3h3YkMtbFNTUDBLT2NseFMwZW53OUxmS3RFRVpUUzZrdm5TdGFjcXc5clZaeUUzNEZER25BMlFTek9EbHI3MmlJTV93RFBLSHJrdzNpVmY2SDZoSnRTcFc2cjFHWDRRY1RuclIzV1BwNXVoQjJOc3hzd29RdTgwVjlpbDNDd0hpZmt2Vml2RGRqbEtlMnJiVVdTTExfakJONzU5ZzBENnFCR0piZ0hpbV81aG9aOGlEUlVDNm4wdVVxallNRldaZ0FJbHZTc2ZZYVRMeDV4SFRkMjg3Y1VQSm9Tc1pJWTR0cDV0ZUZ2WnJrWUtYQ2dhN0xXcDNFTVZnQ29xOUFTRTBfM3hOWEVpSmZybHRnTmdPQnFhckZVU2xVS3k1Qmg5U2lBeGx2SWpkOGROZHJTRTBNQV9mRC1iQmJTOEo0?oc=5",
+      "pub": "2026-12-18T02:36:30+00:00",
+      "id": "d83194c45d96ceac"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ইউরোপে ডেনিম রপ্তানিতে ভাটা - Amader Shomoy",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YcnpnLV82YVBoR1NBbGFOTEdmYlFDcVlidDdHdzQ3RnZIT0FqSGlnRzMwUzBCakFWdzFvS1cxaWt3aXFoOVZoRno0MGRma1JLZmZpMkZfeDJwNnhYVHdta0diRVh4d0k?oc=5",
+      "pub": "2026-12-17T18:00:00+00:00",
+      "id": "b32efa9c4f2ea752"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "১০ মাসে ৯.২৫% রপ্তানি আয় কমেছে বাংলাদেশের - জাতীয় অর্থনীতি",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjY4Um5tbnpHWGZSVV9TeWxOSE5JRTJmU2szV1pxYUROVHZTVVNNcmNkSU9lNUNBUEU3TW1DWFowS2FpbXRNcnoyVU5XNjhoQkdNOVgxZGJUOGZab1lCOXl4NDAzSTl6bXZOU1JrWGpkZ3FjMWxFeFNOS1UtTndXNWZLMElfdw?oc=5",
+      "pub": "2026-12-17T18:59:30+00:00",
+      "id": "566fc5d3eac7e3bf"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "‘মাদার অব অল ডিল’—ইইউয়ের সঙ্গে ভারতের এ কেমন চুক্তি - Ajker Patrika",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mMUd6QVk0UU5LWG02dGk3Z0owVXp0TlJzdTRIMWR5MDR3SEg5aHUySVkxa3VrLWFZRm1yWUk2bV9tRTRfVVdHZUdvYldmYXk0dWtNTlBXcHJTTmRuVEdrcUFMNFZxTHdveWk3QzR4dzTSAXZBVV95cUxPVGRuNl9SU0M4em90SlFJcGFIVElTcGZPb3N3YVNhZmdZZmFVOGZBYjdVdExQWm5MZ2RxZVhaUllGNi1LNnEzdEJ3UElBcFBzSGExWDdtcUFCajhLb2J4SmtxeldFQWZHaktiOElhOWJ5bGRpYkhB?oc=5",
+      "pub": "2026-12-17T17:46:10+00:00",
+      "id": "55227ffdf7fed541"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ইইউর সঙ্গে ‘সব চুক্তির সেরা চুক্তি’ থেকে কতটা লাভবান হতে পারবে ভারত - প্রথম আলো",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jVnZxR0tVblUtUXlkM0JhNEU5eWc0a0xSWkhTOVlIMWxSU050YjdGTW96NTZHVC1kQ3htWWFxUC1ENGp6S1drU0VEMExGdzhVMmZfdzAyRWxmRmdtUXfSAWtBVV95cUxNWm5JQ3dpR3Z6dXgtaXRwR040aUZPempINzJWVHhHQWI5NTR2ZzlmN2RQV2JSZzFiS2VxQXFNQ2hoVE9YWGwzZXNaV1l2eDZhZUJmVE9TSEJMSVhuQWRtbDFYSXN2ZWtKcDM3TQ?oc=5",
+      "pub": "2026-12-17T14:51:08+00:00",
+      "id": "f770e810c2c1a4f0"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ইইউর সঙ্গে বাণিজ্যচুক্তিতে কতটা লাভবান হবে ভারত - Amar Barta",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByc04wX3dqTGhvcGdDYmJTNG40Qk83NnBZVEZEY0VRWTY5U0J0RHljVUhVRElGQXhzc2FTWjhrZi1iaE40WVR2d1dhTXp5dURhMmNfREYwZw?oc=5",
+      "pub": "2026-12-17T14:57:00+00:00",
+      "id": "60ef981b5562b2ec"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপের বাজারে বাংলাদেশের পোশাক রপ্তানি কমেছে ৯.২৫ শতাংশ - Daily Vorer Pata",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42eGJEcHBTV0szLWlLY2JYRU9xWmRlZnFIMmpiVmpIMWN6MWJYYlY5QzZXbVRFR2owT1lKaEVOMXVyYklzMjBYZWZoWFhJUUlkTUExTw?oc=5",
+      "pub": "2026-12-18T04:57:00+00:00",
+      "id": "904ab4cadcefba9c"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "পোশাক খাতে বড় ধাক্কা, ১০ মাসে ইউরোপে রপ্তানি কমেছে ৯.২৫ শতাংশ - RTV News",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWQlRlMnhETjFSblotQ2dKTTI4djc3Yjd6bTBFTkRUUDI3cUNOSXp1RXdMTDE5QlRGc05TTURmU0tOZElmV2JaTENVNnh2SFFYQ29kcGdB?oc=5",
+      "pub": "2026-12-17T14:03:50+00:00",
+      "id": "3e8d92cfb68f3c41"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপের বাজারে ১০ মাসে বাংলাদেশি পোশাকের দাম কমল প্রায় ৬ শতাংশ - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yV1B6R0lzSVkxMGdPc2d4MnVHbm9TMEw5SGEya2Ryckd3R1B6R3Z6OXVRMXhMNE5JTFZHU0J1MmZBdDdWXzc2LU1TTVBnQ0VWNjEzMG01andPakVlQ1lnX1JZdFBtdlJTZTV6NTBn?oc=5",
+      "pub": "2026-12-18T02:45:00+00:00",
+      "id": "0bf93de561ff73c1"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপের বাজারে বাংলাদেশের পোশাক রপ্তানিতে বড় ধাক্কা - Janobani",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0talR0NlVBMHlYSHpDMHVsWVBVZWU1clhCV0hmSnJVM2JhdXE4dGs0bDNaclZHQnBTUHRPTXJhN0k0MFByQnpmNEs3T0Z2Q3Z6RHc?oc=5",
+      "pub": "2026-12-17T11:30:00+00:00",
+      "id": "1e5b1e2cb14a835b"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপের বাজারে ১০ মাসে ৬ শতাংশ কমেছে বাংলাদেশি পোশাকের দাম - 24 Live Newspaper",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2aHIxWEVxajM5aEZpbDRSWDVYWTd3elJ1UldNcWtFUXljS2xPQ3hRQ3BoSXlwX3dlSE1rMVJsQVcwS0lxRmNTb0tFbWp1MGxjUGJ4MEJ5QTlxVGI5bXZR?oc=5",
+      "pub": "2026-12-18T04:04:47+00:00",
+      "id": "72b7bf8c8bfac099"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপে ডেনিম রপ্তানিতে ভাটা - Amader Shomoy",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YcnpnLV82YVBoR1NBbGFOTEdmYlFDcVlidDdHdzQ3RnZIT0FqSGlnRzMwUzBCakFWdzFvS1cxaWt3aXFoOVZoRno0MGRma1JLZmZpMkZfeDJwNnhYVHdta0diRVh4d0k?oc=5",
+      "pub": "2026-12-17T18:00:00+00:00",
+      "id": "b32efa9c4f2ea752"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপে বাংলাদেশি পোশাকের দাম কমেছে প্রায় ছয় শতাংশ - Dinajpur TV",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kOVBMT2U0eVZ0UTZCS3RmZGNUaXZKSkhDT2Z5RjRqMVVOa0Q5b2p5YXZKZUd5X1M4UnVvSC1SMDkwU0dfMmxXWktZY3ZuR0RRVkE?oc=5",
+      "pub": "2026-12-17T20:34:04+00:00",
+      "id": "4de469c6d8ceec30"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "পোশাক খাতে বিদেশি বিনিয়োগে জায়গা হারাচ্ছেন উদ্যোক্তারা! - এখন টিভি",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMci13NzA0UDVVRlAybDNHaUh3U0h5M1ZLM1pjNl9jcEVlX25kMHdXbFpjVlBzTDFJbk5UVko5R2JUTjZBbHdpYUtrSEtRck9La0g0Ry1udXBoc3JDaVE?oc=5",
+      "pub": "2026-12-18T06:35:20+00:00",
+      "id": "2b9f39927f1b0d50"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "এলডিসি-উত্তরণ পরবর্তী বাংলাদেশের চ্যালেঞ্জ - SAMAKAL",
+      "link": "https://news.google.com/rss/articles/CBMiowRBVV95cUxNbTMzVjNNaExMb0ZsczctZXl2dnNmU2NXc0FyS2hna3VKUndhS0I5cWRIOWxCYnVRNXBYUXNNR2NsSVdONnNvR3pZSV9vWnN6bUJwdTduaDVRSVRJRUJrdWE1UFVZbEVQSndvRzJOOG9hb0tuSTYxc2Y2YnFPWFVGLU1pVTl1dHRaRHBlVnFURnlvdFJESnBJZjZTVWhoci1DODVDcTRoZTZSejVDUlROYVNKZTRsQ2x6VDZYVF9tQk4xS1hKZDJlQ1JVcE5neTNwUHBjT29iMGpCM1Jvd25mM2VFN0gwU3h3YkMtbFNTUDBLT2NseFMwZW53OUxmS3RFRVpUUzZrdm5TdGFjcXc5clZaeUUzNEZER25BMlFTek9EbHI3MmlJTV93RFBLSHJrdzNpVmY2SDZoSnRTcFc2cjFHWDRRY1RuclIzV1BwNXVoQjJOc3hzd29RdTgwVjlpbDNDd0hpZmt2Vml2RGRqbEtlMnJiVVdTTExfakJONzU5ZzBENnFCR0piZ0hpbV81aG9aOGlEUlVDNm4wdVVxallNRldaZ0FJbHZTc2ZZYVRMeDV4SFRkMjg3Y1VQSm9Tc1pJWTR0cDV0ZUZ2WnJrWUtYQ2dhN0xXcDNFTVZnQ29xOUFTRTBfM3hOWEVpSmZybHRnTmdPQnFhckZVU2xVS3k1Qmg5U2lBeGx2SWpkOGROZHJTRTBNQV9mRC1iQmJTOEo0?oc=5",
+      "pub": "2026-12-18T02:36:30+00:00",
+      "id": "d83194c45d96ceac"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "১০ মাসে ৯.২৫% রপ্তানি আয় কমেছে বাংলাদেশের - জাতীয় অর্থনীতি",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjY4Um5tbnpHWGZSVV9TeWxOSE5JRTJmU2szV1pxYUROVHZTVVNNcmNkSU9lNUNBUEU3TW1DWFowS2FpbXRNcnoyVU5XNjhoQkdNOVgxZGJUOGZab1lCOXl4NDAzSTl6bXZOU1JrWGpkZ3FjMWxFeFNOS1UtTndXNWZLMElfdw?oc=5",
+      "pub": "2026-12-17T18:59:30+00:00",
+      "id": "566fc5d3eac7e3bf"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "এখনও চড়া সবজির বাজার, নতুন করে বাড়ল ডিম-মুরগি ও চালের দাম - RTV News",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xZjByZ0V1eVdidWlPbzJFendYVXFyekpGQWVvQnJGcjExblBKZjhNUDYzcnFzNzY2d3JkckNrbjBsNXZPbHg2N00wUHp5V1ZRenp5NjFn?oc=5",
+      "pub": "2026-12-18T06:35:41+00:00",
+      "id": "862828286b57a457"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "বাসা ভাড়া নিয়ে এবার এনবিআরের নতুন নির্দেশনা - RTV News",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zc0NGTFRxdEhyVmVkMFlPNFB6bzVzNWFPOHd4SVFKZjZYbWk0ZFJ5TkcxZjhWcy15WnFVZVY4djZMeUZMVXFoNU1HemM?oc=5",
+      "pub": "2026-12-17T14:40:14+00:00",
+      "id": "d06c7a39fa1d6ea5"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "বগুড়াতে এনার্জিপ্যাকের মোটর ভেহিকেল সার্ভিস সেন্টার উদ্বোধন - The Bangladesh Monitor",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HenF5UEZRTDNLdXVfNC1HcVlhMzktVkYxdjRnUUd2OGxXNUpKekNBWkRjckhfcEhqSkJiXzRQcWsxQXJZTTZIbXVySXlXSXNXRk92MzM3YU5MTGl5LTRIVnpYWFExZjA?oc=5",
+      "pub": "2026-12-17T08:39:23+00:00",
+      "id": "4ebc65f7cc030203"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "সব পোশাক শ্রমিক ও তাদের পরিবার পাবে উন্নত চিকিৎসা - SAMAKAL",
+      "link": "https://news.google.com/rss/articles/CBMizwRBVV95cUxOaW1BYmhLbDJBd2l6cS00MllPeXItTjRXbzRobUgtQVFLX09UNTJBWnNoSGtPYmlEVUdWMGkwTnIzT2p2QkkzYlN4VnFzQzZNSjhweExtbm9mS1hJTndOc3prbV9MTV9RUHVqaV9hU0xCU0JWcWpGR3M5anowTWY0MG9Md1lSLWdycE1XX0xabjBPZUd1aWcyQmtMbDA4Yk9JVEdoMHloQkhEdy1WckMzcVNPdlllXzZvcGw4ZjNaSjZ3NHJrN3RTVzRqamRNbW5tUzFTdkI0dWJhYmhhQXBRWDZycXkyeGNXay1WNW44TW1ucjMzNmFtdW1ZQ0dQN1dVajZZdGNnME1TbDBtcUVPWHZoVnFOYUQ1MTF4T1l6QV9nMHY3cTlxX19jOU1BZDAtX0hvUGxTX3VTWlNpMzM2OUx2LUhneU1PcVJrZW1VMlFQSXNJX3FLZW45VW9QT2p4WHRmbWxlR3BfTkYyaDVmZmJwcUFZRm84WllOUGd5OW56d2Y4aEE4bVlMQXVyblVEbWFMZGZKb29uU2JPX1Zhc2ZxckpfWUhaRUd2N0luYkpWWGg2YUdRME03TUhmUjZvUmZXZXJlQ281b3NoRHgtUTBrVEdPMVYzZ3pKc2YwdTU4QmRSX3VqOVBNUVNVbEtaeFV1WmVQNDNOOUV5Y21SUF9jcWR3TmlpZk9EZzVRQlJqaHNCVHB2NGVTTFFIbXZBN05Mek1QSzYwVEtlT1VET1psbVJ4U0REenlmeHY1YjhZUzJVVUJPMVVnano4TEU?oc=5",
+      "pub": "2026-12-18T03:11:41+00:00",
+      "id": "07d411f940e75cca"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "পোশাকশ্রমিক ও পরিবারের স্বাস্থ্যসেবায় বিজিএমইএ-ক্লিনিকলের অংশীদারত্ব - দৈনিক ইনকিলাব",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80SGZLbE9FQmZOQzFNSEl4dG5sWi1HZEpITV8zWlZITndGaG04Y1dHVmVYNnZHSldHUnBQekN6SFZtajkxWHpNaTI0cFoxcjhaTjZmenQzbVVtaWs?oc=5",
+      "pub": "2026-12-17T19:00:08+00:00",
+      "id": "e5a01e62248637f5"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "শ্রমিকেরা কাজে না ফিরলে কাল থেকে পোশাক কারখানা বন্ধের ঘোষণা মালিকদের - bvnews24",
+      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxON2xnWmkxMWY2OWdaTkhfbFhrRzc1ZXFqaXF1eFp2dXdZSXFIZk9jNVVGbjE5RkhfV3ZCdVB2X2hST2ttYjFLZ0V5Q3QySFh5M0Y5b0ZiTjJhQm85Q005UlNWeElCV20ySXpQR3U4NmxNRHhUOEZFaVhpdlBkWUFLeENKX1FqS2RLSE5YUkxwS0RUZHRDY2tCcGxtdE45MWFscVVQNWF0OFpPRmhrd2QtRVRpNEtWQmNIZElUVnR4LVN2REVtZ20yTGQ5NHg4bGVKdjlPY09lUzF1cEpMeW9ObVdhSncwM20yaUdLcnZkejlVaWVWSV9jZU1XVnJadGNVYjdoUHB1NUZDcmpGZ0kyajloYWduTzZqQzExR0wxSXA0bld2Nl9mM21SQ3hJQjJDeV9XNVdHMFVpaE01UEtKYnNtcw?oc=5",
+      "pub": "2026-12-17T21:55:49+00:00",
+      "id": "76b5c4c45e4f48b7"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "এবার স্বাস্থ্যসেবার আওতায় আসছেন ৪০ লাখ পোশাকশ্রমিকের পরিবার - Channel 24",
+      "link": "https://news.google.com/rss/articles/CBMi6wZBVV95cUxNTlBTdkRiZWZERW9NcFdrNzZhaVFZOG8xUkp1R3BZRndCci12TmtLT0g0MjcxeXNGNHYzMktBcm9xblQtbFRQNmRnZy1CejJ1aW9wMHowdDU2cHdlWFBtU2dTVXVyQ1hrWFZRVXphUjZPUFZMRDRSWVU5VGROUGNnc3ZFYnlfNXI0T2FuTGZ1Xzg0TkNjc2xrb0pyQ2hZT291WC1IMkRBYkRGemVtd3FCeXY4T1V2QW5vYkE4cXV0ZG43SFJPMXF5Vmxxa05Ya2Zfa0hkQkd0Zkp6N0hPblVaQXVlOWlWc2l0cnhKTHBJUE9teFVhbk53WXV5eVZjUGNzNVJJQzdGZ2NWQWJVQ1NkNk4tSEdKZ19fQ2dnSjhTd0NHU2xkSm13S1Jmb3UwNWd4cUlsTUstU3pKeDB5UUJ6Vzc1cGNTR2NfWGgxVzdmT0ZFb0NhRy1fMkZWZFQwOElBbjMxY2VPNUFZYmlpUnkwVVVicjlrcXRpbHhmNkJ4SnVfUldRUFhNYlE0YXhYZTRkdWx5eXRuWkNDTjFGUGpXOTNXbHNkaWMyZVRxdkNJOGlpcEZMVlh0UEtNSXp6Vno0UFN6RnNnZVpMRVlzSGV4X3lmSUdZc2x0SlJDakF4bjVrSGtHU0sxUVF3ZktYaE9QekJWYmd3STBkZjBqWVhTdHp6TkgteERWVTRfRkFsTFNFS0xqN1pFa0lxVnRZR2UwV1lnWkFxUVk2WTgzZ1o4UG5OVm0yRm50Q2k5MEQyNl9aVmJ4NHBJd3JWeGc5R09sN0JRYWdTaGJZUlprQk9uZE56V0NEMWFlbjhfSTJ5S3IyTTNpTHJaVW03VVBEOTh2LWY1ZEUtUHBSOE4zTW1Pb0hFbDAwYzVOVmIybHk3UHNOUVo1RWtLYU51OFY0X041Q3BVa2VoSXNoQTVlVi1SRnFvQUdoUXVEZ0ZRYTlndlA1cFdwRGtTOVV2cEdBNDRrb0trcmhFTGowanEwZk1mRGlwN0l1MVVTOFJSd1ZIMmZzTXRJNldfSUV0U1NTY214aWVlT2lOV0VmczIxVDRKRlFIbDFOOVd4SzNmUU5vSXRmMV85R0JjekZSWWtfLVUybEU3TjVwUjBrcmVNdDU5OW9sbDR1cE9ETW03bUFKcWtPU3BNRVVZd2QtSQ?oc=5",
+      "pub": "2026-12-17T12:33:00+00:00",
+      "id": "88ccbc634a983f9a"
+    }
+  ]
 }
