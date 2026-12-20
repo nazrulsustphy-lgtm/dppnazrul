@@ -2189,7 +2189,401 @@
     "7223085f4078a3a6": "2026-12-19T18:21:03.721097+00:00",
     "ff93eedcc3d9d607": "2026-12-19T18:21:03.721097+00:00",
     "1e357d450467505e": "2026-12-19T18:21:03.721097+00:00",
-    "c8a2f56d9a7a2102": "2026-12-19T18:21:03.721097+00:00"
+    "c8a2f56d9a7a2102": "2026-12-19T18:21:03.721097+00:00",
+    "f7b10b2cab6f8156": "2026-12-20T07:58:29.862704+00:00",
+    "2ec6397d47a17b7c": "2026-12-20T07:58:29.862704+00:00",
+    "d7fc47db84e0f929": "2026-12-20T07:58:29.862704+00:00",
+    "ca1004b305c49d99": "2026-12-20T07:58:29.862704+00:00",
+    "40da5f5bc3acdf48": "2026-12-20T07:58:29.862704+00:00",
+    "247b610993d8c3fa": "2026-12-20T07:58:29.862704+00:00",
+    "57e13994ffe6e94c": "2026-12-20T07:58:29.862704+00:00",
+    "6403fc008992e683": "2026-12-20T07:58:29.862704+00:00",
+    "5df2ce3a8b253cab": "2026-12-20T07:58:29.862704+00:00",
+    "7df127104db4b921": "2026-12-20T07:58:29.862704+00:00",
+    "bfc90c5fcca8ff80": "2026-12-20T07:58:29.862704+00:00",
+    "56eda1c19561591b": "2026-12-20T07:58:29.862704+00:00",
+    "6313c63ab0c9783c": "2026-12-20T07:58:29.862704+00:00",
+    "1e7585eac5467c22": "2026-12-20T07:58:29.862704+00:00",
+    "4ab6b60ee252d92f": "2026-12-20T07:58:29.862704+00:00",
+    "c15af8c4a534294d": "2026-12-20T07:58:29.862704+00:00",
+    "d60baddde3b4619f": "2026-12-20T07:58:29.862704+00:00",
+    "98d2e1b2711e319b": "2026-12-20T07:58:29.862704+00:00",
+    "2c9bda963cac2f43": "2026-12-20T07:58:29.862704+00:00",
+    "057e474f16432473": "2026-12-20T07:58:29.862704+00:00",
+    "2ea583be9738a3d9": "2026-12-20T07:58:29.862704+00:00",
+    "c28b826ae655989a": "2026-12-20T07:58:29.862704+00:00",
+    "1feedbdf5faf9ad9": "2026-12-20T07:58:29.862704+00:00",
+    "5254ba61c1ae2ae8": "2026-12-20T07:58:29.862704+00:00",
+    "57e1cff55d01fd1f": "2026-12-20T07:58:29.862704+00:00",
+    "1e3fc150a98faf97": "2026-12-20T07:58:29.862704+00:00",
+    "e45f106ac34b3a52": "2026-12-20T07:58:29.862704+00:00",
+    "c0db65ca0e865342": "2026-12-20T07:58:29.862704+00:00",
+    "bf4e8213393f3fef": "2026-12-20T07:58:29.862704+00:00",
+    "8e0f22f21549a89f": "2026-12-20T07:58:29.862704+00:00",
+    "1ae85043c6ada669": "2026-12-20T07:58:29.862704+00:00",
+    "8d9afb9fd5370688": "2026-12-20T07:58:29.862704+00:00",
+    "1e1990a2fbebed2c": "2026-12-20T07:58:29.862704+00:00",
+    "877deec009b879a9": "2026-12-20T07:58:29.862704+00:00",
+    "495221da999cf7f3": "2026-12-20T07:58:29.862704+00:00",
+    "a48afd6832529efb": "2026-12-20T07:58:29.862704+00:00",
+    "9ee2ea3c3a711bb0": "2026-12-20T07:58:29.862704+00:00",
+    "9741ac78e234b0df": "2026-12-20T07:58:29.862704+00:00",
+    "09b2ac0e617c9adc": "2026-12-20T07:58:29.862704+00:00",
+    "826af5896509becf": "2026-12-20T07:58:29.862704+00:00",
+    "204a0e032008e80d": "2026-12-20T07:58:29.862704+00:00",
+    "3ce5435d26acb629": "2026-12-20T07:58:29.862704+00:00",
+    "56c025e692b00eab": "2026-12-20T07:58:29.862704+00:00",
+    "d1cac1e70dce5643": "2026-12-20T07:58:29.862704+00:00",
+    "d852ff1316fe3906": "2026-12-20T07:58:29.862704+00:00",
+    "4093e45583b0acf9": "2026-12-20T07:58:29.862704+00:00",
+    "f617cf70911473df": "2026-12-20T07:58:29.862704+00:00",
+    "7d342fce7a35cb96": "2026-12-20T07:58:29.862704+00:00",
+    "f02891d14d00904e": "2026-12-20T07:58:29.862704+00:00",
+    "145074c4305432e1": "2026-12-20T07:58:29.862704+00:00",
+    "1cef553012bc4267": "2026-12-20T07:58:29.862704+00:00",
+    "e1a57298d3468af2": "2026-12-20T07:58:29.862704+00:00",
+    "670a0db272452fb5": "2026-12-20T07:58:29.862704+00:00",
+    "ed1a627fb5af8667": "2026-12-20T07:58:29.862704+00:00",
+    "e15cdaecb4fabdaa": "2026-12-20T07:58:29.862704+00:00",
+    "99fcf02d0d6f195b": "2026-12-20T07:58:29.862704+00:00",
+    "cc0e2c3600788502": "2026-12-20T07:58:29.862704+00:00"
   },
-  "yesterday_items": []
+  "yesterday_items": [
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Bangladesh leads EU denim market with 29.78% import share in Jan-Oct - Fibre2Fashion",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS3ZrTkczOFRHMHBBZDdjekF4Rk1iaW4wZVNqdk1fWUdEWll2ZThpYm1PZFJOVkVQdTBhRk9Id3ZwTTlwclQ3c3VLZmVtel9fVXhGbm9tZ1dMMnM2ZlB0SkJIcWF6NG42QTFXaUdvbUNmc2ZMN0ROSEFFSm9kQWpIZDlSZW54LUFSZ3NrOGxGZ2daT2FNYk8yVWpMMFdWN0N2bFZLU3FlUkJTcVhENTZFN0thVld4ME1YX0gzTVVFVGQ1blJXM1ZOeGs0V2ZaOVJ6SFhYWA?oc=5",
+      "pub": "2026-12-20T02:49:10+00:00",
+      "id": "2ea583be9738a3d9"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Bangladesh’s knitwear exports to Spain grow 3.33% in 10 months - Somoy News",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84eVR5SGMxNlZSTzB4RFZaWUphbXRKSnpqNk5RY2dVYjBtUjVTSWVKcVFuYkRiYUxERHBfZG9UTHNpNnZib0VRbWd6Sng4VHg3cm5OSU10VEhVbzdvUXM1SFN4ZXZvVk1jaG0w?oc=5",
+      "pub": "2026-12-19T19:53:25+00:00",
+      "id": "c28b826ae655989a"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Bangladesh retains top spot in EU denim market - Daily Observer",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Ucm1HWTVmQnFiSTRkNnBLWGZvSG90QThFSkVmZEtLYVBWTUYxUXVwakpMNFZ5Q29UWGRwVzBubHBYRHJVXzE3UDJn?oc=5",
+      "pub": "2026-12-20T06:57:27+00:00",
+      "id": "1feedbdf5faf9ad9"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "EU’s DiversifyEU plan signals shift in global sourcing strategy - Textile Today",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaWtyZ0xTZzV6S0xfLW11eGcwcDNmRV9KX1FXRDFOQWUtRmpaam9pejN6RjcxSENGTG5sbFJYSEt0UTF0M1J6ay1ibWpQYnhHNEhuS3NaTVREV1luUDdaQ1VJbkVTR1VreDlGVWZ0VXNnd3F4aWVZNTB5dnplaVB6SW9VVTlab2U3WHpMcTM4S1h3SGxhN3B4X0pB?oc=5",
+      "pub": "2026-12-20T03:55:35+00:00",
+      "id": "5254ba61c1ae2ae8"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Bangladesh holds EU denim market lead despite export slowdown - en.bd-pratidin.com",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vdUFKQlRpWDhfUEN2N3pqNlNkMGNDSEtxd0dmMUFEdXhZZVBMczBpcjNzTzlscF9jQmZ1SEp3UFpDbnFaOG1XalUwZEJ1WFUza19FYThYeTZHdlRTMTJrdQ?oc=5",
+      "pub": "2026-12-20T04:20:23+00:00",
+      "id": "57e1cff55d01fd1f"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Spanish market shines for knitwear exporters - The Daily Star",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaXhVdEsyTy1FWEVsOWJXbHpjZDU2MndiRUhNVWN5M1FaS1U3TGJKeTJhbEg2LXY5cGdJVHN0bGRwSGhJcjl5TC1LY0RhNy0tRHVRLUdSWlhraXByOHNNejVNTjRPYXNMcWlyTGQ0b0N5WGFuRkVVRmNKRW5HZmgwckMyZktqaW5jRkFNQjhmZUxnUGFOc3hmT1U0N0ZZaFVIbVhrcDY1ZUhyQQ?oc=5",
+      "pub": "2026-12-19T19:04:18+00:00",
+      "id": "1e3fc150a98faf97"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "RMG worker stabbed dead in city - New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ndnF2RDFGci1iWUxZUEZSck9QeXVzQWVoRUJIbGpXYlhRaW1vZGtnUlNjTkkyc2ZOcWJiTFlkMWVfMGZJcDNMMUdpbnhvMHlpVURfdWNkbE5MMU05S1ZLWTZlUW05MzhDZko0bWtOTTRXZw?oc=5",
+      "pub": "2026-12-19T19:51:00+00:00",
+      "id": "e45f106ac34b3a52"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Vested interests, bureaucratic rivalry stall major economic reforms: Study - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lelhCbDBHVzZtOW1mR2FGRmFhbkc2Rmc1cHNkTWlWcDBpa0Q2alU3TzRfUjc3UzE0andnRDFTeVIxV0tJY1VRZjNQWWs?oc=5",
+      "pub": "2026-12-20T07:05:00+00:00",
+      "id": "c0db65ca0e865342"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Over 200 businesses under NBR scanner over bonded warehouse misuse - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeFBac1pxRUE3Z1N2N3ZhMnE3c2ttYjFUZGNTM3lHT01IbDNYUG5hQU1nbXVmbjF4SG12cS1vdlZOWS1tc1BxMWkxTFQwU2JQVTAyR2RWQlNYT0xVTzdWbno0NzRNdnZYQ0k4UFItcjRtVjNfMEhoLWdnV3dYcTJvM3o2NF9vOUdHMGZTZ0FRVmNsYXlKeGJKV3RUdFJwMUlWQkxjbDRzSHFZQWdGMXJj?oc=5",
+      "pub": "2026-12-20T04:00:00+00:00",
+      "id": "bf4e8213393f3fef"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "GDP growth overstated by up to 1.13 percentage points annually under AL rule: Titumir - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVTFJWVJSRTNkV2VkVDhXZW00M2dzbXExUWdYNG8xWmo4cEpjUVROUUFzcHRZdzl2WTJPQWRwb0pGbjBlWDdqeGJjYUU3Q3VwdjRZME9YbUpGZnJUUDNNUDQwNlBBdmwyNlN6dFNNeUZHR25pOU1ZLVU5Q01ZdmlxV2NFdU1NekxsOFVUTmJYYmw5dElGQlVDZThzZjJ5OTIyNk1PYk9vdTZSUFFjOUtDdU9iTXo?oc=5",
+      "pub": "2026-12-20T04:56:36+00:00",
+      "id": "8e0f22f21549a89f"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "We will protect independence and strengthen sovereignty in spirit of Victory Day: Rizvi - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVDFBaUZCZFZMSmZXQXR4SEtqQ3pGMEdRYzdaT0ozN2pwY3pTVW84ak5wTUZWOE56V0FONkRBRkcyellhb1VfdTEzNDlwRFZKT1c3QXg2YWRWbE9rbnk3bGh4aXJ6V3JDaEpnQjd1LXlBVTBwOFlYOV9MdzVDZUVEQW1DRWxwV05MVGlDNERkXzREZ3FLMmNNOXhSbmw2Ql81NHBwSFNhZjR3QXZIMlFrdTVJQ2JiWlNfc2QwS19DU3A?oc=5",
+      "pub": "2026-12-19T18:46:31+00:00",
+      "id": "1ae85043c6ada669"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "15 injured in clashes between two groups over local dominance in Satkhira - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYnhNOWJkQ1BrR016ekZ2VmF3YjFrc0oxM0Vrd3BvMVF2dGNpUjljSlR3elJoeHFkejBvaFZpSTBQY1JLUTg0VGNaMUZSbk9MTWhCTzJFbmZNM3pJRjJLNW5SVmtMVDdwRFJ1NlRBYmhhTWtGa0Y2LWoyOGowM1ZoMmZsQUpyRURnX0dDYXIxZWVMWmlTSmpSVWJxcERjUUEzUHdVblVHcV95cERPb05F?oc=5",
+      "pub": "2026-12-19T18:35:00+00:00",
+      "id": "8d9afb9fd5370688"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: BGMEA/BKMEA EU",
+      "title": "Bangladesh’s EU Denim lead weakens as rivals surge - Daily Times Of Bangladesh",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CREJvSF9QRXpadEtta2pxUVhRNGdKaTk3WkQzWkVlNkd5NnVMU3V6bU5uNzFVak5XcXhpcDVGM3AwcEVaOGVxYnRkZEk1N3J3c2ZybTBLeHZGVkpNYlNfWGctNDU1ak5UNU0tSWg3NVdPMmVfbV9KTENXdW0?oc=5",
+      "pub": "2026-12-19T16:41:23+00:00",
+      "id": "1e1990a2fbebed2c"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "Bangladesh retains top spot in EU denim market - Daily Observer",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Ucm1HWTVmQnFiSTRkNnBLWGZvSG90QThFSkVmZEtLYVBWTUYxUXVwakpMNFZ5Q29UWGRwVzBubHBYRHJVXzE3UDJn?oc=5",
+      "pub": "2026-12-20T06:57:27+00:00",
+      "id": "1feedbdf5faf9ad9"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "Bangladesh leads EU denim market with 29.78% import share in Jan-Oct - Fibre2Fashion",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS3ZrTkczOFRHMHBBZDdjekF4Rk1iaW4wZVNqdk1fWUdEWll2ZThpYm1PZFJOVkVQdTBhRk9Id3ZwTTlwclQ3c3VLZmVtel9fVXhGbm9tZ1dMMnM2ZlB0SkJIcWF6NG42QTFXaUdvbUNmc2ZMN0ROSEFFSm9kQWpIZDlSZW54LUFSZ3NrOGxGZ2daT2FNYk8yVWpMMFdWN0N2bFZLU3FlUkJTcVhENTZFN0thVld4ME1YX0gzTVVFVGQ1blJXM1ZOeGs0V2ZaOVJ6SFhYWA?oc=5",
+      "pub": "2026-12-20T02:49:10+00:00",
+      "id": "2ea583be9738a3d9"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "Bangladesh retains top spot in EU denim market - Banglanews24",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wNmdUZVFFRTFYWWdmOERUaUNqTnlmWkpLeUhmczd4cmhHYkVnMUVPNDZhQng1Ql93YWNVZEtCU0JVYlZoOU1LbVVCUS14ZERHcElJWDhyMWdYdjItSWp2Y2FvTDhFVzdkYklV?oc=5",
+      "pub": "2026-12-20T06:49:42+00:00",
+      "id": "877deec009b879a9"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "Bangladeshi suppliers retain almost 30pc of EU denim market - The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN3BYOTZEaThZd1hrcWx5VjFfaE45clhSZ1BKb3JLOWMyd0xwQUlCSzhwbElnc2FFbkUzckRRbW5iMGdnNjhob05CMXNyclMtSVpGRG5ZM1NXZG8tckxrNUtHTkMzYjdXTWFGMVdMTnZFeVh4OEJ1UTFyS1BSdHJ0WWMxajBJY3VGTjVCbEZEN1hob250MXpCYlFYOGpuX3NLajV6bVhGX1h6TnlPUWNXS3A2dUpQUF80amZUMFk0NWJZd9IBzgFBVV95cUxQVXR2cGtoWlRESGdJTWhWeFN1cFpDQ1czaGZzWU5Hb096WmZ2UWdSdjN5emY5ZVBxQ0dqRlZJRVdMUEN1U1NsTDVtVnVBMFE3ZUx3bGl4QnhZbE5iS0l5VzdSZFVSZmxhN0VoSmJfREtEMlNKTUQ0UGdEcklMSGZLRnAydnhjMTFkaUxuTnFrSkktX0tUV1NsS3hvRDF6T19FX1dnbmJlVkU2dVJGNW82TTJOdWZwWFpuV3BlNXpqSXV2NlIzSzlQcjNRaTFDdw?oc=5",
+      "pub": "2026-12-19T18:03:05+00:00",
+      "id": "495221da999cf7f3"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ভারতের ৩ বাণিজ্য চুক্তি, নতুন চাপে দেশের পোশাকশিল্প - nagorik tv",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1RSVJfN1BsUWpFUUd6eDZpMWlYRkRWaWdneW5jVlp6LWFMN3RNaTVJUEt2NkFySGw4Tnc5OWsxVi0?oc=5",
+      "pub": "2026-12-20T03:34:40+00:00",
+      "id": "a48afd6832529efb"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "রপ্তানি কমলেও ইইউ বাজারে শীর্ষে বাংলাদেশের ডেনিম - 24 Live Newspaper",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QNnBvRE9YOUxrei1mc1N4X1lzR1FCMHVLdkdfZUI1SlFNUTB1ejNBczRtYlVPTkQ0X1JMY2hqRThfWi1UQnR1ZG1kakNyNmdyQXRvT0ZrRU5ESy1oS3dj?oc=5",
+      "pub": "2026-12-20T00:24:46+00:00",
+      "id": "9ee2ea3c3a711bb0"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ইউরোপের ডেনিম বাজারে শীর্ষস্থান ধরে রেখেছে বাংলাদেশ - Bdtoday",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ienF6YXpaQlBMdlRYZVV0ODBDdklVMlBGV0puY0JOTEtxa1hxT3FOVklGellNRmpvV2VzV0J5NDBBeFZBaDRGTndSbjhFV0xwbkE?oc=5",
+      "pub": "2026-12-20T02:54:00+00:00",
+      "id": "9741ac78e234b0df"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ইউরোপের ডেনিম পোশাকের বাজারে শীর্ষস্থানে বাংলাদেশ - চট্টলার খবর",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3WTFsbUw0b0l3SVFUQWFJZ0xGWmpoVEdvdmN3TGZVUVVaMW9OQmozQlpvOUFqN3JrWmlvaU9YUEVDREdzVnZuVFBqWVd0QQ?oc=5",
+      "pub": "2026-12-20T04:34:52+00:00",
+      "id": "09b2ac0e617c9adc"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ডেনিমে ইউরোপের বাজার কাঁপাচ্ছে বাংলাদেশ - Bangla Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNMmUzN185RzBpSEJxVlg5N1RsemhkRXRRaE9JZUQ5eTMtaGdLVjRFSDd4b2R1UXhHdnVRS1dQM0oxTUJUUVVBUGF5RUxxT2hsbE9QYzMyRjZKWF81eHVMV3FkRk9iMUM2UDV1V3hGNjJSc01VVEhnTEtKS3pfbm9hMi1IbHhUYzg3dUdYM3J0b3loVWxCLVJhQlhBdUpTUkNDdFAxVFIxYlVRMHNxd0hBZWNBYi1odmwtWGpvNkFzbnp6cTk0eEdhWlRDM2Zoa3NyMGdzblVkN1JlY1E0R1A2SW5KdmNqOG5vM3dqcDVESGNDb3ZRZWd2SDZsZWNIbHRuY2g4cF9pUDh5czRlQm9KQTZJY0ptMGJOQkZ4YzVGTDE1YjFsQlhiaHhYWm1jMzVpTWxla2N2TUJqeGtMQjRoUQ?oc=5",
+      "pub": "2026-12-19T18:53:06+00:00",
+      "id": "826af5896509becf"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "পোশাকের বাজার হারাচ্ছে বাংলাদেশ, এগিয়ে ভিয়েতনাম - sharenews24.com",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IZ1ZIT0tiOUx0OG5ZOFIwUEUzdGttcFFKVUFqNDVCZWx2NmpQTUNoM0NJTmNfemFudDRSZS1qeWJjV0YyNDRoNlQyLXpVS1JKVGpuaGU2Nmh4QmdyR3c?oc=5",
+      "pub": "2026-12-20T06:03:01+00:00",
+      "id": "204a0e032008e80d"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপীয় ইউনিয়নে বাংলাদেশের পোশাক রপ্তানিতে বড় পতন - SAMAKAL",
+      "link": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxOdC1XWndRbGlGZHNsbXNqSkxza01FdXpsOWxoRXEwOGxrbTRLWHU1N1puRXhhaExoNUd1TFBlYTJIU1lXUFlnSEx5NVYzMWktd2RtUGtSSGFldTIzMWhjcXp0WDA0dThySmtYZWtnLXc2T3ItZ2dBbUtLRnhVd0VfZTFhOXhxZ1AxZUhTYzNaOHJrLXMzNHp1VzNOYWVNa1JKOWI3TTQxcm12QnlET0tRX3R5bE1tNDk5UVNHNVQ2eHhUV3g4c1pCeWpsVlVYRkUzNlctaE1OTGc0UEplRnVSMF9wel8tM0FiU0RWNWpJVW1BRS01ZjlLa2c3YzhsVkNQYXlzWk9wNmp5VzlxZFdfajY5LVdzWHZuOTVGNy1KajVTSDFiX2NnbGpRVU90SzhIZmw0WDJ6VnJYWmp2ZmREdmQxVXVwYWZoRWloUUhrRHRPZlZNX0F0dV9yVTZYeDFsR3BVc2xIMEt6M3ppVThaeTEyNXA2eGUxOVp5RXNFNDZtT1JJRnVwa3F5ZW10cVZ5eUNrM21JeFlGb0RfNm5ZNDJWTDVQQWl6MjBkdEJNRnB0b0NkczI2VGtFMWdUcEdnUWpGRklSc045ZGlWSzZXV0pDYkhNRk01WlpKYTRLYXdOUnJ2TUZaeUctU0RISmlySXlKeW9PTWdudGQ0d2wyM1NyWWtrUjhENFJ2NHpmWVc0QVJpYm1DRHZ1LWtJdUFoN3JIMzMwbmxidHQ1ZGtLTzhxVDVmRTQ0dUpFSlZHNGdLUzVCWkxOZzJDaXpOdzF0VjlOb2FKUGY0S04ySE43cDQ5ZTc?oc=5",
+      "pub": "2026-12-20T02:16:00+00:00",
+      "id": "3ce5435d26acb629"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপের ডেনিম বাজারে শীর্ষে বাংলাদেশ - Kaler Alo",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDMzBacF9rUjJ4NXdQUlRfU2hiejZvX0k4ZHl3aC0wTGxrZDJ4RjZfWENrQnd5TGNxOWg1UlIyZk1CZFZOYUZNMlp2bTBIc3Zv?oc=5",
+      "pub": "2026-12-20T06:14:00+00:00",
+      "id": "56c025e692b00eab"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপের ডেনিম পোশাকের বাজারে শীর্ষস্থানে বাংলাদেশ - চট্টলার খবর",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5fX3JJVU4zLUo2anNsRTVZb05oeXdQZndGSGhiUWxCWVV4N3hCRGpKMUw2VEVGLXNnbk52WVZlR0dCVVJBOUpfbjJkZGVIaUlxN2JKRnBUbw?oc=5",
+      "pub": "2026-12-20T04:34:52+00:00",
+      "id": "d1cac1e70dce5643"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ভারতের ৩ বাণিজ্য চুক্তি, নতুন চাপে দেশের পোশাকশিল্প - nagorik tv",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1RSVJfN1BsUWpFUUd6eDZpMWlYRkRWaWdneW5jVlp6LWFMN3RNaTVJUEt2NkFySGw4Tnc5OWsxVi0?oc=5",
+      "pub": "2026-12-20T03:34:40+00:00",
+      "id": "a48afd6832529efb"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপের ডেনিম বাজারে শীর্ষস্থান ধরে রাখল বাংলাদেশ - https://citizensvoicebd.com/",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkc1pOWlFhQVAxTUZQZEpzRnctd2l1d2tidGRYejVfalN2ZXRIeEJpWXVhamdKeDlmLWJMZjBUeUQ2NXVlZVZHYVhHcEc0REpJbUlNdkhn?oc=5",
+      "pub": "2026-12-20T07:15:57+00:00",
+      "id": "d852ff1316fe3906"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপের ডেনিম বাজারে শীর্ষে বাংলাদেশ | অর্থনীতি | বাংলা এডিশন - Bangla Edition",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0eng5cWRMSjBfeHhjWTAzWU83M1FPcmsxWHZiajRsVW50cUVGUXlIeFdnSFB3UDRLaTRyZEJoVDhoWVdyZWtzaEZZWmRnbEJPckNORUJ1Wm4ydWtJMVZvOU5NTVoxTGlS?oc=5",
+      "pub": "2026-12-20T01:15:00+00:00",
+      "id": "4093e45583b0acf9"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "রপ্তানি কমলেও ইউরোপের ডেনিম বাজারে শীর্ষস্থান ধরে রেখেছে বাংলাদেশ - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oblVtX1gwU2dXODhVZzlUUmc0d3prQVdYQy0wLXVBZDZRZ0VkYmhTWnZmZEp6N3hOWW5WbU5ORzVWOTdLelVleEd6MFRCMUJzTENOSDUyTmdXLTRpdWE0N3dqcFl2UnRkcFV4aWJ3?oc=5",
+      "pub": "2026-12-20T02:25:00+00:00",
+      "id": "f617cf70911473df"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপের বাজারে বাংলাদেশের দর-কষাকষির পরীক্ষা - প্রথম আলো",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SQXhuSnZOekFFcUtfZnRCeV9lUE9QcVpCbTJ0NG9YcW5SWkl3Z213d0RJQUI4NE4xYWp3NXo3RDBHZjdEbktRUVBRbXU5al9STGh4bFF1VjZqMl93UW9oRHB30gFvQVVfeXFMT24zRmxMNmNxSDZucXVmYlg2MUZrUVhXWVBRaTlFVkhZV3V0N1lUYmN3dXhGclpETGRUX01Xc2dKbGJvZ2xCSFAxLXhrc3VyckxXcU5Hd2Zpa1pNNGNIWlRpQVNFZWh6cjdxekNDS25Z?oc=5",
+      "pub": "2026-12-20T05:43:11+00:00",
+      "id": "7d342fce7a35cb96"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপের ডেনিম বাজারে বাংলাদেশের হিস্যা প্রায় ৩০ শতাংশ - Eimattro",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pSnN2MTFqX0daRS1aX2hTUUQ1djBnS2JESmp6ay1vUTNTal9MdXBqc2d6Z0puYTZ1V0hXWl9TQlJpa1pQTnBuTk03ZVNqUzJhUVF4a09wUUlQMUJYdC00ZTlB?oc=5",
+      "pub": "2026-12-20T06:07:04+00:00",
+      "id": "f02891d14d00904e"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপের ডেনিম বাজারে শীর্ষস্থান ধরে রেখেছে বাংলাদেশ - Banglanews24",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XU1lLWF9VSnVmS0FhRklXbi1ETHk3ZnNOdl9LWFVFMTFJWnlBME1JUU1PbG1ZUVFlNXdONVMyalBBMkVGenZFMElIbVhLcnpLbi0wLTE4U0RhOG40dUthcUNrSkNwRmdiUWFnUWYwY1BNM1Zoclg5ZmpFVQ?oc=5",
+      "pub": "2026-12-20T02:47:18+00:00",
+      "id": "145074c4305432e1"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ডেনিম বাজারে শীর্ষস্থান ধরে রেখেছে বাংলাদেশ - দেশ রূপান্তর",
+      "link": "https://news.google.com/rss/articles/CBMimwRBVV95cUxOQ29lTC02Zk9RWVdoekRwVUUzTUROaWVaWDlBOXVUM0pycFJCdGJzSVVXcVlXNXZSUDAyYmZnOG9aZHlqdkVWZzlWbVROR280RENBaVZRMFhoT2dPck9lallUVlRrTEEzbzJLdFktS1hobVFTY1U0a2EzTzJwZ3QtRG9IMjN4YThjUkFGLVRhN1BUZ1l3bWpwVlJkaXlWVWIwU1cxb05zTEFBSWZOT0tYM1dvQzV0R1BVdXJfeGxvdTYyZ2RveXNGN0lhRmY4aWxmbGZpcGhBSWFwOVIybHBaOHhneWloVVdKZ2pzdW5jY3dkUHBUVU95ZlRkMmtwdlNWYzhEUDhoX1p3RXl6UjlMbkJXcnV4MDNkd3R1eXNNUzhsU0EtUDBHZ1Q1MmdBYmZNQUlvYW1xTGxWbDBUQ3pyODdvVW8ydHl6US1OLV9oTHBwVWVicnNxNVJnSW9CMEVGSC1hcE9TOXVFa1poUG5NVWxKcmJVb1Ywb1RVN21peEswMVJEZmQtRHN0cHppNjJrS1lMNG11cEVDV3JfTWxwQmFLMXpsMURIQmc2b1JVVTRya3dobEt0SElDdHZ5YVNuaDJoRHlDdXA1NUVibVV6QU9kUnExNktKRTdjX0hwaU5TUnNlWERrLUdHbDc0YUlaRlpVRlNUczBIUnhldFhuVUNrWDUxaFRSdXZSUjZvWTkyVzk2encyUXM5NNIBoARBVV95cUxPam5tVHNVbnFTUUlGa2gwSDlxTnVwWG1HbF9fQ2d5SzJTUkhQUEN3cUc2aTU3RXlBYkRsLWNzRUUyYnlIOEhud25BcDU4T2s0NmFJcXdnSExpS3A0dkhUR3BoTndVX3BERWxUVnpxbG5OM0xhanZMN25KendyVnJuc0VnYkE1MldXNE4zZWFWRzVpMHlyT2JfTlpHUGJmazVBTGRPeTZxQkkwd3F0R1BqWVhQNXZYX0t0U1FUWHZVempmVTBTS25GVlpZNExKWXJRR0ZjRGNoamxWdTY5QVNkRlB5ckl3ZDhWc1FGaEJtNWVrV2VWZjROZU1IeWlTczUzbVRjZmJLZ0U5QldaUGZGQ0hPOG03dWpvVHRwa0JoUkpvSXVDbTJCRnhxLTQxaV9ocDljalhIUkNNMlctLTRfZnhUb1d3OFdadjh5UzdsOWFQdUg5UWRReGFWV2JrLXRyUGxvOVZFNzhsNlNhX0RxTnhEMFZEbk40U2lncFR1YzZmZG1iYmlHMDh3VHl5YTI1RE94ZU9NZEZnWDBtcUpNSFg2TmNTZTdBeS1NM245eE5hM2stZURJQm5WRlZoTnZkMHNaTjZUY1F4WVAyTkdpRkswa0h4a09SbW1TalVQTkk0YmtWTjk0OWk3TG5LMXhnWWRaTnMwaXc1Zkt3ekR5YVJ2RVRjVWpQdFMzYWpDR2pJY2swQnJBUGsxRlJsbmla?oc=5",
+      "pub": "2026-12-19T19:31:06+00:00",
+      "id": "1cef553012bc4267"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইইউর ডেনিম বাজারে শীর্ষস্থান ধরে রেখেছে বাংলাদেশ - Desh Tv",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Bck5kNE93V0w2bG1UU3BlM1kwbUpLcDU0M2tzM1NhUUR5M29GVkVMUWRIcTdSVXpINHNRemFDU0dIOGE3V3c0eFZB?oc=5",
+      "pub": "2026-12-19T17:13:51+00:00",
+      "id": "e1a57298d3468af2"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ডেনিমে ইউরোপের বাজার কাঁপাচ্ছে বাংলাদেশ - Bangla Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNMmUzN185RzBpSEJxVlg5N1RsemhkRXRRaE9JZUQ5eTMtaGdLVjRFSDd4b2R1UXhHdnVRS1dQM0oxTUJUUVVBUGF5RUxxT2hsbE9QYzMyRjZKWF81eHVMV3FkRk9iMUM2UDV1V3hGNjJSc01VVEhnTEtKS3pfbm9hMi1IbHhUYzg3dUdYM3J0b3loVWxCLVJhQlhBdUpTUkNDdFAxVFIxYlVRMHNxd0hBZWNBYi1odmwtWGpvNkFzbnp6cTk0eEdhWlRDM2Zoa3NyMGdzblVkN1JlY1E0R1A2SW5KdmNqOG5vM3dqcDVESGNDb3ZRZWd2SDZsZWNIbHRuY2g4cF9pUDh5czRlQm9KQTZJY0ptMGJOQkZ4YzVGTDE1YjFsQlhiaHhYWm1jMzVpTWxla2N2TUJqeGtMQjRoUQ?oc=5",
+      "pub": "2026-12-19T18:53:06+00:00",
+      "id": "826af5896509becf"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "১০ মাসে রপ্তানি কমেছে ২%, তবু শীর্ষে বাংলাদেশ - জাতীয় অর্থনীতি",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYjljOFRfYWVKTDdxenhuVnpEQXpRcVJIUE5xS045bWFKSmxubnZaZVRlSmpOTncyeDFDbzg1WmNnZFFNNUJUdk1JMF9LS3VXZnZPQVIwWldNVkR1T2dsWENteURqZ1k5cHlFSG9FMGZlbVhPbnZiMVlDWGwyUlVZTnRPd0JqUl8tX3g1WQ?oc=5",
+      "pub": "2026-12-19T18:45:06+00:00",
+      "id": "670a0db272452fb5"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপীয় ইউনিয়নে বাংলাদেশি পোশাকের গড় দাম কমেছে ৬ শতাংশ - বিজনেস জার্নাল",
+      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNSHVvUGhnWmxKSXluZUxkdTVOMG11eXh1VzFva3pVQUNJdUpqNVRqcHNoZy1kbjhVUHJkUVpRZXJpS2FrQ2tINHVlV09LcU1paVkyRDlaeDBKU1RvVkQ3a1ZaMkJfVXhJVngwc3dkMkRUa2RMbUl2UGRlUFRRX1dyUHlFRFo0QW1USjFqdDBkN2wtQ1o5cVZaN09GWU1MdDlETlJWMXZva1k0TTRBLWFqNFRnR1REdGtfY1MtRzh1VGQwaTZRLVlJOHlhSnRaOWpDZ0VwbHVfcHgtNGtsV3RlTkhhZzJ3SmlwZlZxQnhxTC02bDNGZm5mRlI4YlhnNDBiZjdrUFR1R3FUbmdyVnZWVUVZOWdlck1jLS1EbXR0alQzYl9vNjVQd051d3Jzb3V6U0RIZmhEaTF4MUFROUxhZW9sTWZKUFU?oc=5",
+      "pub": "2026-12-19T16:09:29+00:00",
+      "id": "ed1a627fb5af8667"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "পোশাকের বাজার হারাচ্ছে বাংলাদেশ, এগিয়ে ভিয়েতনাম - sharenews24.com",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IZ1ZIT0tiOUx0OG5ZOFIwUEUzdGttcFFKVUFqNDVCZWx2NmpQTUNoM0NJTmNfemFudDRSZS1qeWJjV0YyNDRoNlQyLXpVS1JKVGpuaGU2Nmh4QmdyR3c?oc=5",
+      "pub": "2026-12-20T06:03:01+00:00",
+      "id": "204a0e032008e80d"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "পোশাক খাতে স্বচ্ছতা আনতে বিজিএমইএ-এনবিআর ডিজিটাল সংযোগ - Bangla Barta",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sYlRqR3ZIMGpoU0RxTUxfNVBRRGwtQW1yaTJWVkEzbVRtM2k5NXV5VGZJTUt1aUl2dEhRYS05ZFBGNnVZNTVjb2pNb1pkVUNzUkpsQ015eVdIUTdT?oc=5",
+      "pub": "2026-12-20T04:08:00+00:00",
+      "id": "e15cdaecb4fabdaa"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "বিজিএমইএ এনবিআর সংযোগ চালুতে প্রশিক্ষণ পেলেন কর্মকর্তারা - Dinajpur TV",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rbFlEdHIyajZrNXFmX1hkaklJLVZaUm1uZ042RmQyTmhzc195a1hsMkV5WTJ3eWpmYm52SVR6MnB6bzFDdVlJREF2Rk1CeFhFaWc?oc=5",
+      "pub": "2026-12-19T20:54:51+00:00",
+      "id": "99fcf02d0d6f195b"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "পোশাকশিল্পের ই-ইউডি ও এনবিআরের অ্যাসাইকুডা ব্যবস্থায় তথ্য সমন্বয়ে প্রশিক্ষণ - https://citizensvoicebd.com/",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1NDZDRS0zakpyV0Z3ejNkV0oxU2NGQlRCUVF5WXFockZJU1pvaEF4Tlh2Q2VYNVFoRmR2b2ZWajljc1RfaVNnRUl2M2Fxc1hVcmdXN1dB?oc=5",
+      "pub": "2026-12-20T05:24:11+00:00",
+      "id": "cc0e2c3600788502"
+    }
+  ]
 }
