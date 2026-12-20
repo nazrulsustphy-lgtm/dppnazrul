@@ -1,57 +1,5 @@
 {
   "seen": {
-    "c60edb437b4f7708": "2026-11-20T09:47:57.296539+00:00",
-    "8b9a8456bc2a07a0": "2026-11-20T09:47:57.296539+00:00",
-    "836ee06831435b3f": "2026-11-20T09:47:57.296539+00:00",
-    "e4bde4a33806f5a4": "2026-11-20T09:47:57.296539+00:00",
-    "4756596b2aa48219": "2026-11-20T09:47:57.296539+00:00",
-    "b899d0f9c9799205": "2026-11-20T09:47:57.296539+00:00",
-    "988a184ec38a718b": "2026-11-20T09:47:57.296539+00:00",
-    "ce53ea3d1ec63aed": "2026-11-20T09:47:57.296539+00:00",
-    "5d64ced9b9bd5463": "2026-11-20T09:47:57.296539+00:00",
-    "50613180256db6dc": "2026-11-20T09:47:57.296539+00:00",
-    "4e4b729a0e17bf5c": "2026-11-20T09:47:57.296539+00:00",
-    "ed0cccf985484c30": "2026-11-20T09:47:57.296539+00:00",
-    "cac60f15ce08e2a5": "2026-11-20T09:47:57.296539+00:00",
-    "4bb0b80633a4315a": "2026-11-20T09:47:57.296539+00:00",
-    "d57ee4edf9225461": "2026-11-20T09:47:57.296539+00:00",
-    "3c7f8a755585e065": "2026-11-20T09:47:57.296539+00:00",
-    "72b9da25f0674838": "2026-11-20T09:47:57.296539+00:00",
-    "14c69aa9e190d806": "2026-11-20T09:47:57.296539+00:00",
-    "333fb85f25d28c7e": "2026-11-20T09:47:57.296539+00:00",
-    "85833e7a958ae1be": "2026-11-20T09:47:57.296539+00:00",
-    "086e3a3adc136ace": "2026-11-20T09:47:57.296539+00:00",
-    "62af56876635c4df": "2026-11-20T09:47:57.296539+00:00",
-    "35ae40b7e14fb8ad": "2026-11-20T09:47:57.296539+00:00",
-    "b48ad2048568bba4": "2026-11-20T09:47:57.296539+00:00",
-    "25fa8b0f4ae250ee": "2026-11-20T09:47:57.296539+00:00",
-    "2bc52974668211bd": "2026-11-20T09:47:57.296539+00:00",
-    "f7b4dc173ea4c1b2": "2026-11-20T09:47:57.296539+00:00",
-    "e3ddd7424b350177": "2026-11-20T09:47:57.296539+00:00",
-    "ff79e686b10f5561": "2026-11-20T09:47:57.296539+00:00",
-    "591e7095f84843bc": "2026-11-20T09:47:57.296539+00:00",
-    "4190bf01d5495867": "2026-11-20T09:47:57.296539+00:00",
-    "a7c3e7542e49e1c2": "2026-11-20T09:47:57.296539+00:00",
-    "ced960bbeadce774": "2026-11-20T09:47:57.296539+00:00",
-    "2b92c8f675b968be": "2026-11-20T09:47:57.296539+00:00",
-    "bc1e1fd6a368428a": "2026-11-20T09:47:57.296539+00:00",
-    "b33e0f73701286ca": "2026-11-20T09:47:57.296539+00:00",
-    "e78acaed7f73f503": "2026-11-20T09:47:57.296539+00:00",
-    "a42f1d557c8bd6e7": "2026-11-20T09:47:57.296539+00:00",
-    "4d06a759d8e2e2a6": "2026-11-20T09:47:57.296539+00:00",
-    "7c9b1ddf20a362a2": "2026-11-20T09:47:57.296539+00:00",
-    "7f25e164049ee100": "2026-11-20T09:47:57.296539+00:00",
-    "4cca3c618ca44073": "2026-11-20T09:47:57.296539+00:00",
-    "84a4bef387f546e2": "2026-11-20T09:47:57.296539+00:00",
-    "7657d1c3c9458d59": "2026-11-20T09:47:57.296539+00:00",
-    "cb8bc2f227919011": "2026-11-20T09:47:57.296539+00:00",
-    "d0ea6f8249d57108": "2026-11-20T09:47:57.296539+00:00",
-    "073e8dba801392f2": "2026-11-20T09:47:57.296539+00:00",
-    "70f01d6d15e5304c": "2026-11-20T09:47:57.296539+00:00",
-    "a820e7d93ebb4971": "2026-11-20T09:47:57.296539+00:00",
-    "b08f4985fc90cf3c": "2026-11-20T09:47:57.296539+00:00",
-    "52e8761669440e0e": "2026-11-20T09:47:57.296539+00:00",
-    "5273c1577b01984c": "2026-11-20T09:47:57.296539+00:00",
     "8473bd1a28d28e58": "2026-11-20T21:42:18.435701+00:00",
     "500d07cae49964f0": "2026-11-20T21:42:18.435701+00:00",
     "80cb35cb975d2ba3": "2026-11-20T21:42:18.435701+00:00",
@@ -2246,7 +2194,44 @@
     "ed1a627fb5af8667": "2026-12-20T07:58:29.862704+00:00",
     "e15cdaecb4fabdaa": "2026-12-20T07:58:29.862704+00:00",
     "99fcf02d0d6f195b": "2026-12-20T07:58:29.862704+00:00",
-    "cc0e2c3600788502": "2026-12-20T07:58:29.862704+00:00"
+    "cc0e2c3600788502": "2026-12-20T07:58:29.862704+00:00",
+    "1e48c73f89945454": "2026-12-20T14:25:36.418344+00:00",
+    "447db0626f891a09": "2026-12-20T14:25:36.418344+00:00",
+    "20b712f30ae375ae": "2026-12-20T14:25:36.418344+00:00",
+    "a8e4d349ade05d5f": "2026-12-20T14:25:36.418344+00:00",
+    "c78fb5b5cb793ce1": "2026-12-20T14:25:36.418344+00:00",
+    "586129b5cd2c2613": "2026-12-20T14:25:36.418344+00:00",
+    "568ff89545175df7": "2026-12-20T14:25:36.418344+00:00",
+    "a16b2ff722a9adc0": "2026-12-20T14:25:36.418344+00:00",
+    "31339b8d698a158b": "2026-12-20T14:25:36.418344+00:00",
+    "5d1ae3ff76a38a47": "2026-12-20T14:25:36.418344+00:00",
+    "e773d18fc0a416aa": "2026-12-20T14:25:36.418344+00:00",
+    "b4059c44fafb4ee9": "2026-12-20T14:25:36.418344+00:00",
+    "15a4b6e7859e8f23": "2026-12-20T14:25:36.418344+00:00",
+    "7f11f0fff7d4db7a": "2026-12-20T14:25:36.418344+00:00",
+    "2125e8d84d724046": "2026-12-20T14:25:36.418344+00:00",
+    "e507341f4e3458f9": "2026-12-20T14:25:36.418344+00:00",
+    "8eeb743e8e1e4c75": "2026-12-20T14:25:36.418344+00:00",
+    "452e989dd8d85fa1": "2026-12-20T14:25:36.418344+00:00",
+    "428c923a4b5297a8": "2026-12-20T14:25:36.418344+00:00",
+    "b116d43ea4c99790": "2026-12-20T14:25:36.418344+00:00",
+    "d15634c6d3ee145f": "2026-12-20T14:25:36.418344+00:00",
+    "88ac2590d39e6028": "2026-12-20T14:25:36.418344+00:00",
+    "b5f14be526966e14": "2026-12-20T14:25:36.418344+00:00",
+    "1fb17730a41a7fa5": "2026-12-20T14:25:36.418344+00:00",
+    "5a6cb463fecdb621": "2026-12-20T14:25:36.418344+00:00",
+    "0024ec3cd2e46f03": "2026-12-20T14:25:36.418344+00:00",
+    "058f9bdb987b2857": "2026-12-20T14:25:36.418344+00:00",
+    "6fd724306ce7ee27": "2026-12-20T14:25:36.418344+00:00",
+    "d4b72f7ced5f5eda": "2026-12-20T14:25:36.418344+00:00",
+    "5caff8e4b2a35ad2": "2026-12-20T14:25:36.418344+00:00",
+    "d18322efcb400c2a": "2026-12-20T14:25:36.418344+00:00",
+    "f3bcbddcab50034d": "2026-12-20T14:25:36.418344+00:00",
+    "53864b5f5fefa085": "2026-12-20T14:25:36.418344+00:00",
+    "12460800ebae81c8": "2026-12-20T14:25:36.418344+00:00",
+    "1c30e71a888e1115": "2026-12-20T14:25:36.418344+00:00",
+    "3ff58df674cbb00f": "2026-12-20T14:25:36.418344+00:00",
+    "da980fa74e5e8c47": "2026-12-20T14:25:36.418344+00:00"
   },
   "yesterday_items": [
     {
@@ -2584,6 +2569,182 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1NDZDRS0zakpyV0Z3ejNkV0oxU2NGQlRCUVF5WXFockZJU1pvaEF4Tlh2Q2VYNVFoRmR2b2ZWajljc1RfaVNnRUl2M2Fxc1hVcmdXN1dB?oc=5",
       "pub": "2026-12-20T05:24:11+00:00",
       "id": "cc0e2c3600788502"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "BUILD calls Japan EPA 'insurance' for RMG exports, warns of Tk1,497cr annual revenue loss - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT2dXbXdvM3owejFsbkRKMXo3ekxsQzBXaWVjRWZWVS0yTm9VU3Y1YXVlSXh1cFFBMGVJd09oWHFYUUotYTl6ZWxNMGIzVmNiLW85MWtjQks1Mi1hX2FEVWVhVXFiOEtNYmV1TTlIMV91MUZ5V2kzUFF5T2dtcjM0SGVKQ0t3NWh4UzViYWVQWEJiYnZHUC1xN282UWNOZi1RT2hXU1JpRTltZE5XX0hzdFMtQ1ViNFNQLVN1aHctVQ?oc=5",
+      "pub": "2026-12-20T13:25:00+00:00",
+      "id": "d15634c6d3ee145f"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Bangladesh remains EU’s top denim supplier despite export decline - Textile Today",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRnEyOWFuaWhtdUthR1J1TVhVN0hVUlhxYmkxSjMwMDJ3WlBNTmJobVRBbkl1QW5QNlZEekZudVlMUUJ1VGhnekVST3hmQnFUMmFOcDVmQ29OeXJFSVZWMHllNTNhWmdpTGxpc01GLW9RbFZsVWFCT3RfaGZTSFF0cWJUdjBsLVV1TkQ2RXBidVhOdGZHMW1WSWUtbTA?oc=5",
+      "pub": "2026-12-20T10:00:27+00:00",
+      "id": "88ac2590d39e6028"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Spain’s rising demand offers fresh opportunities for Bangladesh’s knitwear sector- - সাউথ এশিয়ান টাইমস",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JUndsUnQ3Q01Ibnd4YndWUWVkX3JCLVJVU2dxVXg4OWFsejNjZ1pETFBENDJQT184clE0QXFmcmJhYjJOLUJsUjRUNk1XSEN6U2YwcHJQR0pNemN3aFE2QmhBdml6SGc?oc=5",
+      "pub": "2026-12-19T23:54:16+00:00",
+      "id": "b5f14be526966e14"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Fakir Knitwears partners with Plyvora Solutions and SCLAVOS for new dye house project - Textile Today",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeUVQRUFvQ0d4Qkx5Qmo3d2RCd19jb0ZMQ09KUG40NDBsRnhJS0FYelBnUGRNSmE1cXY1VXFMakxoUFNrOXpXVm9BNzM5N1NTX0w5cXJMd1FGT0laTTJfZnE3RE0zY2E0TDlVc1BkY2gtRTQtWTc1cV9GZ25NalhoYVF0ajIzU0g4TjNxUXRrUDVxdnZYUHVvTFlyUFdRamIyNUMtVDUtd01lVjJ4bUk3MDl5YVYtWUtY?oc=5",
+      "pub": "2026-12-20T09:30:27+00:00",
+      "id": "1fb17730a41a7fa5"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "Bangladesh remains EU’s top denim supplier despite export decline - Textile Today",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRnEyOWFuaWhtdUthR1J1TVhVN0hVUlhxYmkxSjMwMDJ3WlBNTmJobVRBbkl1QW5QNlZEekZudVlMUUJ1VGhnekVST3hmQnFUMmFOcDVmQ29OeXJFSVZWMHllNTNhWmdpTGxpc01GLW9RbFZsVWFCT3RfaGZTSFF0cWJUdjBsLVV1TkQ2RXBidVhOdGZHMW1WSWUtbTA?oc=5",
+      "pub": "2026-12-20T10:00:27+00:00",
+      "id": "88ac2590d39e6028"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ইউরোপের সঙ্গে মুক্ত বাণিজ্য চুক্তির পথে বাংলাদেশ - Amar Desh",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMlE0bE9WcnE0RHdkWGhuX01hY2tkUE5HR1JXTGxJdVVPVk05RnNwWWZxSzZtSEJyNDBGX2hOUFJHZFlQMTdnbjZwX0dWN3dFbzJDanU3a0MteG1lWGl3LWF0NDNKaDRBUXJULVR3VjBzM1l3eXJCWjhRZXpfZGtab25xUHpDNk3SAYwBQVVfeXFMTUtTNkNMSUhLVG5lSExsM0xrUzBmRDAxT1hYUVZ0eU01ZVh1cG5CWk5nNnpCQXdWZ0pHQlMwMEJTbko1S3M3d3JCX3B6ZWFQU2tJRHpYVzRHbVZmTm5CU0FVVDFtN3VrOXNDSUlrRVJLVmFucVA0aGdEWEF4SU1GUXhzck53YVJFYzdLaWo?oc=5",
+      "pub": "2026-12-20T03:38:35+00:00",
+      "id": "5a6cb463fecdb621"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "নতুন চাপে দেশের পোশাকশিল্প - Jugantor",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CUkhQSkgtaVEwbFJKS1FfTmppcjdXOXJUUTM5NmtvaGtKcDRacUdYLU51WERWSUFOSzdHXzBjX29qOE9nQTJrOWVIenB4VkVFX2E3eGtodWc?oc=5",
+      "pub": "2026-12-19T18:00:00+00:00",
+      "id": "0024ec3cd2e46f03"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ইউরোপের ডেনিম বাজারে শীর্ষস্থানে বাংলাদেশ, ঘুরে দাঁড়াচ্ছে রপ্তানি - Campus Times",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wQTB3cXlJZUZ5aDZ2NVczRmhXYU5LWGVfaGVzSENzdzgzQUQ5ajJHb2JDYUVXMy1CWkJXdUhpQTJMMF9KVWVESjVoMDU4TEx6XzdMWl8yMmhoeWc?oc=5",
+      "pub": "2026-12-19T17:53:00+00:00",
+      "id": "058f9bdb987b2857"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ইইউর বাজারে পোশাক রপ্তানিতে বড় হোঁচট খেয়েছে বাংলাদেশ - বাংলার আলো নিউজ",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oRE1MWC0tTTBQLXUzTmsxTVN1ck5aeEd3eWlCUi1rMi14bXRaOXRITy1RcUdxY21jUE5YTkxCVkhHc0tpczdjMlROYXZuZzZPbGRxSg?oc=5",
+      "pub": "2026-12-20T09:24:22+00:00",
+      "id": "6fd724306ce7ee27"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ইউরোপের ডেনিম বাজারে অপ্রতিরোধ্য বাংলাদেশ - The sangbad",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5mWVA5bGtyNVhpSHFiVnVFcEtjaTlyNDY0bmhoekl2YWhrV0JNQ2lFaHFtc3luN3FPODNLNmQwSm9OOXozNWc?oc=5",
+      "pub": "2026-12-20T10:01:00+00:00",
+      "id": "d4b72f7ced5f5eda"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ইউরোপে রপ্তানি সুবিধা ধরে রাখতে চুক্তির উদ্যোগ - dailysakalbela.com",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTzJnVC15UkR5MmNreXNJa1FUZEFiRHdkTmM4aHdCTm9zUElrOUxwSE4zVnJ3b1NiWlYwQ2hUcGV3d2lDcTduV2EtbnB4MVJoTjQtSml2ODc1MUV1WWdubEN3T1I3eUhaSE15UFJYMlNsdEZJakkwT3BGZ3FNMVlwQw?oc=5",
+      "pub": "2026-12-20T11:30:39+00:00",
+      "id": "5caff8e4b2a35ad2"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ইউরোপের ডেনিম বাজারে শীর্ষস্থান ধরে রেখেছে বাংলাদেশ - Bdtoday",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxaHRoN0hoMkZPS3BnRkNiVllFZkstNDRjTno3SGdQc2QwUEoyTzhtY09nOENpWDVJNS1IYjZhYlhmdjhZaFlWdUhVQQ?oc=5",
+      "pub": "2026-12-20T02:54:00+00:00",
+      "id": "d18322efcb400c2a"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপে পোশাক রপ্তানিতে ধস, ১০ মাসে ১৫৪ কোটি ইউরো আয় হারাল বাংলাদেশ - https://citizensvoicebd.com/",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WTEdyckhlTGxMZEhMdmFrSHAtc29Hd0xFUWZTNHZ3ay1DNTNNY0drWGpxRVIxVTdMZm02VkF1MUdFd2RmZVNHSXJfdVdMMldsekx0TTRnTQ?oc=5",
+      "pub": "2026-12-20T11:00:11+00:00",
+      "id": "f3bcbddcab50034d"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইইউর বাজারে পোশাক রপ্তানিতে বড় হোঁচট খেয়েছে বাংলাদেশ - বাংলার আলো নিউজ",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oRE1MWC0tTTBQLXUzTmsxTVN1ck5aeEd3eWlCUi1rMi14bXRaOXRITy1RcUdxY21jUE5YTkxCVkhHc0tpczdjMlROYXZuZzZPbGRxSg?oc=5",
+      "pub": "2026-12-20T09:24:22+00:00",
+      "id": "6fd724306ce7ee27"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপের ডেনিম বাজারে অপ্রতিরোধ্য বাংলাদেশ - The sangbad",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5mWVA5bGtyNVhpSHFiVnVFcEtjaTlyNDY0bmhoekl2YWhrV0JNQ2lFaHFtc3luN3FPODNLNmQwSm9OOXozNWc?oc=5",
+      "pub": "2026-12-20T10:01:00+00:00",
+      "id": "d4b72f7ced5f5eda"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপের ডেনিম বাজারে শীর্ষস্থান ধরে রেখেছে বাংলাদেশ - Bdtoday",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxaHRoN0hoMkZPS3BnRkNiVllFZkstNDRjTno3SGdQc2QwUEoyTzhtY09nOENpWDVJNS1IYjZhYlhmdjhZaFlWdUhVQQ?oc=5",
+      "pub": "2026-12-20T02:54:00+00:00",
+      "id": "d18322efcb400c2a"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপের ডেনিম বাজারে শীর্ষস্থান ধরে রেখেছে বাংলাদেশ - https://www.newsbangladesh.com/",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rWmlvTnowN0J6blF5MGtJNG9QNEJ0YnZOQ056X0tQTjRicVZkb21CaVRnalBXMXhVc0liZ1NQbHRYUERYazRxbnRMeGFSekkydFFLekVvMHF4NjQ0aHB4dA?oc=5",
+      "pub": "2026-12-20T07:40:00+00:00",
+      "id": "53864b5f5fefa085"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপের ডেনিম বাজারে শীর্ষস্থানে বাংলাদেশ, ঘুরে দাঁড়াচ্ছে রপ্তানি - Campus Times",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wQTB3cXlJZUZ5aDZ2NVczRmhXYU5LWGVfaGVzSENzdzgzQUQ5ajJHb2JDYUVXMy1CWkJXdUhpQTJMMF9KVWVESjVoMDU4TEx6XzdMWl8yMmhoeWc?oc=5",
+      "pub": "2026-12-19T17:53:00+00:00",
+      "id": "058f9bdb987b2857"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "প্রশিক্ষণপ্রাপ্তদের কর্মসংস্থানে জব পোর্টাল চালু করল এসআইসিআইপি-বিজিএমইএ - দৈনিক ইনকিলাব",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BMWlCYllic08xR0lJTXZpaVBrMWRqOTNueE5rYVl5RjllZVZ1Vk9FLXhhMU1nVVBBYVk3aDlDSncySzZzam01RXpkNTJ0amFVSllubmVkOVk?oc=5",
+      "pub": "2026-12-20T09:22:08+00:00",
+      "id": "12460800ebae81c8"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "বিজিএমইএ ও এনবিআরের এপিআই সংযোগ বিষয়ে প্রশিক্ষণ কর্মশালা অনুষ্ঠিত - তালাশ বিডি",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8taTlWWDEzcDluWVhLTEk4SzFBRG1iaV80TGVoMFNKSFpTQktWVXhoZlNBOUZjSllYUGQzbklxX0YwQ1Uza1E4TmgyMXFXaV9HMGZV?oc=5",
+      "pub": "2026-12-19T18:33:42+00:00",
+      "id": "1c30e71a888e1115"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "শিক্ষার্থীদের উদ্ভাবনী উদ্যোগকে উৎসাহিত করতে বিইউএফটি’তে হাল্ট প্রাইজের গ্র্যান্ড ফাইনাল অনুষ্ঠিত - কালবেলা",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82a283WUpYRWRlNTdaRjV6RktObHVIOFZ5SmFVLVZ0bFlhdUg1QnRsUGhPTm9RblctRS1Oa21wVHA1YWJROWtNMmIwTm5YRFZ3UUE?oc=5",
+      "pub": "2026-12-20T09:22:53+00:00",
+      "id": "3ff58df674cbb00f"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "৩০ টনের ট্রাকের ভারে সোনাহাট ব্রিজ ভেঙে যান চলাচল বন্ধ - তালাশ বিডি",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16MFpkREpHcUZTZ3lIczNib1B5dDFReGl0NXRISlRBdUFaeFRfYXdTUnVWaFF6enQ5alltU3VuaG9iN1MzMzF3SHJPcW5qYTBhSWJOUA?oc=5",
+      "pub": "2026-12-19T18:33:44+00:00",
+      "id": "da980fa74e5e8c47"
     }
   ]
 }
