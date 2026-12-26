@@ -1925,7 +1925,126 @@
     "7316543b5099b719": "2026-12-25T19:46:37.087291+00:00",
     "b2574d0afbdadff0": "2026-12-25T19:46:37.087291+00:00",
     "c65c5b8006017494": "2026-12-25T19:46:37.087291+00:00",
-    "221149c0182eeea4": "2026-12-25T19:46:37.087291+00:00"
+    "221149c0182eeea4": "2026-12-25T19:46:37.087291+00:00",
+    "880563304e95ceb7": "2026-12-26T08:34:30.771285+00:00",
+    "b91f49edc0c71e19": "2026-12-26T08:34:30.771285+00:00",
+    "bb8724e3d48a92a5": "2026-12-26T08:34:30.771285+00:00",
+    "9d46c43d14ed2b7f": "2026-12-26T08:34:30.771285+00:00",
+    "227cc407c5cf5679": "2026-12-26T08:34:30.771285+00:00",
+    "0b137f5d49ddc032": "2026-12-26T08:34:30.771285+00:00",
+    "1bc17ce2c6fd7e46": "2026-12-26T08:34:30.771285+00:00",
+    "dcd2fe16d7d4423e": "2026-12-26T08:34:30.771285+00:00",
+    "6f5c3c03d562b172": "2026-12-26T08:34:30.771285+00:00",
+    "2d5ef61c67e2d256": "2026-12-26T08:34:30.771285+00:00",
+    "e50431bc10497cb3": "2026-12-26T08:34:30.771285+00:00",
+    "c7943dbf42932c7f": "2026-12-26T08:34:30.771285+00:00",
+    "25d15f999aef2e40": "2026-12-26T08:34:30.771285+00:00",
+    "734f75cd4110a4c4": "2026-12-26T08:34:30.771285+00:00",
+    "3ee899ff7980713f": "2026-12-26T08:34:30.771285+00:00",
+    "11a679e2b003ec7b": "2026-12-26T08:34:30.771285+00:00",
+    "8ab893a65dfdc43e": "2026-12-26T08:34:30.771285+00:00",
+    "a5fd30e5d85b44f9": "2026-12-26T08:34:30.771285+00:00",
+    "ca63f45af2564a60": "2026-12-26T08:34:30.771285+00:00",
+    "bb2ec947b54ae568": "2026-12-26T08:34:30.771285+00:00",
+    "d11295b63d387b49": "2026-12-26T08:34:30.771285+00:00",
+    "49614292ac633b94": "2026-12-26T08:34:30.771285+00:00",
+    "360630aa3fa04e32": "2026-12-26T08:34:30.771285+00:00",
+    "57ed0b1479c6905f": "2026-12-26T08:34:30.771285+00:00",
+    "f1a7edf4dbb80fc8": "2026-12-26T08:34:30.771285+00:00",
+    "baed778d3c985990": "2026-12-26T08:34:30.771285+00:00",
+    "4d5cd991d4a973a8": "2026-12-26T08:34:30.771285+00:00",
+    "11bbdd8650c177e5": "2026-12-26T08:34:30.771285+00:00",
+    "eda26581b371e58c": "2026-12-26T08:34:30.771285+00:00",
+    "44836c5d0bfb9c62": "2026-12-26T08:34:30.771285+00:00"
   },
-  "yesterday_items": []
+  "yesterday_items": [
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Bangladesh's apparel edge under pressure - The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZktwa0huVWFXeTNjaUtQMWxRdklGUFlfbkt6Rk41MzZmU2RtZ0R0bTNrZ3V5ZlZWZUs3UlQzdDFmVWRnN29fVGd3ZnlJZkh5TWxBaHAwR0NhZlpXUkVneGhLMGlSZ3NoeFcxbE1LaUtOQWdSNlJzc1ZFczB1NERuVXkxXzlLdHpxZnBZ?oc=5",
+      "pub": "2026-12-26T02:13:18+00:00",
+      "id": "d11295b63d387b49"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Number of green apparel factories now stands at 229 - New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mOUlyNW5FNnJXTGNvTzl6WnBTeHVRd3NyR0p2cmNEeHhnNXFhdm5iMzFGc0xsVFlFRnlCLXNYV0V5Y2RVUm9xRTBLY1p3bWNlVzRFM1B2ZmJwNWVsaVZBLWNpb2VsZ080MHJOTzNuUGEwNUE?oc=5",
+      "pub": "2026-12-25T12:11:04+00:00",
+      "id": "49614292ac633b94"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "Bangladesh's apparel edge under pressure - The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZktwa0huVWFXeTNjaUtQMWxRdklGUFlfbkt6Rk41MzZmU2RtZ0R0bTNrZ3V5ZlZWZUs3UlQzdDFmVWRnN29fVGd3ZnlJZkh5TWxBaHAwR0NhZlpXUkVneGhLMGlSZ3NoeFcxbE1LaUtOQWdSNlJzc1ZFczB1NERuVXkxXzlLdHpxZnBZ?oc=5",
+      "pub": "2026-12-26T02:13:18+00:00",
+      "id": "d11295b63d387b49"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "Bangladesh apparel exporters seek green financing, policy reforms - Fibre2Fashion",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTThyYVhSTG1FdnVhNkxsd3pxN2hfazRONzAzQW1vRk1DUVdURmNoRHdCZWNJY3hrLUtPZHFZZVlJNlNLVDQyZTVJRkIzTXdmYVhWck96UldqdUo5OVJTOGNJVzhTRk94bWtnVTZZcmJOVmVNYm9GVGtDVE0yYkhDRUctbzN0b1YybVllMHdvUHNpRUh5WDh5UXB1UGZITUJrUDZNd3U2bTVsMkp5dEJmNEpndzVFNWtGVFJSbzN0NFB4emdray1MRnlwV1QxN0Jk?oc=5",
+      "pub": "2026-12-26T04:02:29+00:00",
+      "id": "360630aa3fa04e32"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "Bangladesh’s apparel exports can grow in 2027 - Textile Today",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY1RBMk5KcTdPcVA5eTZKSGp3ZDdsWll4R2NhRk1GNC1MZk1oeDJwN3QtV0R2Sm9hMXJBdVotWjczSUZvakVmRG96SWJnNXpueVAwbVRwY1NIenJBXzk0b3l5Z0NwbHh1dmtWSmZFdFNaU2Q3ME5lYmMyZWZsdWx4b01n?oc=5",
+      "pub": "2026-12-26T04:33:06+00:00",
+      "id": "57ed0b1479c6905f"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "RMG must evolve beyond cheap labour - New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxbUdoeS1ETnVuSEtxQ3Noam5CNnZTZjVsdDZMVjMzZERfODBUV3BDNDNCeFgycXotY1BBQ1R3N2h4aE1lUUQ3RFI0cXg4ZFBCYlVfa0NvZW5mbDFOeFZLcDZMSXprWXNoZ1NoYg?oc=5",
+      "pub": "2026-12-26T02:14:20+00:00",
+      "id": "f1a7edf4dbb80fc8"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "Global denim makers see Bangladesh’s competitiveness - New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxRGdzaW9JSTZLOVR6RnpFQVhwMzFYbFdyTHRObDI3Z18xZl8tdUJ4ak5zT2hzVGpWZ0JfaVZqcG1MM3g0eEk3RGkteGZGOVNpbENWc3pJeTdncnVkM0g1ellTWS15VVhnVlFLWHJkTk1vUQ?oc=5",
+      "pub": "2026-12-25T11:41:38+00:00",
+      "id": "baed778d3c985990"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "অস্থিরতায় পোশাক রপ্তানিতে ধাক্কা, স্থবির বিনিয়োগ - জাতীয় অর্থনীতি",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOME4yY09qVHhRa1pPb1lMeVlJQ0NHLU13TmFzUGNBLUYyMUhSQks4RWVseFllVV9mSHIwUHNrOTlpbmR4Rzd4Sm9GOEstdERINjR0OUZScnNxZF9sZ3gwM0VqREIzLVVkYXVTQ3dmbzNSOTg4ZjVxSkgtamo3Ym45TEpNdUcyeUdJVW13SjB4MUtTS0VuUFgw?oc=5",
+      "pub": "2026-12-25T19:30:28+00:00",
+      "id": "4d5cd991d4a973a8"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "সাধারণ নয়, ফ্যান্সি পোশাকেই কেন বাংলাদেশের ভবিষ্যৎ? অটোমেশন ও মার্কিন তুলার বাস্তবতা - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xT19JOUJqcGxsRGRZSDlNaTYxVENUNkkzbDZhMzZBWWRXSk1GdmVlblZGa29YYnpfdng1YkFoQmo2Yk9ic2NoNVFQYjBwaUZBbk9wT1pRc1ZUS3FSVUlnTG1iWjhVcms?oc=5",
+      "pub": "2026-12-25T21:17:10+00:00",
+      "id": "11bbdd8650c177e5"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "সাইবার হামলা নিয়ে উদ্বেগ: সপ্তাহজুড়ে পতনে শেয়ারবাজার - Jagonews24",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92bktvbFN1QUlnUVhEY21CQ001My1VNDFEQ0RnbWhVQ21weWNDX1hENEtrWVcwVnBvVXg1XzAwcXFlOF9jWVBtU1RNNE9RNzZ2TVVpVEhveHdueGc?oc=5",
+      "pub": "2026-12-25T17:29:00+00:00",
+      "id": "eda26581b371e58c"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ইউরোপ প্রথম ক্রিসমাস উপলক্ষে ব্যবসা প্রতিষ্ঠানগুলোকে অবিক্রিত পণ্য ধ্বংস করা থেকে নিষিদ্ধ করেছে। - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWExueV9JYzg3ZUg3cWhQVldBM3hmcFBoY3dScXVNTUpvWVMyQzNQMTVsR3kxV0tNMVdXanYtaWJrbTVKbGNLUlZRMGZEUjVMdEd6UC1zSXFnRWxyblRhcVY1eno0aHFrb3ZPSnFQM21ralBfNzQyNUFaWlJ6Q2tZRmVFcFk1dGtJaERseHFQY0F2c056OEJF?oc=5",
+      "pub": "2026-12-25T10:28:50+00:00",
+      "id": "44836c5d0bfb9c62"
+    }
+  ]
 }
