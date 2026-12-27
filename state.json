@@ -1,42 +1,5 @@
 {
   "seen": {
-    "df3c7b72dc5c6f84": "2026-11-27T10:38:05.294912+00:00",
-    "596927cfaf0371d7": "2026-11-27T10:38:05.294912+00:00",
-    "21e0b2cf5e8bc8b0": "2026-11-27T10:38:05.294912+00:00",
-    "6afa7b0de0fe5130": "2026-11-27T10:38:05.294912+00:00",
-    "391fd4b0a7b9c433": "2026-11-27T10:38:05.294912+00:00",
-    "9b5c29badc0f0b63": "2026-11-27T10:38:05.294912+00:00",
-    "93a228a7b17247b6": "2026-11-27T10:38:05.294912+00:00",
-    "4ac40afcca391e9a": "2026-11-27T10:38:05.294912+00:00",
-    "4a5f69c74f821472": "2026-11-27T10:38:05.294912+00:00",
-    "15a207955be08f60": "2026-11-27T10:38:05.294912+00:00",
-    "e494d0ca56ccb7a1": "2026-11-27T10:38:05.294912+00:00",
-    "5f531d72bedbdf82": "2026-11-27T10:38:05.294912+00:00",
-    "e19cf40f5c16172b": "2026-11-27T10:38:05.294912+00:00",
-    "7180c3bcc2ff174d": "2026-11-27T10:38:05.294912+00:00",
-    "d0d1764d52e28bc1": "2026-11-27T10:38:05.294912+00:00",
-    "dc8efda28d166da2": "2026-11-27T10:38:05.294912+00:00",
-    "d1b02537b450b653": "2026-11-27T10:38:05.294912+00:00",
-    "4da6150fd55f9ea3": "2026-11-27T10:38:05.294912+00:00",
-    "b3d5e45706976cbc": "2026-11-27T10:38:05.294912+00:00",
-    "784b4c5c349eee75": "2026-11-27T10:38:05.294912+00:00",
-    "2300f1b017977525": "2026-11-27T10:38:05.294912+00:00",
-    "eda6852a7853c41d": "2026-11-27T10:38:05.294912+00:00",
-    "a79c595641c95035": "2026-11-27T10:38:05.294912+00:00",
-    "c7c448105ffed5b1": "2026-11-27T10:38:05.294912+00:00",
-    "96e91f70b30c4363": "2026-11-27T10:38:05.294912+00:00",
-    "f591b8e8942d03a3": "2026-11-27T10:38:05.294912+00:00",
-    "41c3b3e212bc08d3": "2026-11-27T10:38:05.294912+00:00",
-    "76e33c42a1a1b030": "2026-11-27T10:38:05.294912+00:00",
-    "c6ad81e0a4a9eadd": "2026-11-27T10:38:05.294912+00:00",
-    "4fb782965a4902ba": "2026-11-27T10:38:05.294912+00:00",
-    "6e65a842a9fb6c2c": "2026-11-27T10:38:05.294912+00:00",
-    "fcbf1591af1c2d82": "2026-11-27T10:38:05.294912+00:00",
-    "d3619c377f0e66d8": "2026-11-27T10:38:05.294912+00:00",
-    "3aa762273810cd63": "2026-11-27T10:38:05.294912+00:00",
-    "21ff3c5edacc3e2e": "2026-11-27T10:38:05.294912+00:00",
-    "f5d7205b2a03d36c": "2026-11-27T10:38:05.294912+00:00",
-    "4820f38777f4e508": "2026-11-27T10:38:05.294912+00:00",
     "d223dac9d53dbbd4": "2026-11-27T22:31:37.822966+00:00",
     "cc9fc8d28a48a42d": "2026-11-27T22:31:37.822966+00:00",
     "ed660bde0c6104ba": "2026-11-27T22:31:37.822966+00:00",
@@ -1886,7 +1849,35 @@
     "a49c352deead943f": "2026-12-27T08:43:16.340628+00:00",
     "e7bda19c438d2980": "2026-12-27T08:43:16.340628+00:00",
     "54b2d2bba764d013": "2026-12-27T08:43:16.340628+00:00",
-    "7ccbabb25a5b5951": "2026-12-27T08:43:16.340628+00:00"
+    "7ccbabb25a5b5951": "2026-12-27T08:43:16.340628+00:00",
+    "35587d96cd6b41a2": "2026-12-27T18:50:32.145231+00:00",
+    "7f7ec3ddfe3c3aac": "2026-12-27T18:50:32.145231+00:00",
+    "0bfff8c0892a0044": "2026-12-27T18:50:32.145231+00:00",
+    "259076e467c49caa": "2026-12-27T18:50:32.145231+00:00",
+    "b9a8bb23eabb1ae6": "2026-12-27T18:50:32.145231+00:00",
+    "a0373959ef6c2967": "2026-12-27T18:50:32.145231+00:00",
+    "58be8c3f8c2876f0": "2026-12-27T18:50:32.145231+00:00",
+    "15066fb39c43ba55": "2026-12-27T18:50:32.145231+00:00",
+    "0c17cd718a4d0890": "2026-12-27T18:50:32.145231+00:00",
+    "71a99b4acd0a650d": "2026-12-27T18:50:32.145231+00:00",
+    "fcab585ccab06a66": "2026-12-27T18:50:32.145231+00:00",
+    "5cb3bbd6556234bd": "2026-12-27T18:50:32.145231+00:00",
+    "ca322c3b1efdae7f": "2026-12-27T18:50:32.145231+00:00",
+    "16662723dec66dbc": "2026-12-27T18:50:32.145231+00:00",
+    "4fcae065513c6f8c": "2026-12-27T18:50:32.145231+00:00",
+    "523b0bd3abe0af13": "2026-12-27T18:50:32.145231+00:00",
+    "1e6f06f3a740a3dd": "2026-12-27T18:50:32.145231+00:00",
+    "13b21ac38b9dd169": "2026-12-27T18:50:32.145231+00:00",
+    "693c06c9d9f9b74e": "2026-12-27T18:50:32.145231+00:00",
+    "2090e730de9c6b53": "2026-12-27T18:50:32.145231+00:00",
+    "f8b69d359fb2a6d1": "2026-12-27T18:50:32.145231+00:00",
+    "54e15db8d5182b84": "2026-12-27T18:50:32.145231+00:00",
+    "f15189fe1a8cc7b2": "2026-12-27T18:50:32.145231+00:00",
+    "b3747b418bdf376b": "2026-12-27T18:50:32.145231+00:00",
+    "e04f7f837591ee38": "2026-12-27T18:50:32.145231+00:00",
+    "0ae592fc3c6d23ec": "2026-12-27T18:50:32.145231+00:00",
+    "c55142399b47bff2": "2026-12-27T18:50:32.145231+00:00",
+    "570f74cf711e7c5a": "2026-12-27T18:50:32.145231+00:00"
   },
   "yesterday_items": [
     {
@@ -1944,6 +1935,78 @@
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6VHFTVmVQT29KR0xTUWtzUXFMVWlkLUhnc3FSbENFQmltTXJPc1NIckhJVE9VTFpRUkl3OTg5UThlREdxelJERUtLQWZNX24tcGpzX2lpQmtYcDhQT29xeXpxMXl2d3V3eVBOZXpCR3VVX3Y2cXpMajUydw?oc=5",
       "pub": "2026-12-26T10:13:00+00:00",
       "id": "7ccbabb25a5b5951"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: DPP textiles",
+      "title": "Restore public access to parks, playgrounds - The Daily Star",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZTF1UDRxQVpOTlZGaEE1c2tWakdCUkpFRG5JSmlEVHFBMGlxMVpOOG5KakpxYzlGdXdjcHNMb1gwOUNsdXE4NGt1VXZ5b0NJdkRTQVBPNWtoU0RzNC1xQmstdVBlcGIyRGNFdkRVT011YWhRaGFjNmVxTjdmQU5yN3ZCWk12VmFyMGw3bEtpWEFMNF9nZVJQaVgxOGZnM3RS?oc=5",
+      "pub": "2026-12-27T04:00:22+00:00",
+      "id": "2090e730de9c6b53"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "RMG workers demand higher basic pay under new wage structure - New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcjQ4Z0EtbVpaWHo5Nlp1eHRieTlobFc1ckxQN3Q4VW9EZmtpLUJXdnphV2hVdlYxYUUxamxiMEVsdlB4QTY2TkJ1MzBULVh5RGhZazFneHlPYWs0eUxUYlJfRXlJV3ZLQ0gtSlB5b204cHNXN3hNbWtkS1NaOFdGR3phaVlNNzFxanl6bjRnSUg4X1poWUlrMDlYa24?oc=5",
+      "pub": "2026-12-27T13:00:31+00:00",
+      "id": "f8b69d359fb2a6d1"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: BGMEA/BKMEA EU",
+      "title": "RSC recognizes 38 more garment factories for workplace safety compliance - Textile Today",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRlZDcDVJd1dBYkVBVmttLUpvXzNQcmM2c3F1WEdRRE15MTFwVnNrX1V4bVJjQkF4R29pTi1sbFl3UVk4MW51djBGSnFfeVlINlQwdFlYNjR4Q3VXNmdXZGJBWGpkcmRySzVsbF9UT2VJNy1wbFZza2R5V2lIME5pQ1Z3d1RDUmhKa3RUdkhrdmJQZjY2WkhGTmJoazlQUEpmNW84S1BINA?oc=5",
+      "pub": "2026-12-27T12:59:02+00:00",
+      "id": "54e15db8d5182b84"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: BGMEA/BKMEA EU",
+      "title": "Laila Group launches inaugural sustainability reports for two factories - Textile Today",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd0JoQTN1THFhZUFiSVR1N3VvcktLcnVJUS1aWmtZTV9qb1lsTGRMMVRGbTNrblYxOGIyTjJ3M1NkTlVydzBCU0VuYUJnczhIRGhLOW9qSnE2d19yMmdzekNSRWtpbEowX2xKUnZmdE5vdGpQR0gxRkRlWjFzREYtTTFCN1dOWV9ISGlPUXRlVHMwN05fMTBSQWxiYTJGNll1cFoxcTV3?oc=5",
+      "pub": "2026-12-27T13:13:32+00:00",
+      "id": "f15189fe1a8cc7b2"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "শান্ত-মারিয়াম বিশ্ববিদ্যালয়ে দক্ষ জনবল ও কর্মসংস্থান সৃষ্টিতে এমপ্লয়ার্স মিটিং অনুষ্ঠিত - প্রথম আলো",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fZFRpLVFhVTlBT0E3Mmg1WDlTMUlPSTk3X1VpZDFWMkJlcHN3STAzRHE4YkQxUWhRb3hubzdaNnlWWG01N0hCb1V5bWNoQzBFT1hfd3hldlpoRHNsUzViUElma0_SAXJBVV95cUxPSnVkZzNjdGlBUHhZZzJlZlktdkFSNWpFWS1waWFoN1MtZEo2U3oyTHItV0pPQ0FDNTR1UjAtcExnR19XcHF6eDNpNVRtcVI0c21UUXo2MXU5VC16ZUpxYllqN2gxN3hGSmZvdWFxcVZNd0E?oc=5",
+      "pub": "2026-12-27T13:35:16+00:00",
+      "id": "b3747b418bdf376b"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "চট্টগ্রাম বন্দরের ইয়ার্ডে কনটেইনার দ্রুত ডেলিভারি নিতে চেম্বার সভাপতির আহ্বান | বাণিজ্য | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHSGY5eDNOMzV3MXJaQW5hN0lJanFPUm0zcVF4aHlfby1NLUlON2NTeVBaR0NKRkdtN29yZS1saS1kTGVTWkUwMF9qYUxnLXZ3SExCS3B3?oc=5",
+      "pub": "2026-12-27T11:16:00+00:00",
+      "id": "e04f7f837591ee38"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "চট্টগ্রাম বন্দরে কনটেইনার জট, আমদানি ব্যয় বাড়ার আশঙ্কা - বিজনেস জার্নাল",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNTDBqeHY0a1p5SmFKdk9Cakd6MGVBZm5WdTY5VnpNclNfNndFdVVMQm1tVWNocmVoYkdEOGIwc3cxN0pPa1dJVjJGY1RJU1h2bmJYZzY5SW1QSDdWY2FVUVFKVGNNNDZacjJvaEpzNVRHQU50dTlTclZheTV5MmVuNVhvbEtWN1ViczlJdDlxUGd5Z19JMEh2enpsV19HaEtjOFhTeHkzUi1JQ2JIUmpCYm5pOWxzY2lXbXM5NVNpb0dJVHBLLUlZbE1qMm93NGxZWVVQeVVyelhXcVFBWXBLblhZa0JSUWdyb3BoNjN6ejhGU2ZFZDEzQlBxTGx6RFpPU2dhWXhEYTYxcnlObTVXcXg3UkltejIydXB4R3RMQzF2LWRVXzJER1piQlZlVFQwdmc2QlVLUnNUWDBTYXczZ3h1UnR2ZlRoaXA2WFBaTnU?oc=5",
+      "pub": "2026-12-27T14:25:00+00:00",
+      "id": "0ae592fc3c6d23ec"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "বন্দরের ৮৫ শতাংশ জায়গাজুড়ে কনটেইনার, নতুন বছরে বাড়তি মাশুলের শঙ্কা - dhakapost.com",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QemVIVUJnVnN1eWQwZk5DMzFLVVZOOHk5SUxIYS1yc1BTYUpqbmZkTU5rWUhURUNzUnpvZnI4WFV6NkNzM1JRb004RERISVN4NXc?oc=5",
+      "pub": "2026-12-27T08:44:45+00:00",
+      "id": "c55142399b47bff2"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "বিইউএফটিতে নবম আইইওএম বাংলাদেশ আন্তর্জাতিক সম্মেলন - প্রথম আলো",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEeW5idzFhdWhrQjc5ZlFVVVUzbm12a1V2Qm00dFVjTGF2cng4dG1DQjVVd2FJRnA2cWcxLVlnekw2LTB3NmNXVVo0YmdVOEZENWZKcjlWVmdyZm0xejQ1M2ZDVDjSAXJBVV95cUxNbkpRZlVmUVhzdVdiZmpuRVVIV3hlVlF3Zzh3OFl4UkR0MnRtcUxmSGtGVThVc0szWWFKSXVybnZTOGpKZ0VYOUJfZGQ5WkZwbTgyU3pBc2tSMFBnR0o3Q2NzNk04UmtRTlNXM2VtNHBMelE?oc=5",
+      "pub": "2026-12-27T13:30:40+00:00",
+      "id": "570f74cf711e7c5a"
     }
   ]
 }
