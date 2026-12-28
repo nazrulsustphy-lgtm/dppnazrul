@@ -1836,7 +1836,81 @@
     "e04f7f837591ee38": "2026-12-27T18:50:32.145231+00:00",
     "0ae592fc3c6d23ec": "2026-12-27T18:50:32.145231+00:00",
     "c55142399b47bff2": "2026-12-27T18:50:32.145231+00:00",
-    "570f74cf711e7c5a": "2026-12-27T18:50:32.145231+00:00"
+    "570f74cf711e7c5a": "2026-12-27T18:50:32.145231+00:00",
+    "487dc0c462ea938c": "2026-12-28T09:42:17.786184+00:00",
+    "a35a105bf6054c65": "2026-12-28T09:42:17.786184+00:00",
+    "7f2e316f3964af71": "2026-12-28T09:42:17.786184+00:00",
+    "e6b8a289f6863176": "2026-12-28T09:42:17.786184+00:00",
+    "85ebb205c36dbb72": "2026-12-28T09:42:17.786184+00:00",
+    "e6ea9b2e74ff55d0": "2026-12-28T09:42:17.786184+00:00",
+    "b1c7bccdf75c8946": "2026-12-28T09:42:17.786184+00:00",
+    "4a33cda59af8e00c": "2026-12-28T09:42:17.786184+00:00",
+    "7e8bd2f9af2e2786": "2026-12-28T09:42:17.786184+00:00",
+    "305e33a7976c86e6": "2026-12-28T09:42:17.786184+00:00",
+    "0374998ceef3ac75": "2026-12-28T09:42:17.786184+00:00",
+    "170572c61ec34dd0": "2026-12-28T09:42:17.786184+00:00",
+    "57be927c94d6e6c9": "2026-12-28T09:42:17.786184+00:00",
+    "a152f1c53f9b412c": "2026-12-28T09:42:17.786184+00:00",
+    "f36966f6210ed253": "2026-12-28T09:42:17.786184+00:00",
+    "84ff817e665457f8": "2026-12-28T09:42:17.786184+00:00",
+    "1309fd575383f126": "2026-12-28T09:42:17.786184+00:00",
+    "20abd978154e8288": "2026-12-28T09:42:17.786184+00:00",
+    "2e7a12935dcd7476": "2026-12-28T09:42:17.786184+00:00",
+    "c9874bb7dea77e68": "2026-12-28T09:42:17.786184+00:00",
+    "256ef1c67702feea": "2026-12-28T09:42:17.786184+00:00",
+    "ff395e3b5430d357": "2026-12-28T09:42:17.786184+00:00",
+    "c353de867b31b0d7": "2026-12-28T09:42:17.786184+00:00",
+    "92d3ffa1c1c78a2d": "2026-12-28T09:42:17.786184+00:00",
+    "13b2987f410699da": "2026-12-28T09:42:17.786184+00:00"
   },
-  "yesterday_items": []
+  "yesterday_items": [
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "RMG unit reopening, payment demanded - New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTExoYklhMDFZb2FSMzRRa2hkQ1NYZWlvRFZWdXl6VXZra0ZFSFVmTVlnTnJWM1Vjb2V6Q05pNDh2UTY3aTVPS3FaSzM2bkoxZjh2MkwxU29UcjczdDBDNUNmOWtGd2lpeU5DU2gwd1VYd1FUX1lWVTRUWlF5ZkJmTHI0dHA5ZFN6NnhtMjVwalVFUQ?oc=5",
+      "pub": "2026-12-27T13:43:35+00:00",
+      "id": "256ef1c67702feea"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh apparel EU export",
+      "title": "| India overtakes Turkiye as UK's third-largest apparel supplier - Fibre2Fashion",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTlhZSUNjX2xXUElXU3FmMFVqcWRmNUNtejRIckg5QkR2YnBXSmZ4dUJHZlc2Nnl6RzI2MjdIdTg3YVFFUkxwX0lsT3JHQkNSdGRKV25fcXpNVlpMLU5ZaXVRYzVCQXJ1amJUMW5OQzVuRlN3bWZtMWFxOGZqRk9HMnp6SURTakxLWlZZaHB4NlJCeVBkNXFNaFVCZG9SLVktLWdWUm05TUdBV2pMd3ZTZUZmVFdSTXN3ZnoyTGg5azVVS1VLOEVFdkhJS1p1bzRuaGhOOEJhTVh0SmEwNk5DLWMzcmp4ZERhUUYteg?oc=5",
+      "pub": "2026-12-28T03:17:49+00:00",
+      "id": "ff395e3b5430d357"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "ভারত-ইইউ চুক্তিতে দক্ষিণ এশিয়ার পোশাক রপ্তানিতে চাপ - Eimattro",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ybV9qOHFrOHlvQ3hUQWlSX2plc0dyMjRweWxlNjRxQ1RwY0dyNkdRWTREelhQN1ZBaVlobVRjWkxwcURIUWZxd21INmxQRWpoXzhBbDRZMVc3bjBFX0pTV3h3?oc=5",
+      "pub": "2026-12-28T01:39:32+00:00",
+      "id": "c353de867b31b0d7"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ভারত-ইইউ চুক্তিতে দক্ষিণ এশিয়ার পোশাক রপ্তানিতে চাপ - Eimattro",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ybV9qOHFrOHlvQ3hUQWlSX2plc0dyMjRweWxlNjRxQ1RwY0dyNkdRWTREelhQN1ZBaVlobVRjWkxwcURIUWZxd21INmxQRWpoXzhBbDRZMVc3bjBFX0pTV3h3?oc=5",
+      "pub": "2026-12-28T01:39:32+00:00",
+      "id": "c353de867b31b0d7"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "চাপে কেটেছে পোশাক খাতের বছর - Jugantor",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4TnZtcXU1Tk11ZFBwb1FidmpzTWJIMVZEVHRtR2J0bnl4NHpoeTczVXdEYTItV2lBMi1sLW9PRk9Kb1FmRGJubS1kS0xBRFdwcjR6QVAzYw?oc=5",
+      "pub": "2026-12-27T18:00:00+00:00",
+      "id": "92d3ffa1c1c78a2d"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "বিজিএমইএ বিশ্ববিদ্যালয়ে ক্যারিয়ার বিষয়ক সম্মাননা অনুষ্ঠান - দৈনিক আজাদী",
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNN0VxamtmVjY4Q2RHV3ZSM2llc3pfZTVra2l2Y1d0QjZjMmJWSVI5UFl0X0o3dGcxdE5Tb2tiWDNJN1RXTHpWYlBGUnFBY1NFc1JaUU91ckt3dDc0Q3lBdkkxM2ROckpzTEJicjNRNUZ1MEF2aUlpa0wxSVRiaUNCNElvT0NuWmhZZE1UQnh6ZnliMU1kd3NMcGRiRF9NTWVYUUtKcGR3ZlV5bEg2R1BzemdlZG95dlNXWHl0bF9IZjFUWU1OOXBNdEx5S21zeUxEYVdjNmdFS0trT3hkSGFUWlJIcW1XaGNBTTVaYjJGWmtaOWlqamVGY3dhdnFsOVhvNllVWDBiYmJmNFdXNC1UeUxQNndkR0RhcVVEbThYaGM5Qm9BYUVWanplTFhCbHN2eWdWSVpfZzByVzJJMzAw?oc=5",
+      "pub": "2026-12-28T04:27:00+00:00",
+      "id": "13b2987f410699da"
+    }
+  ]
 }
