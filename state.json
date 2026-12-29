@@ -1,34 +1,5 @@
 {
   "seen": {
-    "4999b2e671efde79": "2026-11-29T09:58:27.431786+00:00",
-    "898d61b2010e835d": "2026-11-29T09:58:27.431786+00:00",
-    "1067e1540324e563": "2026-11-29T09:58:27.431786+00:00",
-    "979c9e66c23c716d": "2026-11-29T09:58:27.431786+00:00",
-    "79d6eeb7feb3ee0b": "2026-11-29T09:58:27.431786+00:00",
-    "0f265253b2f8a3bb": "2026-11-29T09:58:27.431786+00:00",
-    "1b647134661f061d": "2026-11-29T09:58:27.431786+00:00",
-    "0983f1c2a3932680": "2026-11-29T09:58:27.431786+00:00",
-    "84ecc73aa614aa89": "2026-11-29T09:58:27.431786+00:00",
-    "fcd1fc4b144afdb6": "2026-11-29T09:58:27.431786+00:00",
-    "4fc3a59138c661f9": "2026-11-29T09:58:27.431786+00:00",
-    "80a71ff6b9219778": "2026-11-29T09:58:27.431786+00:00",
-    "e7722c7b97e41506": "2026-11-29T09:58:27.431786+00:00",
-    "3b3874509917eddd": "2026-11-29T09:58:27.431786+00:00",
-    "03726296ba7bc749": "2026-11-29T09:58:27.431786+00:00",
-    "6eae51ece370b516": "2026-11-29T09:58:27.431786+00:00",
-    "70f169549664d5ff": "2026-11-29T09:58:27.431786+00:00",
-    "747d658990670510": "2026-11-29T09:58:27.431786+00:00",
-    "ce25667cb7edba5d": "2026-11-29T09:58:27.431786+00:00",
-    "d080ff94a00e7064": "2026-11-29T09:58:27.431786+00:00",
-    "3cab78976f16189d": "2026-11-29T09:58:27.431786+00:00",
-    "2229a3e72612fcf8": "2026-11-29T09:58:27.431786+00:00",
-    "4695490472081e75": "2026-11-29T09:58:27.431786+00:00",
-    "00cb131157360c75": "2026-11-29T09:58:27.431786+00:00",
-    "1511e093a082fb1a": "2026-11-29T09:58:27.431786+00:00",
-    "20e9e8e0d6fcf740": "2026-11-29T09:58:27.431786+00:00",
-    "ecc7c66cfde84578": "2026-11-29T09:58:27.431786+00:00",
-    "a779bf61f8b71deb": "2026-11-29T09:58:27.431786+00:00",
-    "2eb47328e1293238": "2026-11-29T09:58:27.431786+00:00",
     "d2ab92d54ea27c8d": "2026-11-29T21:36:14.336651+00:00",
     "aa42097eb0eb8259": "2026-11-29T21:36:14.336651+00:00",
     "946afefb6ebabec3": "2026-11-29T21:36:14.336651+00:00",
@@ -1840,7 +1811,42 @@
     "3dc91870b3e8cb14": "2026-12-29T09:26:18.387551+00:00",
     "f7c01000e732ea27": "2026-12-29T09:26:18.387551+00:00",
     "af5b4de23f057aee": "2026-12-29T09:26:18.387551+00:00",
-    "9566603d0138ef9b": "2026-12-29T09:26:18.387551+00:00"
+    "9566603d0138ef9b": "2026-12-29T09:26:18.387551+00:00",
+    "91bd81630a73165f": "2026-12-29T21:10:19.846479+00:00",
+    "f80c8347bdd63889": "2026-12-29T21:10:19.846479+00:00",
+    "e23426de59035aad": "2026-12-29T21:10:19.846479+00:00",
+    "a6c31a60a45a13b5": "2026-12-29T21:10:19.846479+00:00",
+    "7d80d3a94070acea": "2026-12-29T21:10:19.846479+00:00",
+    "725c9db317796f49": "2026-12-29T21:10:19.846479+00:00",
+    "f282c85003fc5eb0": "2026-12-29T21:10:19.846479+00:00",
+    "2f015aefd3aab3e3": "2026-12-29T21:10:19.846479+00:00",
+    "fe5d34518182c910": "2026-12-29T21:10:19.846479+00:00",
+    "47b3e8d8d33e40a3": "2026-12-29T21:10:19.846479+00:00",
+    "2690e21b7ce9496f": "2026-12-29T21:10:19.846479+00:00",
+    "8a4df28cc797d950": "2026-12-29T21:10:19.846479+00:00",
+    "18b2f6ba3fd5818a": "2026-12-29T21:10:19.846479+00:00",
+    "6aa7eb65de5e3480": "2026-12-29T21:10:19.846479+00:00",
+    "ce1e324e0bef422d": "2026-12-29T21:10:19.846479+00:00",
+    "2fa092610f567b91": "2026-12-29T21:10:19.846479+00:00",
+    "3242130250f80423": "2026-12-29T21:10:19.846479+00:00",
+    "2152046ddb29d12c": "2026-12-29T21:10:19.846479+00:00",
+    "61f66aa4f5a3fc5d": "2026-12-29T21:10:19.846479+00:00",
+    "761d2d972ebe1ab7": "2026-12-29T21:10:19.846479+00:00",
+    "e462ce54dadec5e8": "2026-12-29T21:10:19.846479+00:00",
+    "65b7992f56909573": "2026-12-29T21:10:19.846479+00:00",
+    "32ac5af7d265db56": "2026-12-29T21:10:19.846479+00:00",
+    "7903d0f109a66bdf": "2026-12-29T21:10:19.846479+00:00",
+    "81e4aff8408bd74f": "2026-12-29T21:10:19.846479+00:00",
+    "34680f4cca6a4881": "2026-12-29T21:10:19.846479+00:00",
+    "fd6f508d6861cb8f": "2026-12-29T21:10:19.846479+00:00",
+    "b7151e94b9a01a89": "2026-12-29T21:10:19.846479+00:00",
+    "78cb65a4e5bab9ce": "2026-12-29T21:10:19.846479+00:00",
+    "b5301489cf8356e6": "2026-12-29T21:10:19.846479+00:00",
+    "1bbc2d559a52cc52": "2026-12-29T21:10:19.846479+00:00",
+    "33107b91374114c6": "2026-12-29T21:10:19.846479+00:00",
+    "ea2e63dd0b240378": "2026-12-29T21:10:19.846479+00:00",
+    "81e2715b4e1c26c2": "2026-12-29T21:10:19.846479+00:00",
+    "8c76832a2c750e4c": "2026-12-29T21:10:19.846479+00:00"
   },
   "yesterday_items": [
     {
@@ -1898,6 +1904,134 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oR2ZfT1BtdElxc0xkOGFhOXg1Wl8wTlBOb3M4cHpTNzE0SngxbTlpZGZhVEE5eW5ibGJmMTB1dHpNeVB2VUV2cDQxczFlS2ZSVkhBQ0dJWHZHb3M?oc=5",
       "pub": "2026-12-28T14:21:00+00:00",
       "id": "9566603d0138ef9b"
+    },
+    {
+      "section": "international",
+      "source": "GoogleNews: Ecodesign textiles",
+      "title": "Germany to Make Clothing Producers Pay for Used Textile Collection From 2027 - Oui Speak Fashion",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLTM2cE9SREE0N1Q4dGFMX2lHVVdRVjJKcHdWVmxwYmNUU0RSRmF5YTN3azdseFRtdWxJTmlrSUFrSjBKZldUdDAzd3dkazFaNUZlYWs3eGdmQTdUQTZhQUJsTm94NVhDOTl6VDlYRHdpRXVQRlpubG4xOUtfa0hkMGN3eEtsNHZBTFNTa2xMSjZ5c21nUjgxc0lpaTQ?oc=5",
+      "pub": "2026-12-29T18:27:29+00:00",
+      "id": "32ac5af7d265db56"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "| Bangladesh garment wage shock brings up to $554 million in costs - Fibre2Fashion",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN3lIbE5Wa1JvQjdkZXdWX05aTlZMUUhIenR4TTlFM043UktBamY5MENlR1JzX0xldFQ0N2hyMEQwSVRNZWU4Ny1TdDBVcUhpMGFTR0hnMUVWLWpzSENOMGFmT1B5RjFmOHlzVE5yTEJ5Uk53dk44UzJmQXJJY2VTZ3dOTGJoZDJBMEl3a2F4SDZpeFNSZWRSYXJlQl9McC1tVUpPVE1FSW5NMmxZa09vTkJDVE9Fenhhb01OTDlhNUpYXzZycGNSbU4yRkdWT0tlZGRVWTVpdkpnNW12TElIZkJB?oc=5",
+      "pub": "2026-12-29T12:06:31+00:00",
+      "id": "7903d0f109a66bdf"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Govt issues final gazette on RMG wages, workers say key demands ignored - New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQTVtbmk2TVFJMjRhTlJaMTN2U0ZsRjFwVC1nblY3NmpQVW9DRDdPWURqdklxbEFpTlFrV1E4Wm1ZM3BsNUVBSGtBUlJqZF9scnpDbkU0RndYOWFFZExlYmVKOExjQ0VadXJXVzY5Rktoc1VaZTU4NnRvTFNkdTExajFSelZKUk5oVHBLZkx0cEEzeVgxUVBOeGEtakRrRFRkaWk3OU9WdTRxTGNOLWxFVVo1eUlXUQ?oc=5",
+      "pub": "2026-12-29T18:25:00+00:00",
+      "id": "81e4aff8408bd74f"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Chinese co to manufacture high-end RMG items in Mongla EPZ - New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaExJbDZUV0F1bG5vSHBUeG9zZzRfQXNEdlFmOXhneU5lajhzMERDZHZxdDdfMVB3V1dBaFpiR2dlVlFNMmZrOFJiREg3eDJxOGhldkNBVHJiT2Jsa3dTc3o0NWs1NW1xNXJkVzJxNno1OVFlR2ZabFE0MU1xSmgtd0tOWE5pUms1NkVENjZtQWMtNDNzZ2VvVTk2U1h3R1hmRjEtUkxn?oc=5",
+      "pub": "2026-12-29T17:40:40+00:00",
+      "id": "34680f4cca6a4881"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: BGMEA/BKMEA EU",
+      "title": "| Bangladesh garment wage shock brings up to $554 million in costs - Fibre2Fashion",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN3lIbE5Wa1JvQjdkZXdWX05aTlZMUUhIenR4TTlFM043UktBamY5MENlR1JzX0xldFQ0N2hyMEQwSVRNZWU4Ny1TdDBVcUhpMGFTR0hnMUVWLWpzSENOMGFmT1B5RjFmOHlzVE5yTEJ5Uk53dk44UzJmQXJJY2VTZ3dOTGJoZDJBMEl3a2F4SDZpeFNSZWRSYXJlQl9McC1tVUpPVE1FSW5NMmxZa09vTkJDVE9Fenhhb01OTDlhNUpYXzZycGNSbU4yRkdWT0tlZGRVWTVpdkpnNW12TElIZkJB?oc=5",
+      "pub": "2026-12-29T12:06:31+00:00",
+      "id": "7903d0f109a66bdf"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "মোংলা ইপিজেডে ২৫০ কোটি টাকা বিনিয়োগে পোশাক কারখানা করবে চীনা প্রতিষ্ঠান - Bangla Tribune",
+      "link": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxOZ2FYWXdxVkFWTVBDNDh1SWdBSFgwWDNHeThaX2lXVVNiUU9kTks0S1pFd0xOcjRIc3hxVGstMUgtMjRTMi1CYTdqTzRzcnU4dVlKVjZMaUVjOVVyUGxacERaRGZLTEtnSW9NaWF6Mk94MmR3bkFqcV8wNnE0X1R4OUVaT1d5MHJjRDBIV3Z5elZOU0dFQUI4RFgzenk2d1paazVIY0l4S3l3dVBFdXl1MnFPd1FCWEgydUxfS3dDSmdzaWFiMFZIUnRZbjNfSXZNY3Q4LXRnaHNoOEV1SW1wT0pDMVNaVVVBTnN4bGZPSGhIVTJ6ZFNSdU1UYkltdTVXQV9RMGphVzk1Ym1WMXBvN0o1M0hzbVZVUUJFLWx3a1RMTVFpaWxwQWpqbTN5dVZ5Q2trSmNRX1FiOGdKXzR3ZTIzMlBKYXFteElaWVZrUXlkUlpnSzBTZW5IU09yZXZWTGF5OUQtZEgyV0JZVEtZY3A0aEU1NlpRMFotQmtwZTdLV04wNjhLZ3hpSUF0WWZaN25PTHZITUhsZ0tveGhlVGYwU2xxZzNBLUtoV21la3h3U04yT0o2WnkxNURkd3lIWFlBVmIxU3ZkaWNrTWVnVEJwV1NiVTc2YXpJV1ZMdDVMZHItVUZlZmdfNERyQTUtVDU1OFNtS0dSd3A3RFRYZEJrR0tMNURzcDRKc1IwNGNTcVFMLUZvTkZ4U1hlUTJZOWs4QUdrWjc2TllUU2VlZGR2SnprOEV3djYzck9QUHF2OHpqSXhVa3dDQ1BkMWU3ajh3REVDU3JFNjJKX1NRSWVvT041ZVlZNlFxVXln0gHzBEFVX3lxTFB2YUtIR0dDNUJJaXcxMnVLSWVfSGV6Y0d0M0JIVTJnTU1Pc3hramo4UDZvbGxuaENKOEtxMTJVVDcyTzh4akxQanFQaHRfX0Y3ZGFkU2RVM21hdk83Tk5DVG44Y0p2WEVjdGtrbEcxblNCS0oxTmstTUJMR21oblJtRHVYeHd4amttbU02LWFhb2N0aVRDUzN5ODRCaTBDRVZSX3paVzEtTEh6VWprS1VRZGlpM1B3UFhxRDBQRVlxV0txMVVaeVlJRTI4bU1VdGFCc1ZEYURNVmtWT3d0TThqRTNfblJpSFlFVU9IVDRCOGFUUldPU1pjOXdWZXN2TUdQZzFvdjJLa181c3N6NXRHLTJXX2JKRVB5NkNyS0V5aERxTkpha2pidXlZel8wNVJNMVJkVlNOZlJwU1ZTM2t1MlpqWDJBT3V0dGNIaHJOUExDMEQ2REVWTzlUREMtZWJ3emZrZmxqVVp6bkpyMzZQX0JuXzE5ZmwtNkRvSEZVRmtvZzhXYkFKR1ptM3MzRE9idzkxLWhvUVVUbnBzWFktS2d0N043TVNrZ08zOU9PMjRpd1lXZjVnZEJURHZFcjN3NmpxLVRFQlpwUHR0U1NwZjJSU0JBR2pYeHVjWEJ0ck9uS0NtTVQ0SXRDcmx1LTliWlEtMFh2VkJuM2xSUy1JRVZaM1JDbklRcU54U2JMTEx5MEVmMWptRmtWWDZxZWh4bEJPbmhGc1BkNm9DZjRPLUJ0SDY4LUc3czhuWC1peWJNZHp4S1JpUFY3Mm5qbHlNM25vMlM2MDVURnFNNm1KOW1XQmNuZ0tOYWZNelBTRTE2SQ?oc=5",
+      "pub": "2026-12-29T15:11:53+00:00",
+      "id": "fd6f508d6861cb8f"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "মোংলা ইপিজেডে ২০০ কোটি টাকার বেশি বিনিয়োগে চীনা পোশাক কারখানা - Daily Bhorer Dak",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qQUpUaU56YnFOVkpXRFFoTHI0Z1EtMzJpMk44Rkt6WS1sa0p6eFJ3REtPenpjOVdhcGM0N0tjV2Z0WkRSNDRBN3RkTmVCaWRVRzBkVA?oc=5",
+      "pub": "2026-12-29T17:05:03+00:00",
+      "id": "b7151e94b9a01a89"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "মোংলা ইপিজেডে ২৫০ কোটি টাকা বিনিয়োগ করবে চীনা প্রতিষ্ঠান, কী বানাবে - প্রথম আলো",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hazlaSFdKMDA3LXF4U2oza2tWOWRxQVo2ZWdfYUd0ZHZmSXAzc3lHUE9ZMExTeDVRQUpGd3JnMVpHNFExMTBsZVNpalQ1NG1hUVJSNF9kRVZPRVFndXNDNy13MjdWZ9IBc0FVX3lxTFA3UXlEVGdRWlpzamZfNkRKbVlKV3ZSZ3dyLWdCdXdoZ2w2eDBZNW51azUwTDdBcE5uRUstQmN4eHc3TmNCdEFWY0RPODczelFNTVdMT2tubGQ0Szd3X1UxOC1EU2U4bnhYR1JJTzZyLUtPM28?oc=5",
+      "pub": "2026-12-29T13:33:14+00:00",
+      "id": "78cb65a4e5bab9ce"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "মোংলা ইপিজেডে ২০০ কোটি টাকা বিনিয়োগ করবে চীনা প্রতিষ্ঠান - Amar Barta",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yd0RKVS11MFpVV292TDdidHptQWVLVGZYN19UdzF0cmlaZk9JY25xY1dxaXhEeEdBc0NMcS1HbnMzQklZRUMyUnRodFM0Y1dQVVE?oc=5",
+      "pub": "2026-12-29T11:18:00+00:00",
+      "id": "b5301489cf8356e6"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "মোংলা ইপিজেডে ২ কোটি ডলার বিনিয়োগ করছে চীনা কোম্পানি - Amar Desh",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zeG1od1RhM3pUZzRVMk1MNnpwbTN0VzBNTy1UYmJiRnpFVXJxcVJzT1ZzeWREYzVXak1ScU1SSzV3ZDBrUXZjLWVYVnV1V0NvRy1ObjZLVVN6NXhMTWhMTU9n0gFnQVVfeXFMUDhiYzNOa082cG5vX0RwVHE3V1JqeTBHaDFWM1A3R210dHNOX0VQRlA3VUx6Qjk2LW9VaGRPQXYzWkZEa3JQaTd0Y3RsWDJvN2R6QUJrTEtqY1NWUUxnN3hxVEY4aFlrUQ?oc=5",
+      "pub": "2026-12-29T13:29:20+00:00",
+      "id": "1bbc2d559a52cc52"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "মোংলা ইপিজেডে পোশাক কারখানা করবে চীনা কোম্পানি, কর্মসংস্থান হবে ৪ হাজার মানুষের - Somoy News",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRWXppcHUxcFJfdVJrTlcwRG5pd3ZoT3hkdDdFelB3UHBhVDBnODJoeUVmTUhIdVZxNVlDaDdIRmxGTDhEVTU2MnBTVVZ1Y0JBamRhdENtb08tMVd5VTVQLVBITnA5akxqaGpmcw?oc=5",
+      "pub": "2026-12-29T16:10:00+00:00",
+      "id": "33107b91374114c6"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "মোংলা ইপিজেডে ২০০ কোটি টাকা বিনিয়োগ করবে চীনা প্রতিষ্ঠান - Ekattor Television",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5lNkt4S3lOSHBSZWNHMzIyZXVhbUlJeDlDVElUU0JzN3M4SGdCamFyZkFYMVFaTDhyckZRRlBDM1RlYU5J?oc=5",
+      "pub": "2026-12-29T13:44:51+00:00",
+      "id": "ea2e63dd0b240378"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "মোংলা ইপিজেডে ২৫০ কোটি টাকা বিনিয়োগ করবে চীনা প্রতিষ্ঠান, কী বানাবে - প্রথম আলো",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hazlaSFdKMDA3LXF4U2oza2tWOWRxQVo2ZWdfYUd0ZHZmSXAzc3lHUE9ZMExTeDVRQUpGd3JnMVpHNFExMTBsZVNpalQ1NG1hUVJSNF9kRVZPRVFndXNDNy13MjdWZ9IBc0FVX3lxTFA3UXlEVGdRWlpzamZfNkRKbVlKV3ZSZ3dyLWdCdXdoZ2w2eDBZNW51azUwTDdBcE5uRUstQmN4eHc3TmNCdEFWY0RPODczelFNTVdMT2tubGQ0Szd3X1UxOC1EU2U4bnhYR1JJTzZyLUtPM28?oc=5",
+      "pub": "2026-12-29T13:33:14+00:00",
+      "id": "78cb65a4e5bab9ce"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "মোংলা ইপিজেডে ২০০ কোটি টাকা বিনিয়োগ করবে চীনা প্রতিষ্ঠান - Amar Barta",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yd0RKVS11MFpVV292TDdidHptQWVLVGZYN19UdzF0cmlaZk9JY25xY1dxaXhEeEdBc0NMcS1HbnMzQklZRUMyUnRodFM0Y1dQVVE?oc=5",
+      "pub": "2026-12-29T11:18:00+00:00",
+      "id": "b5301489cf8356e6"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "মোংলায় ২০০ কোটি টাকা বিনিয়োগ করবে চীনা প্রতিষ্ঠান - News Bangla 24",
+      "link": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxNMlpORm9PNjZDbXZfaFV0WkR1Q1hhVnlkaVFBS050blo1VWdhNU02SHlEbVVzRHFkNklvODYwUTJxaVJXTnNvS2JTOXRHZS1pVE53TFhwREY2MzZ6ODhyR2pIRGVDV1lIV0NHRU9jWl9XNkRWQ0pySkl6RDItdTZlMXRINldTWml2ZWRhYmtMQno2R0JQSFhJNm9qeENqQlRJbkFRZ2ZEVlFnWDhuQjU4OHpFSkV6SktjR0dNbUxDQmVHRUxneEk0dVY2RTJSSVN1eGhTNEh3LWhjdjg0VzVaemxtVER6aEdkajhGeEpkbjVpRFg1MkpmVDJRaFJ3LThCeHNzNERIMjk3bmN1RFAwMHd0WEJ4T0ZBcWp4eXVtZ01aRG4xOGp4WWxjVVRDVkhvVWFGaU9rdW8ySGRhTi10Y2FOdzVLS1FsNFdXZWw5UDJRQ21xUjhyV2tURnZiVldIcmp1YktXQW0xbEhDSlBxQTJreF9QYjRXQVY0NmNrVXY3NHpUWFZZLVpBdGdVNzlYSGJfblRDOGNqdWpQUV9uMGltd3VvUndNOHNfbXRnNUxhQ2lfQ0hUYXdCUl8tQXhZTTRha3YxZWVWSG11amhYcEVIX2RwQmtkSTlZZUdmX01LOHdhUGlQeTliT2NTYWdwVGRydklOMXdWRFBSeWsyMWNXN2V6bzgzYWRHOUszSEhLR1VfN0FaZndHODBxNHFDc3A1OFBLOVlYempmRFlmeVFPdWVWdHE4Xzg4OHdjNlZmenF5cTJLd0huc05Ibi1qR3dTUHhaU0k?oc=5",
+      "pub": "2026-12-29T11:45:00+00:00",
+      "id": "81e2715b4e1c26c2"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "আমিনুজ্জামান ভূঁইয়া আর নেই - Banglanews24",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zRWVOeWdnSXRzZEZ0TUhlcXd2VmprZDdfSEZ4OURBeS10OVd5SmlMZnNJUkgtc0wwUVhIWVd4N2dSZW1tN2FUaG5ZRklwYzNrNndXSHV0V0MtazFhdGpNdnRfaE1ETmMweHZQeGNiT3JOUU5RWkdBbg?oc=5",
+      "pub": "2026-12-29T16:25:43+00:00",
+      "id": "8c76832a2c750e4c"
     }
   ]
 }
