@@ -1802,7 +1802,73 @@
     "322e48f2cc6d22cc": "2026-12-31T20:54:13.998574+00:00",
     "46fbda90ebd5fbd9": "2026-12-31T20:54:13.998574+00:00",
     "04f3cbbe3d89a212": "2026-12-31T20:54:13.998574+00:00",
-    "551ea2963efe967c": "2026-12-31T20:54:13.998574+00:00"
+    "551ea2963efe967c": "2026-12-31T20:54:13.998574+00:00",
+    "1565ed02f3d562c1": "2027-01-01T09:40:23.304884+00:00",
+    "42322420ef180bbd": "2027-01-01T09:40:23.304884+00:00",
+    "7cba9f256298109d": "2027-01-01T09:40:23.304884+00:00",
+    "109b0c94f86ff431": "2027-01-01T09:40:23.304884+00:00",
+    "b93da2fe1fc10426": "2027-01-01T09:40:23.304884+00:00",
+    "181d64b10c6ae18e": "2027-01-01T09:40:23.304884+00:00",
+    "00fd6b4b2ea88d78": "2027-01-01T09:40:23.304884+00:00",
+    "f808c49f2fa1989d": "2027-01-01T09:40:23.304884+00:00",
+    "12e8d81974c3e8a4": "2027-01-01T09:40:23.304884+00:00",
+    "fb84ea8fb3e04a65": "2027-01-01T09:40:23.304884+00:00",
+    "60db20071aee2fa9": "2027-01-01T09:40:23.304884+00:00",
+    "2bcffa15d2e5aa8e": "2027-01-01T09:40:23.304884+00:00",
+    "93960f626ebd31d8": "2027-01-01T09:40:23.304884+00:00",
+    "d56c89caa3f0d8f2": "2027-01-01T09:40:23.304884+00:00",
+    "5ddc7d2a80718585": "2027-01-01T09:40:23.304884+00:00",
+    "21aea15c7d880117": "2027-01-01T09:40:23.304884+00:00",
+    "6d041ccb8e4556f0": "2027-01-01T09:40:23.304884+00:00",
+    "45ddabcd348a5f28": "2027-01-01T09:40:23.304884+00:00",
+    "dc4a7a73608560eb": "2027-01-01T09:40:23.304884+00:00",
+    "2529ed2cade3dd38": "2027-01-01T09:40:23.304884+00:00",
+    "4a7d2374a1254a4b": "2027-01-01T09:40:23.304884+00:00",
+    "4e8bfae6f4f6c09a": "2027-01-01T09:40:23.304884+00:00",
+    "e9fd35263f53cd07": "2027-01-01T09:40:23.304884+00:00",
+    "7b12a074273f8ae1": "2027-01-01T09:40:23.304884+00:00",
+    "637e5c0089671cea": "2027-01-01T09:40:23.304884+00:00"
   },
-  "yesterday_items": []
+  "yesterday_items": [
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews: Bangladesh RMG EU/ESPR",
+      "title": "Why unrest in Bangladesh over Hasina’s failed return may hurt its garment sector - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUmJpdE9XdUtXT2pjYTJJczJiN0l3aG5NV3IzS2h5WEp6NkUydFBBZ0tmTFdrS1hickpNSFFNeEVzNGJZNnBEaFRjU1p3TnJsQm1qUi1DOXhodjdVVkZKcnRDaFJKTmV2ODU1TmFIeHBzRjZ1UGx4YlFSNFZRWld3cGcwaW5XYnkydUNjUzh1OElTY0tBelRUWF90ZTUzT05tZTFGVlU5V3VqZ1dWVG9uSzA3b2RUb0dSclA1LW9iSmdtVWpxQ1N6X3RySTJEUdIBzgFBVV95cUxQVmluLUlYdGFOWEVvVjNQV0pXRlF6MzYzQkdSNXFnQmNSekl3eGk3ei1yemlfTVVDRlBpUHR5OUZ2c01vTkxzZmtxUnA5SGJtMkpsZkhNQlFOZU1HRVNmREo1ZDdoTXpPNjh3QW1PQkFDVjVyMDRwa245UnBzNkVlSWZQbzYwWTVnSDZUaXdWc2g4LVB6Nk5tclNoem5acGg4RlpueThiYnZzamhjU2VqY2JManVReTlfRWZYZWVlYlpmMnVQV3hVWkwyN01KZw?oc=5",
+      "pub": "2026-12-31T11:30:15+00:00",
+      "id": "4a7d2374a1254a4b"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: তৈরি পোশাক ইইউ",
+      "title": "গুচির অবিক্রীত দেড় লাখের বেশি ব্যাগ-জুতা কেন ফেলতে হলো? - Bangla Tribune",
+      "link": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxPd19xQmNyU1FXNUFNMERQR0hCQXlrQ3pOdFRBV1puSjI0UFo3RHNMSTBrZU00Q0ViVWYzWGY5N1dOYmlsZnNKMnB0YkVjcUtIOHFSUGExTGZWUGNlY1YyWHgyU1d5aDlYOUNCVFdfMklmRExLTlg2ZG9ITXBnVGRYMC16V3hSVjdWb09Vd1FHeFN4eW5ldUYxMzQtZi1VWmRjdFM0OTFFclRhX196Yk9sTFRrMjZvX3B3UjBOb0pQcEViRVBrVDJwQ1RVandWa25VVFo3b1U3VVcxQ01XanRKY29rSHlNZHpFb21PRnFKM0FhdVFOdW56VEJURHUtb0RNdkY2blpQZGVMdFpabFo2Vk5HXy1TSnNSTm9WcF84dmhRQl9nbGhTTUtibDAxWlpfeGhxVlhhc2N5NGJnZEZ2am1KZDRBZ2VIcFlWSU5MTmN4bkVidWpndHZVZk1KSzJNQ3A3VHFXSW1BZHJhajk1akRNM2IyTmFlZm5QdVlDZWhUbkN0WllMTnVnUnpMWDhhOGNQOGd6R0p1VHpKeDFmYnNhVFM3eVl2Qm5RUktxbUFWanNDdnd6Z0pvM2UwTk1NMFRhTHJUU1JBY1IySHk1ejh4UG04RGt1Mnk1SlJkeHp1N0xvbml4X1g3QmJ0WTR0Nk5rRGR1T3ZieVZkYmt4Y0c2WUZEQzBrZG1TVjBtLVU4Yms2TGlSd3pzMnZCanY1SDlEaVJVY1JvZ25SUmd3QjZnbVZQRkdwTlQ2a3lDUDdLNGxBWmtQSjNTY1pSTnJHNS1UNF8zY0Q3TlhTbEhaUzZ1bHHSAeoEQVVfeXFMUGV4djhzZW5Yb3ZrX1FUZFA3R2xPSEVhTHVRUmJ3Uk5HSDE1M2d2OHpyMDREYlBDU3F0MU5pbmtqVXJiZVkwS2drc2FmZXBQb29aTS13cUptb3h5LW9JcHhESTJFcENyZXlqR3FRZGVqSWhsTGR4RTEwR09fSmZ0VHFlcWhIMGc5S2lqeVZ2U3l1Zlkxa0kwNlRKYzdLOXJEOXB6SzhFU2pPV0NkQmpfNkR4TE51WUdiaDFkYzV1SmxLQ1BYanc4cjJQQzBFM1lLY0lLRi1BR2hpSDZEOXZIeTVTYTFBaWJ0TnNqbEtWTTgtQ1NhNGRkMnJFd1puNVc1bmRWOUxzSkJmcmRGRUM5bHVmaDJFTDBGWlhPZm5RdkQ3TG52LUtjSVA2OFpjVmE0SGpTRzQ3UzhNZ2hvWnl0bXJFbmg2blBxMHI2cjRFWWd2Tk1PZDVVZV81N1ZhR1AtSUt5bFF6dWEwNHhsQnJmbDJUY2oyc0ZoYm44aWdjaGhmbngwTlVGbVQxT21rLW1FWmlsMUFYUUVTcm9fU2tYNjRfRGcyejZXLWtuMkJLeFBwczF6OFBxN19MRmd6TnJuOWNXWWl3RzQ0QXpMOVpSUURaejFGWndqUEYzQldPTWt1QWd4QVBBR2UxTW4wNUsyTUZQbDFOMGFuLTlaeUdhR1l6OEd2YmhXRU9rUTI2bHlxVnJBTkI4ZndYSjI1cExQejdURFM3ZFZyN1AwdnllTl9KQkdBRFNKMjRSZkdrQ0p4LTByQ1YwM0dFLWlSYk9TTTZHZ21GNGhuUXcyN3J3T1FoSmt5S0lxZHJR?oc=5",
+      "pub": "2027-01-01T05:42:25+00:00",
+      "id": "4e8bfae6f4f6c09a"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "ম্লান রপ্তানি: চাপে পোশাক খাত - The sangbad",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1kS0lwb0plcTA3cTQwaEh3TlU4cUpoUTZ5eXhuLUNtU0JrVzc2dmszaTJRd0gtX3lfQkQxN2VRTWxEWmJRRXc?oc=5",
+      "pub": "2026-12-31T23:18:15+00:00",
+      "id": "e9fd35263f53cd07"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: পোশাক রপ্তানি ইউরোপ",
+      "title": "২০২৭-এ বিশ্ব রাজনীতি ও সংঘাত : শান্তির আশা বনাম যুদ্ধের শঙ্কা | বিশেষ প্রতিবেদন | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wSVUtR0FVZmZJNHo4WHozZnprY3lEWlA2ME13bzJOd0xtY255TWxHaXdxRFVnb2dwUmhFeWNwcG5MWWM4djcxaFZNdUNNd295eVhxNmZrUlJmNFhmY0RPLWpB?oc=5",
+      "pub": "2027-01-01T04:42:41+00:00",
+      "id": "7b12a074273f8ae1"
+    },
+    {
+      "section": "bangladesh",
+      "source": "GoogleNews BN: বিজিএমইএ",
+      "title": "শিশুদের যৌন শোষণ রুখতে এবার যৌথ উদ্যোগের ডাক - Bangla Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQbW4zaEJ6b1NSR3JlVjVMOE02QWxneW5kRjE5ekVSS3pubVk5WllNRjhzM29iS2RSNzltU2RfRUo1ZENkeXlHOVBTaDhtUVlKdFlkcVlfRS1OX3V4VHprd3ZyYS16emIwZFZoS3BPOUF2U2ZLTTNCR2MyOFpDcnE4TFV4ZnFpTzR1ZEJ1MW8yTVFLa2hIZloyWi1QOUxiN1NqVmMtX3VsaW1IZE1WbTR4bHg1NmxFYWRTZTZJV2dmMUlOeWVZd3RYT0IzYVo4UGFHYW9IR1l2RFdSU2xxZjlCTUZUT05PMzg0bVpnaGc1My1ienVwRzZaaFdnTU9sa0MwZWV1cS1hN3E1Tm5SWFFTUmxydElmTWpMQ24tZ0s3WTQzMjFYclBsUjVaaDNoR3I0Z29wdzBTbmNjTXEweVItbGF3?oc=5",
+      "pub": "2027-01-01T08:59:25+00:00",
+      "id": "637e5c0089671cea"
+    }
+  ]
 }
